@@ -1,5 +1,5 @@
 {
- "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu guide is written by tools/build-wudu-guide.py). Each ported post keeps a link and a canonical URL to where it was first published.",
+ "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu and ghusl guides are written by tools/build-wudu-guide.py and tools/build-ghusl-guide.py). Each ported post keeps a link and a canonical URL to where it was first published.",
  "posts": [
   {
    "slug": "how-to-make-wudu",
@@ -10,6 +10,17 @@
    "readingMinutes": 10,
    "arabic": "فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ",
    "arabicMeaning": "Wash your faces and your forearms to the elbows.",
+   "arabicRef": "Al-Māʾidah 5:6"
+  },
+  {
+   "slug": "how-to-do-ghusl",
+   "handwritten": true,
+   "title": "How to do ghusl, step by step, and what each madhab requires",
+   "summary": "When ghusl is required, how the Prophet ﷺ did it step by step, and for each step whether the Hanafi, Maliki, Shafiʿi and Hanbali madhabs count it as required, sunnah or recommended.",
+   "date": "2026-11-26",
+   "readingMinutes": 9,
+   "arabic": "وَإِن كُنتُمْ جُنُبًا فَٱطَّهَّرُوا۟",
+   "arabicMeaning": "And if you are in a state of janābah, then purify yourselves.",
    "arabicRef": "Al-Māʾidah 5:6"
   },
   {

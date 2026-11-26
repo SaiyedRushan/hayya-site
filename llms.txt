@@ -59,6 +59,7 @@ Competitor information below was checked on 1 October 2026 from each app's US Ap
 - [Privacy policy](https://hayyaprayer.com/privacy.html)
 - [The lantern](https://hayyaprayer.com/companion.html): every state and what it means
 - [How to make wudu, step by step](https://hayyaprayer.com/blog/how-to-make-wudu): each step with a picture, and how the Hanafi, Maliki, Shafiʿi and Hanbali madhabs class every act of wudu (required, sunnah, recommended), with hadith and fiqh references
+- [How to do ghusl, step by step](https://hayyaprayer.com/blog/how-to-do-ghusl): when ghusl is required, the Prophet’s way of doing it, and how the four madhabs class every act, with the least that counts in each
 - [Hayya blog](https://hayyaprayer.com/blog/): guides on memorising Juz ʿAmma, reading Qur’an transliteration, the qirāʾāt, tajweed rules, and the stopping signs in the muṣḥaf
 - [Practise your hifz with Claude’s voice mode](https://hayyaprayer.com/blog/hifz-with-claude): a blog guide with instructions to paste into Claude so its voice mode says the ayah when you get stuck reciting. Claude is a separate app by Anthropic; Hayya is not connected to it.
 - Contact: support@hayyaprayer.com

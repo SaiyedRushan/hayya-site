@@ -376,7 +376,7 @@ def page():
       </figure>
 
       <p>Wudu is the washing you do before salah. Allah names four parts of it in the Qur’an: the face, the arms up to the elbows, wiping the head, and the feet up to the ankles. Everything else comes from how the Prophet ﷺ made wudu, and that is where the four madhabs differ. One counts an act as required, another as sunnah, another as only recommended.</p>
-      <p>Below, each step has a picture, how to do it, and four boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used.</p>
+      <p>Below, each step has a picture, how to do it, and four boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used. For the full-body wash, see the <a href="how-to-do-ghusl.html">ghusl guide</a>.</p>
 
       <h2>What the four labels mean</h2>
       {legend_html()}
@@ -394,7 +394,7 @@ def page():
       <p>Washing each part once is the minimum, in all four madhabs. The Prophet ﷺ washed once, twice and three times ({h("bukhari:157", "Bukhari 157")}, {h("bukhari:158", "158")}, {h("bukhari:159", "159")}). Washing more than three times is disliked: he said whoever does more “has done wrong and transgressed” ({h("nasai:140", "Nasaʾi 140")}, {h("abudawud:135", "Abu Dawud 135")}). “No long gap” means washing each part before the one before it has dried.</p>
         {whole}
 
-      <h2>How much water the Prophet ﷺ used</h2>
+      <h2 id="how-much-water">How much water the Prophet ﷺ used</h2>
       <p>Anas said the Prophet ﷺ made wudu with one mudd of water, and ghusl with one saʿ, up to five mudd ({h("bukhari:201", "Bukhari 201")}, {h("muslim:325b", "Muslim 325b")}). Safinah reported the same ({h("muslim:326a", "Muslim 326a")}). Once he made wudu from a vessel holding two-thirds of a mudd ({h("abudawud:94", "Abu Dawud 94")}, {h("nasai:74", "Nasaʾi 74")}).</p>
       <p>A mudd is a measure of volume, roughly what two cupped hands hold: about ¾ of a litre. A saʿ is four mudd, about 3 litres. Here is that next to the water we use now.</p>
         {water_html()}

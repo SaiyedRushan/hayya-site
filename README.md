@@ -129,6 +129,8 @@ the Hayya feature that does what the post teaches.
   each madhab's ruling for every act once and draws both the per-step boxes and the table from it.
   Rulings are each school's relied-upon position from its own books, with a scholar's check still owed.
   Its step pictures are in `blog/img/wudu-*`; the head, ears and feet are drawn in SVG inside the script.
+- The ghusl guide (`blog/how-to-do-ghusl.html`) is written by `tools/build-ghusl-guide.py` the same way,
+  borrowing the wudu script's boxes and litre bottles. It has no figures: icons only.
 - No em dashes in posts: this is public copy.
 
 ### Duʿās

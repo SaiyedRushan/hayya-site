@@ -242,3 +242,33 @@
   .water { padding: 16px 14px 14px; }
   .btl { width: 15px; height: 30px; }
 }
+
+/* The order of ghusl at a glance: numbered tiles with object icons (no figures). */
+.doc .flow { list-style: none; margin: 16px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: fl; }
+.doc .flow li {
+  counter-increment: fl; position: relative; margin: 0;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 14px 8px 12px; border-radius: 14px; background: #fff; border: 1px solid var(--line);
+  text-align: center; font-size: 13.5px; font-weight: 600; line-height: 1.3; color: var(--ink);
+}
+.doc .flow li::before {
+  content: counter(fl); position: absolute; top: 8px; left: 8px;
+  width: 22px; height: 22px; border-radius: 50%; background: var(--gold); color: var(--green);
+  font: 700 12px/22px var(--sans); text-align: center;
+}
+.flow svg { width: 40px; height: 40px; color: var(--green); }
+.flow .fl-water { fill: #7cc0e6; }
+
+/* The minimum for ghusl to count, per madhab. */
+.doc .minimum { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.doc .minimum li { margin: 0; padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+.minimum strong { display: block; margin-bottom: 4px; font-family: var(--serif); font-size: 19px; color: var(--green); }
+
+@media (max-width: 520px) {
+  .doc .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .doc .minimum { grid-template-columns: 1fr; }
+}
+
+/* Yes / conditional answers (does ghusl count as wudu?) */
+.chip.yes { background: #e2f1e7; color: #1a5a38; box-shadow: inset 0 0 0 1px #b7dcc4; }
+.chip.cond { background: #fff6df; color: #6b5220; box-shadow: inset 0 0 0 1px #e6cf95; }
