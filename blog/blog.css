@@ -1,0 +1,45 @@
+/*
+ * The blog: the list of posts and each post, on top of styles.css (.doc, .callout).
+ */
+
+.post-crumb { margin: 0 0 14px; font-size: 14px; font-weight: 500; }
+.post-crumb a { color: var(--muted); }
+.post-crumb a:hover { color: var(--green); }
+
+.doc .lede { margin: 10px 0 8px; font-size: 19px; line-height: 1.5; color: var(--ink); max-width: 36em; }
+.doc .post-date { margin: 0 0 30px; font-size: 14px; color: var(--muted); }
+
+/* Numbered steps: the content is a real sequence, so the numbers carry meaning. */
+.doc .steps { list-style: none; counter-reset: step; margin: 18px 0 0; padding: 0; }
+.doc .steps > li { counter-increment: step; position: relative; margin: 0 0 34px; padding-left: 50px; }
+.doc .steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0;
+  width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--gold); color: var(--green);
+  font-weight: 700; font-size: 16px;
+}
+.doc .steps h3 { margin: 5px 0 6px; font-size: 18px; color: var(--green); }
+
+.doc .aside { margin: 28px 0 0; font-size: 14px; color: var(--muted); }
+
+.callout.bridge { margin-top: 36px; }
+.callout.bridge p { margin: 0; }
+.callout.bridge .store-badges { justify-content: flex-start; margin-top: 16px; }
+.callout.bridge .store-badges img { height: 46px; }
+
+/* The list of posts */
+.doc .post-list { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.doc .post-list li { margin: 0; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.post-list h2 { margin: 0 0 6px; font-family: var(--serif); font-size: 26px; line-height: 1.25; }
+.post-list h2 a { color: var(--green); }
+.doc .post-list p { margin: 0; }
+.doc .post-list .post-date { margin: 8px 0 0; }
+
+@media (max-width: 520px) {
+  .doc .lede { font-size: 17px; }
+  .doc .steps > li { padding-left: 44px; }
+  .doc .steps > li::before { width: 30px; height: 30px; font-size: 15px; }
+  .callout.bridge .store-badges { justify-content: center; }
+}

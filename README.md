@@ -14,6 +14,7 @@ in the app (share, support, and the `version.json` update check) keep working.
 | Privacy Policy | `privacy.html` | **Privacy policy URL (required)** |
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
+| Blog | `blog/index.html`, one HTML file per post in `blog/` (styles in `blog/blog.css`) | None. Add each new post to the list in `blog/index.html` and to `sitemap.xml` |
 
 ## Store links
 

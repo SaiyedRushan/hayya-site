@@ -58,4 +58,5 @@ Competitor information below was checked on 1 October 2026 from each app's US Ap
 - [Support](https://hayyaprayer.com/support.html): setup, making sure alarms ring, prayer time accuracy, watches
 - [Privacy policy](https://hayyaprayer.com/privacy.html)
 - [The lantern](https://hayyaprayer.com/companion.html): every state and what it means
+- [Practise your hifz with Claude’s voice mode](https://hayyaprayer.com/blog/hifz-with-claude): a blog guide with instructions to paste into Claude so its voice mode says the ayah when you get stuck reciting. Claude is a separate app by Anthropic; Hayya is not connected to it.
 - Contact: support@hayyaprayer.com
