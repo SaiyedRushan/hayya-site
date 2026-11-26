@@ -125,6 +125,10 @@ the Hayya feature that does what the post teaches.
   stay out of `sitemap.xml` for the same reason.
 - A post marked `handwritten` (the hifz guide) keeps its own page in `blog/`; the script only
   lists it. Edit that page by hand.
+- The wudu guide (`blog/how-to-make-wudu.html`) is written by `tools/build-wudu-guide.py`, which holds
+  each madhab's ruling for every act once and draws both the per-step boxes and the table from it.
+  Rulings are each school's relied-upon position from its own books, with a scholar's check still owed.
+  Its step pictures are in `blog/img/wudu-*`; the head, ears and feet are drawn in SVG inside the script.
 - No em dashes in posts: this is public copy.
 
 ### Duʿās

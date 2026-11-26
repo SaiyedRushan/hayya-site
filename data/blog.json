@@ -1,6 +1,17 @@
 {
- "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page). Each ported post keeps a link and a canonical URL to where it was first published.",
+ "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu guide is written by tools/build-wudu-guide.py). Each ported post keeps a link and a canonical URL to where it was first published.",
  "posts": [
+  {
+   "slug": "how-to-make-wudu",
+   "handwritten": true,
+   "title": "How to make wudu, step by step, and what each madhab requires",
+   "summary": "Every step of wudu with a picture, and for each one, whether the Hanafi, Maliki, Shafiʿi and Hanbali madhabs count it as required, sunnah or recommended.",
+   "date": "2026-11-26",
+   "readingMinutes": 10,
+   "arabic": "فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ",
+   "arabicMeaning": "Wash your faces and your forearms to the elbows.",
+   "arabicRef": "Al-Māʾidah 5:6"
+  },
   {
    "slug": "hifz-with-claude",
    "handwritten": true,
