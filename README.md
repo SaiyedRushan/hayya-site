@@ -14,7 +14,7 @@ in the app (share, support, and the `version.json` update check) keep working.
 | Privacy Policy | `privacy.html` | **Privacy policy URL (required)** |
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
-| Blog | `blog/index.html`, one HTML file per post in `blog/` (styles in `blog/blog.css`) | None. Add each new post to the list in `blog/index.html` and to `sitemap.xml` |
+| Blog | `blog/index.html` and a page per post, written by `tools/build-blog.py` | None |
 
 ## Store links
 
@@ -106,6 +106,26 @@ Fonts are the app's own, Amiri and Figtree, served from `assets/fonts/` (`assets
 - `sitemap.xml` carries a `lastmod` per page. Bump it when a page changes.
 - `robots.txt` allows every crawler, AI crawlers included, and points at the sitemap. It and
   `llms.txt` work because the site is at the root of hayyaprayer.com.
+
+### The blog
+
+```bash
+python3 tools/build-blog.py
+```
+
+Writes `blog/index.html` and one page per post from `data/blog.json`. A post is a list of
+blocks (heading, paragraph, list, callout), the same model as the Learn Quran site, so a post
+can be copied across unchanged; inline `**bold**` and `*italic*` work, and Arabic is set in
+Amiri automatically. Each post opens with an ayah or hadith (`arabic`, `arabicMeaning`,
+`arabicRef`; ayat and meanings from Quran.com, Sahih International) and ends with a `bridge`:
+the Hayya feature that does what the post teaches.
+
+- A post with a `source` was first published on Learn Quran. Its page links there and uses
+  that URL as its canonical address, so search engines don't count it as a copy. Those pages
+  stay out of `sitemap.xml` for the same reason.
+- A post marked `handwritten` (the hifz guide) keeps its own page in `blog/`; the script only
+  lists it. Edit that page by hand.
+- No em dashes in posts: this is public copy.
 
 ### Duʿās
 
