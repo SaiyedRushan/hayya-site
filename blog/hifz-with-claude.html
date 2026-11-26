@@ -82,27 +82,29 @@
     .copy-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin-top: 14px; }
     .copy-status { font-size: 14px; color: var(--green); font-weight: 500; }
 
-    /* A drawing of Claude's message box, to show which button to tap. */
-    .bar-fig { margin: 16px 0 0; }
-    .bar {
-      display: flex; align-items: center; gap: 8px; max-width: 420px;
-      background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 7px 7px 14px;
+    /* The real chat from the video, with the voice mode button ringed in gold. */
+    .shot-fig {
+      margin: 18px 0 0; display: grid; grid-template-columns: 260px 1fr; grid-template-rows: 1fr auto auto;
+      column-gap: 24px;
     }
-    .bar svg { display: block; }
-    .bar-plus { color: var(--muted); flex: none; }
-    .bar-text { flex: 1; min-width: 0; color: #8b958f; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .bar-mic { width: 36px; height: 36px; display: grid; place-items: center; color: var(--muted); flex: none; }
-    .bar-voice {
-      width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; flex: none;
-      background: var(--green); color: var(--cream);
-      box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--gold);
+    .shot { grid-row: 1 / 4; position: relative; margin: 0; line-height: 0; }
+    .shot img {
+      display: block; width: 100%; height: auto;
+      border-radius: 22px; border: 1px solid rgba(12, 43, 33, .18);
+      box-shadow: 0 14px 34px rgba(12, 43, 33, .18);
     }
-    .doc .bar-key { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+    /* Centred on the button: x 961 and y 2059 of the 1080 x 2220 crop. */
+    .shot-ring {
+      position: absolute; left: 88.98%; top: 92.75%; width: 15%; aspect-ratio: 1;
+      transform: translate(-50%, -50%); border-radius: 50%;
+      border: 3px solid var(--gold-bright); box-shadow: 0 0 0 3px rgba(0, 0, 0, .35);
+    }
+    .doc .bar-key { grid-column: 2; grid-row: 2; list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
     .doc .bar-key li { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 15px; }
-    .key-icon { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; flex: none; }
-    .key-mic { color: var(--muted); border: 1px solid var(--line); background: #fff; }
-    .key-voice { background: var(--green); color: var(--cream); box-shadow: 0 0 0 2px var(--gold); }
-    .bar-fig figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+    .key-icon { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+    .key-voice { background: #fff; color: #1d1d1b; border: 1px solid var(--line); box-shadow: 0 0 0 2px var(--gold); }
+    .key-mic { background: #2e2e2c; color: #ecebe6; }
+    .shot-fig figcaption { grid-column: 2; grid-row: 3; margin-top: 14px; font-size: 13px; line-height: 1.5; color: var(--muted); }
 
     @media (max-width: 520px) {
       .exchange { padding: 18px 16px 14px; }
@@ -112,7 +114,12 @@
       .doc .ex-ar { font-size: 23px; }
       .prompt-tool { padding: 12px; }
       .prompt-text { padding: 14px; }
-      .bar-text { font-size: 14px; }
+    }
+    @media (max-width: 640px) {
+      .shot-fig { grid-template-columns: 1fr; grid-template-rows: none; }
+      .shot { grid-row: auto; max-width: 260px; }
+      .doc .bar-key, .shot-fig figcaption { grid-column: 1; grid-row: auto; }
+      .doc .bar-key { margin-top: 20px; }
     }
   </style>
 </head>
@@ -198,20 +205,22 @@ Reply "Ready" if you've understood.</div>
 
         <li>
           <h3>Tap the voice mode button in the same chat</h3>
-          <p>It’s the round button with a sound wave, at the right end of the message box. The microphone beside it only types out what you say, so don’t use that one.</p>
+          <p>It’s the round button with a sound wave, at the right end of the message box (ringed in gold below). The microphone beside it only types out what you say, so don’t use that one.</p>
 
-          <figure class="bar-fig">
-            <div class="bar" aria-hidden="true">
-              <svg class="bar-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-              <span class="bar-text">Reply or hold to talk</span>
-              <span class="bar-mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
-              <span class="bar-voice"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span>
+          <figure class="shot-fig">
+            <div class="shot">
+              <picture>
+                <source srcset="img/hifz-claude-chat.webp" type="image/webp" />
+                <img src="img/hifz-claude-chat.jpg" width="600" height="1233" loading="lazy" decoding="async"
+                  alt="The Claude app during the recitation in the video. The Arabic recited is in grey boxes, Claude’s replies give ayat 4, 6 and 10 of Al-Mutaffifin, and the voice mode button is at the bottom right of the message box." />
+              </picture>
+              <span class="shot-ring" aria-hidden="true"></span>
             </div>
             <ul class="bar-key">
               <li><span class="key-icon key-voice" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span><span><strong>Sound wave:</strong> starts voice mode. Tap this one.</span></li>
               <li><span class="key-icon key-mic" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span><span><strong>Microphone:</strong> only types what you say.</span></li>
             </ul>
-            <figcaption>Drawn from the Claude app. Yours may look a little different.</figcaption>
+            <figcaption>The chat from our video. What you recite shows up in the grey boxes, and the ayat Claude says back appear beside the small sound-wave marks.</figcaption>
           </figure>
         </li>
 
