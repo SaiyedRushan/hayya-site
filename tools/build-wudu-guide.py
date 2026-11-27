@@ -25,10 +25,16 @@ SUMMARY = ('Every step of wudu with a picture, and for each one, whether the Han
            'Hanbali madhabs count it as required, sunnah or recommended. With the Qur’an, hadith and fiqh '
            'books behind each ruling.')
 DATE = '2026-11-26'
+MODIFIED = '2026-11-27'
 MINUTES = 10
 
 MADHABS = ['Hanafi', 'Maliki', 'Shafiʿi', 'Hanbali']
+MKEYS = ['hanafi', 'maliki', 'shafii', 'hanbali']  # what blog/madhab-filter.js and the URL use
 KIND_TEXT = {'req': 'Required', 'sun': 'Sunnah', 'rec': 'Recommended', 'no': 'Not done'}
+
+# In <head>: mark the page as having JS (the filter panel only shows then), and load the filter.
+HEAD_JS = ('  <script>document.documentElement.classList.add(\'js\')</script>\n'
+           '  <script src="madhab-filter.js" defer></script>\n')
 
 # One row per act: label, then (kind, optional text) for Hanafi, Maliki, Shafi'i, Hanbali.
 R = lambda k, t=None: (k, t or KIND_TEXT[k])
@@ -262,48 +268,99 @@ def chip(kind, text, tag='span'):
     return f'<{tag} class="chip {kind}">{html.escape(text)}</{tag}>'
 
 
-def madhab_row(key):
-    label, cells = RULINGS[key]
+def madhab_row(key, rulings=None):
+    """One act's four boxes. data-m / data-k let madhab-filter.js hide and fade them."""
+    label, cells = (rulings or RULINGS)[key]
     items = ''.join(
-        f'<li class="mcell"><span class="mname">{m}</span>{chip(k, t)}</li>'
-        for m, (k, t) in zip(MADHABS, cells))
+        f'<li class="mcell" data-m="{mk}" data-k="{k}"><span class="mname">{m}</span>{chip(k, t)}</li>'
+        for mk, m, (k, t) in zip(MKEYS, MADHABS, cells))
     return (f'<div class="mrow"><p class="mrow-label">{html.escape(label)}</p>'
             f'<ul class="mgrid" aria-label="{html.escape(label)}, by madhab">{items}</ul></div>')
 
 
-def step_html(s):
+def mset(keys, rulings=None, indent='          '):
+    """A group of acts. When the filter hides all of them, its message line says so."""
+    if not keys:
+        return ''
+    rows = f'\n{indent}  '.join(madhab_row(k, rulings) for k in keys)
+    return f'<div class="mset">\n{indent}  {rows}\n{indent}  <p class="mf-none" hidden></p>\n{indent}</div>'
+
+
+def note_html(n):
+    """A note that opens with madhab names ("Maliki and Shafiʿi: ...") hides with those madhabs."""
+    head = n.split(':', 1)[0] if ':' in n else ''
+    words = [x for x in head.replace(',', ' ').split() if x != 'and']
+    ms = [MKEYS[MADHABS.index(x)] for x in words if x in MADHABS]
+    tag = f' data-ms="{" ".join(ms)}"' if ms and len(ms) == len(words) else ''
+    return f'<p class="mnote"{tag}>{html.escape(n)}</p>'
+
+
+def step_html(s, i):
     pic = f'<figure class="wstep-pic">{s["pic"]}</figure>' if s['pic'] else ''
-    rows = '\n          '.join(madhab_row(r) for r in s['rows'])
-    notes = ''.join(f'<p class="mnote">{html.escape(n)}</p>' for n in s['notes'])
-    return f'''        <li class="wstep">
+    notes = ''.join(note_html(n) for n in s['notes'])
+    return f'''        <li class="wstep" id="step-{i}">
           <h3>{html.escape(s["title"])}</h3>
           {pic}
           {s["body"]}
-          {rows}
+          {mset(s["rows"])}
           {notes}
           <p class="evidence"><span>Evidence:</span> {s["evidence"]}</p>
         </li>'''
 
 
-def table_html():
-    groups = [(s['title'], s['rows']) for s in STEPS] + [('The whole wudu', WHOLE_ROWS)]
-    head = ''.join(f'<th scope="col">{m}</th>' for m in MADHABS)
+TICK = ('<svg class="mf-tick" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5"/>'
+        '<path d="M5.4 9.3l2.4 2.4 4.8-5.1"/></svg>')
+
+
+def filter_panel(total):
+    """The toggles above the table. Shown only with JS; blog/madhab-filter.js does the rest."""
+    def opt(group, v, label):
+        data = f' data-v="{v}"' if v else ''
+        return (f'<button type="button" class="mf-opt" data-group="{group}"{data} '
+                f'aria-pressed="{"false" if v else "true"}">{TICK}{html.escape(label)}</button>')
+    ms = opt('m', None, 'All four') + ''.join(opt('m', k, n) for k, n in zip(MKEYS, MADHABS))
+    ks = opt('k', None, 'Every act') + ''.join(opt('k', k, KIND_TEXT[k]) for k in ['req', 'sun', 'rec', 'no'])
+    return f'''<div class="mf" id="mf">
+        <div class="mf-row" role="group" aria-labelledby="mf-m"><p class="mf-label" id="mf-m">Madhab</p><div class="mf-opts">{ms}</div></div>
+        <div class="mf-row" role="group" aria-labelledby="mf-k"><p class="mf-label" id="mf-k">Show</p><div class="mf-opts">{ks}</div></div>
+        <p class="mf-status" aria-live="polite">Showing all {total} acts, for all four madhabs.</p>
+      </div>'''
+
+
+def table_html(groups, rulings, aria):
+    """groups: (title, keys, anchor). Each group title links down to its step."""
+    head = ''.join(f'<th scope="col" data-m="{mk}">{m}</th>' for mk, m in zip(MKEYS, MADHABS))
     body = []
-    for title, keys in groups:
-        body.append(f'<tr class="group"><th colspan="5" scope="rowgroup">{html.escape(title)}</th></tr>')
+    for title, keys, anchor in groups:
+        name = f'<a href="#{anchor}">{html.escape(title)}</a>' if anchor else html.escape(title)
+        body.append(f'<tr class="group"><th colspan="5" scope="rowgroup">{name}</th></tr>')
         for k in keys:
-            label, cells = RULINGS[k]
-            tds = ''.join(f'<td>{chip(kk, t)}</td>' for kk, t in cells)
+            label, cells = rulings[k]
+            tds = ''.join(f'<td data-m="{mk}" data-k="{kk}">{chip(kk, t)}</td>' for mk, (kk, t) in zip(MKEYS, cells))
             body.append(f'<tr><th scope="row">{html.escape(label)}</th>{tds}</tr>')
     rows = '\n            '.join(body)
-    return f'''<div class="mtable-wrap" tabindex="0" role="region" aria-label="Every act of wudu by madhab">
+    return f'''<div class="mtable-wrap" tabindex="0" role="region" aria-label="{html.escape(aria)}">
           <table class="mtable">
             <thead><tr><th scope="col">What you do</th>{head}</tr></thead>
             <tbody>
             {rows}
             </tbody>
           </table>
-        </div>'''
+        </div>
+        <p class="mf-empty" hidden></p>'''
+
+
+def compare_html(groups, rulings, aria, thing):
+    """The section with the toggles and the table under them."""
+    total = sum(len(keys) for _, keys, _ in groups)
+    return f'''<h2 id="compare">Every act in one table</h2>
+      <p>Pick your madhab to see only its rulings, or pick two to compare them. Pick Required to see only what your {thing} can’t count without. The steps below change to match.</p>
+      {filter_panel(total)}
+      {table_html(groups, rulings, aria)}'''
+
+
+# Above the steps: says what the filter is hiding, once something is picked.
+FILTER_NOTE = '<p class="mf-note" hidden><span></span> <a href="#compare">Change this</a></p>'
 
 
 def legend_html():
@@ -326,16 +383,18 @@ def page():
     badges = badges[:badges.index('</div>') + len('</div>')]
     url = f'{SITE}/blog/{SLUG}'
     e = lambda s: html.escape(s, quote=True)
-    steps = '\n'.join(step_html(s) for s in STEPS)
+    steps = '\n'.join(step_html(s, i) for i, s in enumerate(STEPS, 1))
+    groups = [(f'{i}. {s["title"]}', s['rows'], f'step-{i}') for i, s in enumerate(STEPS, 1)] + [
+        ('The whole wudu', WHOLE_ROWS, 'whole')]
     ld = json.dumps({
         '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': SUMMARY,
-        'datePublished': DATE, 'dateModified': DATE, 'url': url, 'mainEntityOfPage': url,
+        'datePublished': DATE, 'dateModified': MODIFIED, 'url': url, 'mainEntityOfPage': url,
         'image': f'{SITE}/blog/img/wudu-hands.jpg', 'inLanguage': 'en',
         'author': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/'},
         'publisher': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/',
                       'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/icon-512.png'}},
     }, ensure_ascii=False)
-    whole = '\n        '.join(madhab_row(r) for r in WHOLE_ROWS)
+    whole = mset(WHOLE_ROWS, indent='      ')
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -360,12 +419,12 @@ def page():
 
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="blog.css" />
-</head>
+{HEAD_JS}</head>
 <body>
 {nav}
 
   <main class="doc">
-    <article class="wrap post wudu">
+    <article class="wrap post wudu" data-mf>
       <p class="post-crumb"><a href="./">Hayya blog</a></p>
       <h1>{html.escape(TITLE)}</h1>
       <p class="lede">{html.escape(SUMMARY)}</p>
@@ -376,23 +435,26 @@ def page():
       </figure>
 
       <p>Wudu is the washing you do before salah. Allah names four parts of it in the Qur’an: the face, the arms up to the elbows, wiping the head, and the feet up to the ankles. Everything else comes from how the Prophet ﷺ made wudu, and that is where the four madhabs differ. One counts an act as required, another as sunnah, another as only recommended.</p>
-      <p>Below, each step has a picture, how to do it, and four boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used. For the full-body wash, see the <a href="how-to-do-ghusl.html">ghusl guide</a>.</p>
+      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has a picture, how to do it, and boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used. For the full-body wash, see the <a href="how-to-do-ghusl.html">ghusl guide</a>.</p>
 
       <h2>What the four labels mean</h2>
       {legend_html()}
       <p class="mnote">Each madhab uses its own words for these. This guide groups them into four so you can compare.</p>
 
+      {compare_html(groups, RULINGS, 'Every act of wudu by madhab', 'wudu')}
+
       <h2>Before you start</h2>
       <p>Use clean water, and make sure nothing stops it reaching your skin, such as nail polish, paint or glue. Water has to touch every part you wash, in all four madhabs.</p>
 
       <h2>Step by step</h2>
+      {FILTER_NOTE}
       <ol class="wsteps">
 {steps}
       </ol>
 
-      <h2>Rules for the whole wudu</h2>
+      <h2 id="whole">Rules for the whole wudu</h2>
       <p>Washing each part once is the minimum, in all four madhabs. The Prophet ﷺ washed once, twice and three times ({h("bukhari:157", "Bukhari 157")}, {h("bukhari:158", "158")}, {h("bukhari:159", "159")}). Washing more than three times is disliked: he said whoever does more “has done wrong and transgressed” ({h("nasai:140", "Nasaʾi 140")}, {h("abudawud:135", "Abu Dawud 135")}). “No long gap” means washing each part before the one before it has dried.</p>
-        {whole}
+      {whole}
 
       <h2 id="how-much-water">How much water the Prophet ﷺ used</h2>
       <p>Anas said the Prophet ﷺ made wudu with one mudd of water, and ghusl with one saʿ, up to five mudd ({h("bukhari:201", "Bukhari 201")}, {h("muslim:325b", "Muslim 325b")}). Safinah reported the same ({h("muslim:326a", "Muslim 326a")}). Once he made wudu from a vessel holding two-thirds of a mudd ({h("abudawud:94", "Abu Dawud 94")}, {h("nasai:74", "Nasaʾi 74")}).</p>
@@ -409,9 +471,6 @@ def page():
         <li>The Maliki madhab counts rubbing, water between the fingers, and no long gap (if you remember) as required.</li>
         <li>Keeping the order is required only in the Shafiʿi and Hanbali madhabs.</li>
       </ul>
-
-      <h2>Every act in one table</h2>
-      {table_html()}
 
       <h2>Which one should you follow?</h2>
       <p>These are the relied-upon positions of each madhab, taken from its own books. Every school also has minority views, and a few of these points are debated inside the school. If you follow a madhab, follow its rulings, and ask a teacher of that madhab when you’re unsure.</p>

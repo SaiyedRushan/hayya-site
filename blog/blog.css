@@ -197,7 +197,7 @@
 
 /* Every act in one table; it scrolls sideways on a phone. */
 .mtable-wrap { margin: 16px 0 0; overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
-.mtable { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.mtable { width: 100%; border-collapse: collapse; font-size: 14px; }
 .mtable th, .mtable td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
 .mtable thead th { background: #fffdf7; font-size: 13px; font-weight: 700; color: var(--muted); }
 .mtable tbody th[scope="row"] { min-width: 190px; font-weight: 600; color: var(--ink); }
@@ -272,3 +272,76 @@
 /* Yes / conditional answers (does ghusl count as wudu?) */
 .chip.yes { background: #e2f1e7; color: #1a5a38; box-shadow: inset 0 0 0 1px #b7dcc4; }
 .chip.cond { background: #fff6df; color: #6b5220; box-shadow: inset 0 0 0 1px #e6cf95; }
+
+/* ---- The madhab filter above the table (blog/madhab-filter.js) ---- */
+
+.post [hidden] { display: none !important; }
+
+/* Hidden until the script runs: without JS the page simply shows every madhab. */
+.mf { display: none; }
+.js .mf {
+  display: block; margin: 18px 0 14px; padding: 16px 18px 14px;
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+}
+.mf-row { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 8px 10px; align-items: start; }
+.mf-row + .mf-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.doc .mf-label { margin: 0; padding-top: 10px; font-size: 14px; font-weight: 700; color: var(--green); }
+.mf-opts { display: flex; flex-wrap: wrap; gap: 7px; }
+
+/* A tick in a circle, so it reads as something you can tick more than one of. */
+.mf-opt {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 40px; padding: 0 12px 0 9px; border-radius: 999px;
+  font: 600 14px/1.1 var(--sans); color: var(--ink);
+  background: var(--paper); border: 1px solid #cfc5ad; cursor: pointer;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 160ms var(--ease);
+}
+.mf-opt:active { transform: scale(.97); }
+.mf-opt[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--cream); }
+.mf-tick { width: 18px; height: 18px; flex: none; }
+.mf-tick circle { fill: none; stroke: #b9ae95; stroke-width: 1.5; transition: fill 150ms ease, stroke 150ms ease; }
+.mf-tick path { fill: none; stroke: var(--green); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 150ms ease; }
+.mf-opt[aria-pressed="true"] .mf-tick circle { fill: var(--gold-bright); stroke: var(--gold-bright); }
+.mf-opt[aria-pressed="true"] .mf-tick path { opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .mf-opt[aria-pressed="false"]:hover { border-color: var(--green); }
+}
+@media (pointer: coarse) {
+  .mf-opt { min-height: 44px; }
+}
+
+.doc .mf-status { margin: 12px 0 0; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.doc .mf-empty { margin: 16px 0 0; padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px dashed #cfc5ad; font-size: 15px; color: var(--muted); }
+
+/* Above the steps, once something is picked: what's hidden, and a way back to the toggles. */
+.doc .mf-note {
+  margin: 12px 0 22px; padding: 10px 14px; border-radius: 12px;
+  background: #fff; border: 1px solid var(--line); font-size: 14.5px; line-height: 1.5; color: var(--ink);
+}
+.mf-note a { font-weight: 700; white-space: nowrap; text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .3); text-underline-offset: 3px; }
+
+/* A group whose acts are all filtered out says so, instead of leaving a gap. */
+.doc .mf-none { margin: 14px 0 0; padding: 10px 14px; border-radius: 10px; background: #faf6ec; font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+/* A picked madhab's ruling that isn't one of the picked kinds: faded, kept for comparing. */
+.chip { transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease; }
+.is-dim .chip { background: transparent; color: #8a948e; font-weight: 600; box-shadow: inset 0 0 0 1px var(--line); outline: 0; }
+
+/* Fewer madhabs picked: fewer boxes per act, and a narrower table. */
+.post[data-n="1"] .mgrid { grid-template-columns: minmax(0, 1fr); max-width: 230px; }
+.post[data-n="2"] .mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 460px; }
+.post[data-n="3"] .mgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.post[data-n="1"] .minimum, .post[data-n="2"] .minimum { grid-template-columns: 1fr; }
+.mtable { min-width: calc(190px + var(--cols, 4) * 112px); }
+.mtable .chip { max-width: 220px; }
+.mtable tr.group a { color: inherit; }
+.mtable tr.group a:hover { text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .3); text-underline-offset: 4px; }
+
+@media (max-width: 520px) {
+  .js .mf { padding: 14px 14px 12px; }
+  .mf-row { grid-template-columns: 1fr; gap: 6px; }
+  .doc .mf-label { padding-top: 0; }
+  .mtable { min-width: calc(132px + var(--cols, 4) * 104px); }
+  .mtable tbody th[scope="row"] { min-width: 132px; }
+}

@@ -24,6 +24,7 @@ wudu = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(wudu)
 chip, bottles, BOTTLE, h, R, MADHABS, KIND_TEXT = (
     wudu.chip, wudu.bottles, wudu.BOTTLE, wudu.h, wudu.R, wudu.MADHABS, wudu.KIND_TEXT)
+MKEYS = wudu.MKEYS
 
 SLUG = 'how-to-do-ghusl'
 SITE = 'https://hayyaprayer.com'
@@ -31,6 +32,7 @@ TITLE = 'How to do ghusl, step by step, and what each madhab requires'
 SUMMARY = ('When ghusl is required, how the Prophet ﷺ did it step by step, and for each step whether the '
            'Hanafi, Maliki, Shafiʿi and Hanbali madhabs count it as required, sunnah or recommended.')
 DATE = '2026-11-26'
+MODIFIED = '2026-11-27'
 MINUTES = 9
 
 RULINGS = {
@@ -116,20 +118,16 @@ STEPS = [
 WATER_ROWS = [r for r in wudu.WATER_ROWS if r[0] == 'ghusl']
 
 
-def madhab_row(key):
-    label, cells = RULINGS[key]
-    items = ''.join(f'<li class="mcell"><span class="mname">{m}</span>{chip(k, t)}</li>' for m, (k, t) in zip(MADHABS, cells))
-    return (f'<div class="mrow"><p class="mrow-label">{html.escape(label)}</p>'
-            f'<ul class="mgrid" aria-label="{html.escape(label)}, by madhab">{items}</ul></div>')
+def mset(keys, indent='      '):
+    return wudu.mset(keys, RULINGS, indent)
 
 
-def step_html(s):
-    rows = '\n          '.join(madhab_row(r) for r in s['rows'])
-    notes = ''.join(f'<p class="mnote">{html.escape(n)}</p>' for n in s['notes'])
-    return f'''        <li class="wstep">
+def step_html(s, i):
+    notes = ''.join(wudu.note_html(n) for n in s['notes'])
+    return f'''        <li class="wstep" id="step-{i}">
           <h3>{html.escape(s["title"])}</h3>
           {s["body"]}
-          {rows}
+          {mset(s["rows"], '          ')}
           {notes}
           <p class="evidence"><span>Evidence:</span> {s["evidence"]}</p>
         </li>'''
@@ -151,27 +149,11 @@ def legend_html():
     return f'<ul class="legend">{lis}</ul>'
 
 
-def table_html():
-    groups = [(s['title'], s['rows']) for s in STEPS if s['rows']] + [
-        ('If your hair is braided', ['braids_j', 'braids_p']),
-        ('The whole ghusl', ['three', 'rub', 'gap', 'order', 'as_wudu']),
-        ('When ghusl is sunnah, or required for some', ['new_muslim', 'friday', 'eid'])]
-    head = ''.join(f'<th scope="col">{m}</th>' for m in MADHABS)
-    body = []
-    for title, keys in groups:
-        body.append(f'<tr class="group"><th colspan="5" scope="rowgroup">{html.escape(title)}</th></tr>')
-        for k in keys:
-            label, cells = RULINGS[k]
-            body.append(f'<tr><th scope="row">{html.escape(label)}</th>' + ''.join(f'<td>{chip(kk, t)}</td>' for kk, t in cells) + '</tr>')
-    rows = '\n            '.join(body)
-    return f'''<div class="mtable-wrap" tabindex="0" role="region" aria-label="Every act of ghusl by madhab">
-          <table class="mtable">
-            <thead><tr><th scope="col">What you do</th>{head}</tr></thead>
-            <tbody>
-            {rows}
-            </tbody>
-          </table>
-        </div>'''
+def groups():
+    return [(f'{i}. {st["title"]}', st['rows'], f'step-{i}') for i, st in enumerate(STEPS, 1) if st['rows']] + [
+        ('If your hair is braided', ['braids_j', 'braids_p'], 'braids'),
+        ('The whole ghusl', ['three', 'rub', 'gap', 'order', 'as_wudu'], 'whole'),
+        ('When ghusl is sunnah, or required for some', ['new_muslim', 'friday', 'eid'], 'when')]
 
 
 def water_html():
@@ -199,14 +181,13 @@ def page():
     e = lambda s: html.escape(s, quote=True)
     ld = json.dumps({
         '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': SUMMARY,
-        'datePublished': DATE, 'dateModified': DATE, 'url': url, 'mainEntityOfPage': url,
+        'datePublished': DATE, 'dateModified': MODIFIED, 'url': url, 'mainEntityOfPage': url,
         'image': f'{SITE}/assets/og-image.png', 'inLanguage': 'en',
         'author': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/'},
         'publisher': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/',
                       'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/icon-512.png'}},
     }, ensure_ascii=False)
-    steps = '\n'.join(step_html(s) for s in STEPS)
-    whole = '\n        '.join(madhab_row(r) for r in ['three', 'rub', 'gap', 'order'])
+    steps = '\n'.join(step_html(st, i) for i, st in enumerate(STEPS, 1))
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -231,12 +212,12 @@ def page():
 
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="blog.css" />
-</head>
+{wudu.HEAD_JS}</head>
 <body>
 {nav}
 
   <main class="doc">
-    <article class="wrap post wudu">
+    <article class="wrap post wudu" data-mf>
       <p class="post-crumb"><a href="./">Hayya blog</a></p>
       <h1>{html.escape(TITLE)}</h1>
       <p class="lede">{html.escape(SUMMARY)}</p>
@@ -247,62 +228,59 @@ def page():
       </figure>
 
       <p>Ghusl is washing your whole body with water after janabah, a period, or bleeding after childbirth, so that you can pray again. In every madhab it comes down to water reaching all of your body. Around that, the Prophet ﷺ had a set way of doing it, and the four madhabs class its parts differently.</p>
-      <p>Each step below has how to do it and four boxes showing how each madhab classes it. Ghusl includes a full wudu, so the <a href="how-to-make-wudu.html">wudu guide</a> has the detail for that step.</p>
+      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has how to do it and boxes showing how each madhab classes it. Ghusl includes a full wudu, so the <a href="how-to-make-wudu.html">wudu guide</a> has the detail for that step.</p>
 
-      <h2>When ghusl is required</h2>
+      <h2 id="when">When ghusl is required</h2>
       <ul>
         <li>After sexual intercourse, even if nothing comes out.</li>
         <li>After semen comes out, awake or in a wet dream.</li>
         <li>When a period ends, and when bleeding after childbirth ends.</li>
       </ul>
       <p>The madhabs differ on the details, such as whether semen has to come out with pleasure, and on becoming Muslim. The Hanbali madhab makes ghusl required for every new Muslim; the other three only if they were in one of the states above.</p>
-        {madhab_row('new_muslim')}
-        {madhab_row('friday')}
-        {madhab_row('eid')}
+      {mset(['new_muslim', 'friday', 'eid'])}
       <p class="mnote">Jumuʿah: “Whoever makes wudu on Friday, that is fine, and whoever does ghusl, ghusl is better” ({h("tirmidhi:497", "Tirmidhi 497")}, {h("abudawud:354", "Abu Dawud 354")}). Some hadith call it wajib ({h("bukhari:879", "Bukhari 879")}); the four madhabs read that as strongly stressed, not required.</p>
 
       <h2>What the four labels mean</h2>
       {legend_html()}
 
+      {wudu.compare_html(groups(), RULINGS, 'Every act of ghusl by madhab', 'ghusl')}
+
       <h2>The least that counts, in each madhab</h2>
       <p>If you’re short of time or water, this is what has to happen for your ghusl to count. Everything else in the steps below adds reward.</p>
       <ul class="minimum">
-        <li><strong>Hanafi</strong>Rinse your mouth, rinse your nose, and wash your whole body once. The intention isn’t needed for it to count.</li>
-        <li><strong>Maliki</strong>Make the intention, and wash your whole body, rubbing it and running your fingers through your hair, without a long gap.</li>
-        <li><strong>Shafiʿi</strong>Make the intention, and get water onto every hair and all of your skin.</li>
-        <li><strong>Hanbali</strong>Make the intention, say Bismillah if you remember, and wash your whole body, inside your mouth and nose included.</li>
+        <li data-m="hanafi"><strong>Hanafi</strong>Rinse your mouth, rinse your nose, and wash your whole body once. The intention isn’t needed for it to count.</li>
+        <li data-m="maliki"><strong>Maliki</strong>Make the intention, and wash your whole body, rubbing it and running your fingers through your hair, without a long gap.</li>
+        <li data-m="shafii"><strong>Shafiʿi</strong>Make the intention, and get water onto every hair and all of your skin.</li>
+        <li data-m="hanbali"><strong>Hanbali</strong>Make the intention, say Bismillah if you remember, and wash your whole body, inside your mouth and nose included.</li>
       </ul>
 
       <h2>The order, at a glance</h2>
       {flow_html()}
 
       <h2>Step by step</h2>
+      {wudu.FILTER_NOTE}
       <ol class="wsteps">
 {steps}
       </ol>
 
-      <h2>If your hair is braided</h2>
+      <h2 id="braids">If your hair is braided</h2>
       <p>Umm Salamah asked the Prophet ﷺ whether she had to undo her tight braids for ghusl. He said: “No, it is enough for you to pour three handfuls of water over your head, then pour water over yourself, and you are purified” ({h("muslim:330a", "Muslim 330a")}, {h("tirmidhi:105", "Tirmidhi 105")}).</p>
-        {madhab_row('braids_j')}
-        {madhab_row('braids_p')}
+      {mset(['braids_j', 'braids_p'])}
       <p class="mnote">In every madhab the water still has to reach the roots. Hanafi: men with braids have to undo them. Maliki: braids that are very tight, or plaited with many threads, are undone.</p>
 
-      <h2>Rules for the whole ghusl</h2>
+      <h2 id="whole">Rules for the whole ghusl</h2>
       <p>Washing once is the minimum, in all four madhabs. Wasting water is disliked in all four too.</p>
-        {whole}
+      {mset(['three', 'rub', 'gap', 'order'])}
 
       <h2>Does ghusl count as wudu?</h2>
       <p>After ghusl you can pray without a new wudu, as long as nothing broke your wudu after you washed those parts.</p>
-        {madhab_row('as_wudu')}
-      <p class="mnote">Hanbali: ghusl lifts the wudu state too only if you intended both, or intended to pray. If you intended ghusl for janabah alone, make wudu before you pray.</p>
+      {mset(['as_wudu'])}
+      <p class="mnote" data-ms="hanbali">Hanbali: ghusl lifts the wudu state too only if you intended both, or intended to pray. If you intended ghusl for janabah alone, make wudu before you pray.</p>
 
       <h2>How much water the Prophet ﷺ used</h2>
       <p>He did ghusl with one saʿ of water, up to five mudd: about 3 to 3¾ litres ({h("bukhari:201", "Bukhari 201")}, {h("muslim:325b", "Muslim 325b")}, {h("muslim:326a", "Muslim 326a")}).</p>
         {water_html()}
       <p>One minute of a standard shower uses about three times his ghusl with one saʿ. Turning the shower off while you wash, or filling a bucket, gets you much closer to the sunnah. The <a href="how-to-make-wudu.html#how-much-water">wudu guide</a> has the same comparison for wudu.</p>
-
-      <h2>Every act in one table</h2>
-      {table_html()}
 
       <h2>Which one should you follow?</h2>
       <p>These are the relied-upon positions of each madhab, taken from its own books. Every school also has minority views, and a few of these points are debated inside the school, such as undoing braids after a period in the Hanbali madhab. If you follow a madhab, follow its rulings, and ask a teacher of that madhab when you’re unsure.</p>

@@ -131,6 +131,12 @@ the Hayya feature that does what the post teaches.
   Its step pictures are in `blog/img/wudu-*`; the head, ears and feet are drawn in SVG inside the script.
 - The ghusl guide (`blog/how-to-do-ghusl.html`) is written by `tools/build-ghusl-guide.py` the same way,
   borrowing the wudu script's boxes and litre bottles. It has no figures: icons only.
+- Both guides have a filter above their table (`blog/madhab-filter.js`, no build step): pick madhabs
+  and kinds of ruling, and the table, every step's boxes and the madhab-specific notes follow. The
+  boxes and table cells carry `data-m` / `data-k`, and a note that opens with madhab names
+  ("Maliki and Shafiʿi: ...") gets `data-ms` from `note_html()`. The pick goes in the URL
+  (`?madhab=hanafi,shafii&show=required`) and the madhab is remembered in the browser. Without JS
+  the panel stays hidden and every madhab shows.
 - No em dashes in posts: this is public copy.
 
 ### Duʿās
