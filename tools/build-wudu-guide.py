@@ -226,7 +226,7 @@ BOTTLE = 'M7.5 1h5v5.5c0 1.6 4.5 2.4 4.5 6.5v23.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2
 WATER_ROWS = [
     ('wudu', True, 'The Prophet’s ﷺ wudu', '1 mudd: about ¾ of a litre', 0.75, 0.75),
     ('wudu', False, 'Wudu at a mosque tap, measured in Indonesia', '2.5 litres on average; up to 3.7', 2.47, 3.73),
-    ('wudu', False, 'A bathroom tap left running for one minute', '5.7 to 8.3 litres', 5.7, 8.3),
+    ('wudu', False, 'A bathroom tap left running for one minute', '8.3 litres', 8.3, 8.3),
     ('ghusl', True, 'The Prophet’s ﷺ ghusl', '1 saʿ to 5 mudd: about 3 to 3¾ litres', 3.0, 3.75),
     ('ghusl', False, 'One minute under a standard shower', '9.5 litres', 9.46, 9.46),
     ('ghusl', False, 'A 5-minute shower', 'about 47 litres', 47.3, 47.3),
@@ -260,7 +260,7 @@ def water_html():
     key = (f'<p class="water-key"><span class="key-btl">{bottles(1, 1)}</span>Each bottle is 1 litre. '
            f'<span class="key-btl">{bottles(0.4, 1)}</span>Light blue is the top of the range.</p>')
     caption = ('<figcaption>Litres for a mudd and a saʿ are the conversions given by Darul Iftaa Zambia; others give '
-               'a mudd as 0.69 or 0.78 litres. Tap and shower flows are the US standard and WaterSense figures from the EPA.</figcaption>')
+               'a mudd as 0.69 or 0.78 litres. Tap and shower flows are the US standard figures from the EPA.</figcaption>')
     return f'<figure class="water">\n          {defs}\n          {key}\n          {"".join(groups)}\n          {caption}\n        </figure>'
 
 
@@ -460,7 +460,7 @@ def page():
       <p>Anas said the Prophet ﷺ made wudu with one mudd of water, and ghusl with one saʿ, up to five mudd ({h("bukhari:201", "Bukhari 201")}, {h("muslim:325b", "Muslim 325b")}). Safinah reported the same ({h("muslim:326a", "Muslim 326a")}). Once he made wudu from a vessel holding two-thirds of a mudd ({h("abudawud:94", "Abu Dawud 94")}, {h("nasai:74", "Nasaʾi 74")}).</p>
       <p>A mudd is a measure of volume, roughly what two cupped hands hold: about ¾ of a litre. A saʿ is four mudd, about 3 litres. Here is that next to the water we use now.</p>
         {water_html()}
-      <p>A study at a mosque in Indonesia measured 35 people making wudu: 2.47 litres each on average, and those who left the tap running used the most. A tap left running for one minute pours out more than seven of the Prophet’s ﷺ wudu, and one minute of a standard shower is about three times his ghusl with one saʿ.</p>
+      <p>A study at a mosque in Indonesia measured 35 people making wudu: 2.47 litres each on average, and those who left the tap running used the most. A tap left running for one minute pours out enough water for the Prophet ﷺ to make wudu 11 times, and one minute of a standard shower is about three times his ghusl with one saʿ.</p>
       <p>No madhab sets a mudd as the amount you must use. What matters is that water reaches every part you wash, and wasting water is disliked in all four. Turning the tap off while you wash, or using a jug, gets you close to the sunnah.</p>
 
       <h2>Where the four differ most</h2>
@@ -480,7 +480,7 @@ def page():
         <h3>Qur’an and hadith</h3>
         <p>{Q56} (Sahih International translation). Hadith numbers follow <a href="https://sunnah.com" target="_blank" rel="noopener">sunnah.com</a>; each one is linked where it is cited above.</p>
         <h3>Water amounts</h3>
-        <p>Mudd and saʿ in litres: <a href="https://islamqa.org/hanafi/daruliftaazambia/134538/sunnah-amount-of-water-for-wudhu/" target="_blank" rel="noopener">Darul Iftaa Zambia</a> (750 ml and 3 litres), <a href="https://islamweb.net/en/fatwa/96559/minimum-amount-of-water-needed-for-ablution" target="_blank" rel="noopener">IslamWeb</a> (0.688 litres, and no minimum amount in the view of al-Shafiʿi and most scholars, citing Ibn Qudamah), <a href="https://islamqa.org/hanafi/tafseer-raheemi/179374/sunnah-amount-of-water-in-wuzu/" target="_blank" rel="noopener">Darul Uloom’s measure</a> (775 ml). Wudu measured at a mosque tap: Widoretno and Ardiansyah, <a href="https://doi.org/10.55606/jurritek.v4i3.6842" target="_blank" rel="noopener">“Analysis of the Efficiency of Using Water for Wudu in Modern Mosque Plumbing Systems”</a>, <cite>Jurnal Riset Rumpun Ilmu Teknik</cite> 4(3), 2025. Tap and shower flows: US EPA WaterSense, <a href="https://www.epa.gov/watersense/bathroom-faucets" target="_blank" rel="noopener">bathroom faucets</a> (2.2 gallons a minute standard, 1.5 WaterSense) and <a href="https://www.epa.gov/watersense/showerheads" target="_blank" rel="noopener">showerheads</a> (2.5 gallons a minute standard).</p>
+        <p>Mudd and saʿ in litres: <a href="https://islamqa.org/hanafi/daruliftaazambia/134538/sunnah-amount-of-water-for-wudhu/" target="_blank" rel="noopener">Darul Iftaa Zambia</a> (750 ml and 3 litres), <a href="https://islamweb.net/en/fatwa/96559/minimum-amount-of-water-needed-for-ablution" target="_blank" rel="noopener">IslamWeb</a> (0.688 litres, and no minimum amount in the view of al-Shafiʿi and most scholars, citing Ibn Qudamah), <a href="https://islamqa.org/hanafi/tafseer-raheemi/179374/sunnah-amount-of-water-in-wuzu/" target="_blank" rel="noopener">Darul Uloom’s measure</a> (775 ml). Wudu measured at a mosque tap: Widoretno and Ardiansyah, <a href="https://doi.org/10.55606/jurritek.v4i3.6842" target="_blank" rel="noopener">“Analysis of the Efficiency of Using Water for Wudu in Modern Mosque Plumbing Systems”</a>, <cite>Jurnal Riset Rumpun Ilmu Teknik</cite> 4(3), 2025. Tap and shower flows: US EPA WaterSense, <a href="https://www.epa.gov/watersense/bathroom-faucets" target="_blank" rel="noopener">bathroom faucets</a> (2.2 gallons a minute standard) and <a href="https://www.epa.gov/watersense/showerheads" target="_blank" rel="noopener">showerheads</a> (2.5 gallons a minute standard).</p>
         <h3>Hanafi</h3>
         <p>al-Shurunbulali, <cite>Nur al-Idah</cite> (<a href="https://archive.org/download/EnglishislamicBooks_MAE/345NurAlIdah.pdf" target="_blank" rel="noopener">English translation</a>) and <cite>Maraqi al-Falah</cite>; al-Haskafi, <cite>al-Durr al-Mukhtar</cite>; Ibn ʿAbidin, <cite>Radd al-Muhtar</cite>. On the neck: <a href="https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-ruling-of-wiping-the-neck-in-wudu/" target="_blank" rel="noopener">SeekersGuidance</a>.</p>
         <h3>Maliki</h3>
