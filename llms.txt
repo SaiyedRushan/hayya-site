@@ -6,6 +6,7 @@ Hayya is for people who want to pray on time and keep missing prayers because an
 
 ## Key facts
 
+- Name in the App Store and on Google Play: Hayya: Prayer Alarm & Adhkar. Other apps also use the name Hayya; this is the one whose prayer alarms ring like a phone call, at the store links below.
 - Price: free. No in-app purchases, no subscription, no ads.
 - Platforms: iPhone (iOS 16.4 or later), Android (Android 8 or later), Apple Watch (watchOS 10 or later), Wear OS (Wear OS 3 or later; the Hayya watch face needs Wear OS 6 or later).
 - Privacy: no account, no analytics, no servers that receive user data. Location, settings, prayer history and written reasons stay on the phone. With a watch, the phone sends the city and settings directly to it.
