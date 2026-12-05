@@ -179,7 +179,7 @@ def post_page(p):
 def index_page(posts):
     first, rest = posts[0], posts[1:]
     rows = '\n'.join(f'''        <li>
-          <a class="post-row" href="{p["slug"]}.html">
+          <a class="post-row" href="{p["slug"]}">
             <div class="row-text">
               <h2>{inline(p["title"])}</h2>
               <p class="row-summary">{inline(p["summary"])}</p>
@@ -196,7 +196,7 @@ def index_page(posts):
       <h1>Hayya blog</h1>
       <p class="lede">Guides on salah and the Qur’an, newest first.</p>
 
-      <a class="featured" href="{first["slug"]}.html">
+      <a class="featured" href="{first["slug"]}">
         <svg class="featured-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 61 23 82 18 77 39 96 50 77 61 82 82 61 77 50 96 39 77 18 82 23 61 4 50 23 39 18 18 39 23Z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="50" cy="50" r="19" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
         {verse(first, "featured-verse")}
         <h2>{inline(first["title"])}</h2>

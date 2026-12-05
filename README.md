@@ -137,6 +137,9 @@ the Hayya feature that does what the post teaches.
   ("Maliki and Shafiʿi: ...") gets `data-ms` from `note_html()`. The pick goes in the URL
   (`?madhab=hanafi,shafii&show=required`) and the madhab is remembered in the browser. Without JS
   the panel stays hidden and every madhab shows.
+- Links between blog pages use the address without `.html` (`how-to-make-wudu`), the same one
+  as each page's canonical tag and `sitemap.xml`, so Google indexes one address per post. GitHub
+  Pages serves it; `python3 -m http.server` doesn't, so add `.html` by hand when previewing.
 - No em dashes in posts: this is public copy.
 
 ### Duʿās

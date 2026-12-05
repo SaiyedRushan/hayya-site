@@ -435,7 +435,7 @@ def page():
       </figure>
 
       <p>Wudu is the washing you do before salah. Allah names four parts of it in the Qur’an: the face, the arms up to the elbows, wiping the head, and the feet up to the ankles. Everything else comes from how the Prophet ﷺ made wudu, and that is where the four madhabs differ. One counts an act as required, another as sunnah, another as only recommended.</p>
-      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has a picture, how to do it, and boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used. For the full-body wash, see the <a href="how-to-do-ghusl.html">ghusl guide</a>.</p>
+      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has a picture, how to do it, and boxes showing how each madhab classes it. The steps follow the order most people learn, which is the order the Prophet ﷺ is reported to have used. For the full-body wash, see the <a href="how-to-do-ghusl">ghusl guide</a>.</p>
 
       <h2>What the four labels mean</h2>
       {legend_html()}

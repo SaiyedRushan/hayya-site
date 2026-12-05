@@ -228,7 +228,7 @@ def page():
       </figure>
 
       <p>Ghusl is washing your whole body with water after janabah, a period, or bleeding after childbirth, so that you can pray again. In every madhab it comes down to water reaching all of your body. Around that, the Prophet ﷺ had a set way of doing it, and the four madhabs class its parts differently.</p>
-      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has how to do it and boxes showing how each madhab classes it. Ghusl includes a full wudu, so the <a href="how-to-make-wudu.html">wudu guide</a> has the detail for that step.</p>
+      <p>Below, a table lists every act with each madhab’s ruling, and you can narrow it to your own madhab. After it, each step has how to do it and boxes showing how each madhab classes it. Ghusl includes a full wudu, so the <a href="how-to-make-wudu">wudu guide</a> has the detail for that step.</p>
 
       <h2 id="when">When ghusl is required</h2>
       <ul>
@@ -280,7 +280,7 @@ def page():
       <h2>How much water the Prophet ﷺ used</h2>
       <p>He did ghusl with one saʿ of water, up to five mudd: about 3 to 3¾ litres ({h("bukhari:201", "Bukhari 201")}, {h("muslim:325b", "Muslim 325b")}, {h("muslim:326a", "Muslim 326a")}).</p>
         {water_html()}
-      <p>One minute of a standard shower uses about three times his ghusl with one saʿ. Turning the shower off while you wash, or filling a bucket, gets you much closer to the sunnah. The <a href="how-to-make-wudu.html#how-much-water">wudu guide</a> has the same comparison for wudu.</p>
+      <p>One minute of a standard shower uses about three times his ghusl with one saʿ. Turning the shower off while you wash, or filling a bucket, gets you much closer to the sunnah. The <a href="how-to-make-wudu#how-much-water">wudu guide</a> has the same comparison for wudu.</p>
 
       <h2>Which one should you follow?</h2>
       <p>These are the relied-upon positions of each madhab, taken from its own books. Every school also has minority views, and a few of these points are debated inside the school, such as undoing braids after a period in the Hanbali madhab. If you follow a madhab, follow its rulings, and ask a teacher of that madhab when you’re unsure.</p>
