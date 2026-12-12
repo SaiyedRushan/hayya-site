@@ -48,18 +48,19 @@
   <main class="doc">
     <div class="wrap">
       <h1>Privacy Policy</h1>
-      <p class="eff">Effective date: 22 November 2026</p>
+      <p class="eff">Effective date: 12 December 2026</p>
 
       <div class="tldr">
         <h2>The short version</h2>
         <p>Hayya does not collect your personal data. There is no account to create, no analytics SDK, and no advertising. Everything the app uses — your location, settings, and prayer history — is processed and stored entirely on your own device. The app makes two kinds of outgoing request, both only about the app itself: it checks Expo's update service for a new version of the app's code, and about once a day it fetches a small file from our website to see whether a newer version is available on the App Store or Google Play. Both make your IP address and basic device information visible to those services. Nothing about your prayers, location, or settings is ever included in either request, and the app works fully offline. Hayya on your TV collects nothing either; <a href="#tv">section 7</a> lists what it loads to show you the Quran, recitations and pictures.</p>
+        <p>The one exception is the ideas board inside the app, and only if you use it. If you vote or post there, your votes and what you write are stored on our server under a random ID that isn't linked to your name, email or phone, and you can delete them from the board. Just reading the board sends nothing about you. <a href="#board">Section 8</a> has the details.</p>
       </div>
 
       <p>This Privacy Policy explains how the Hayya mobile application ("Hayya", "the app", "we", "us") handles information. By using Hayya you agree to this policy.</p>
 
       <h2>1. Information we collect</h2>
-      <p><strong>We do not collect any personal information.</strong> Hayya has no user accounts, no login, and no backend servers of ours that store your data. We do not receive your location, your prayer records, your settings, or any identifier from your device.</p>
-      <p>We run no servers of our own, but the app does make two kinds of outgoing request, both concerned only with keeping the app up to date. To let us ship fixes without waiting on an app store review, Hayya uses Expo's over-the-air update service, which it asks on each launch whether newer app code is available. Separately, about once a day it fetches a small file from this website to find out whether a newer version of the app has been released on the App Store or Google Play. See <a href="#updates">section 6</a> for exactly what each involves.</p>
+      <p><strong>We do not collect any personal information.</strong> Hayya has no user accounts and no login. We do not receive your location, your prayer records, your settings, or any identifier from your device. The only thing of yours we store on a server is what you choose to post or vote for on the ideas board in the app, under a random ID that is not linked to you (<a href="#board">section 8</a>).</p>
+      <p>Apart from the ideas board, the app makes two kinds of outgoing request, both concerned only with keeping the app up to date. To let us ship fixes without waiting on an app store review, Hayya uses Expo's over-the-air update service, which it asks on each launch whether newer app code is available. Separately, about once a day it fetches a small file from this website to find out whether a newer version of the app has been released on the App Store or Google Play. See <a href="#updates">section 6</a> for exactly what each involves.</p>
 
       <h2>2. Information processed on your device</h2>
       <p>Hayya needs certain information to work, but this information stays on your phone and is never transmitted to us or to any third party:</p>
@@ -82,7 +83,7 @@
       <ul>
         <li>Name, email address, phone number, or contacts</li>
         <li>Advertising identifiers</li>
-        <li>Your location, prayer history, streak, settings, or anything you write in the app</li>
+        <li>Your location, prayer history, streak, settings, or anything you write in the app, other than what you post on the ideas board</li>
         <li>Any behavioural tracking or advertising/analytics SDK inside the app</li>
         <li>Any data shared with advertisers or data brokers</li>
       </ul>
@@ -100,10 +101,11 @@
       <p>Granting these permissions does not send any data to us; they only allow the app to function on your device.</p>
 
       <h2>5. Third parties</h2>
-      <p>We do not sell or share your personal data with third parties, and we do not integrate any advertising or analytics SDK. Three external services are involved in running the app:</p>
+      <p>We do not sell or share your personal data with third parties, and we do not integrate any advertising or analytics SDK. These external services are involved in running the app:</p>
       <ul>
         <li><strong>Your device's operating system</strong> (Apple or Google) provides the location and geocoding that turn a city name or GPS reading into coordinates. Their handling of that request is governed by your device maker's privacy policy.</li>
         <li><strong>Expo</strong> (Expo, Inc.) provides the over-the-air update service described in the next section, acting as a processor on our behalf.</li>
+        <li><strong>Supabase</strong> (Supabase, Inc.) hosts the ideas board's database (<a href="#board">section 8</a>), and <strong>Resend</strong> (Resend, Inc.) sends us an email with each new post or report so we can review it. Both act as processors on our behalf, and neither is used for the rest of the app.</li>
         <li><strong>GitHub</strong> (GitHub, Inc.) hosts this website, including the small file the app fetches to learn the latest version on the app stores. That request goes to GitHub's servers and is subject to their standard web logging.</li>
       </ul>
 
@@ -136,20 +138,28 @@
       </ul>
       <p>As with any web request, those sites can see your IP address and basic technical details such as the TV's browser version. When you open an episode or a film, Hayya hands it to the YouTube app on your TV, and YouTube's own privacy policy applies from there. Your TV's maker (Samsung, LG, Google or Apple) handles the app store and the TV itself under its own policy.</p>
 
-      <h2>8. Children's privacy</h2>
-      <p>Hayya is suitable for all ages and does not knowingly collect any information from anyone, including children.</p>
+      <h2 id="board">8. The ideas board in the app</h2>
+      <p>Under More, and under Settings, About and feedback, Hayya has a board where you can suggest ideas, report problems, and vote on other people's posts. It is the one part of the app that stores anything of yours on a server, and only if you use it.</p>
+      <p><strong>Reading the board:</strong> the app downloads the list of posts. No account is made and nothing about you is sent, beyond the IP address and technical details that any web request carries.</p>
+      <p><strong>Voting or posting:</strong> the first time you vote or post, the app creates an anonymous account on the board: a random ID made by the server. It is not linked to your name, email address, phone number, device identifiers or any advertising ID, and the app keeps it only on your phone. Under that ID we store your votes, the posts you send (the title and details you type, the language the app is set to, and the app version and platform, iPhone or Android, so a problem can be matched to the version it happened on), and the posts you report.</p>
+      <p><strong>Who sees it:</strong> we read every post before it appears. Approved posts are shown to everyone who opens the board, with no name attached. Your vote adds to the count shown on a post, but nobody else can see who voted. When you post or report something, we receive an email with that text so we can review it.</p>
+      <p><strong>Deleting it:</strong> the board has a "Delete my posts and votes" button. It removes your votes and the anonymous account, and deletes your posts that are still waiting for approval. Posts already shown on the board stay up, with nothing linking them to you; email us if you want one taken down. Uninstalling the app removes the ID from your phone but not your votes from the board, so use the button first if you want them gone.</p>
+      <p><strong>Where it is kept:</strong> in a database run by Supabase in the United States, until you delete it or we remove the post. Posting is covered by the rules in our <a href="terms.html#board">Terms of Use</a>.</p>
 
-      <h2>9. Data security and retention</h2>
-      <p>Your prayer data, location, and settings never leave your device, so they are protected by your device's own security, and we retain nothing of them because we never receive them. You can clear all app data at any time by uninstalling Hayya. Connection metadata from the two update checks is retained by Expo and GitHub under their own policies, not by us.</p>
+      <h2>9. Children's privacy</h2>
+      <p>Hayya is suitable for all ages. Apart from what someone chooses to post or vote for on the ideas board, it collects nothing, and it never asks for anyone's name, age or contact details.</p>
 
-      <h2>10. Changes to this policy</h2>
+      <h2>10. Data security and retention</h2>
+      <p>Your prayer data, location, and settings never leave your device, so they are protected by your device's own security, and we retain nothing of them because we never receive them. You can clear all app data at any time by uninstalling Hayya. Connection metadata from the two update checks is retained by Expo and GitHub under their own policies, not by us. Ideas board posts and votes are kept as described in <a href="#board">section 8</a>.</p>
+
+      <h2>11. Changes to this policy</h2>
       <p>We may update this policy from time to time. Material changes will be reflected on this page with a new effective date.</p>
 
-      <h2>11. Contact</h2>
+      <h2>12. Contact</h2>
       <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:support@hayyaprayer.com">support@hayyaprayer.com</a>.</p>
 
       <div class="callout">
-        <strong>Data safety summary:</strong> We collect no personal data. Your location, prayer history, and settings are processed on-device only and are never transmitted. The app contacts Expo's update service on launch, which makes your IP address and app/device version visible to Expo as our processor; this is used to deliver updates, not to build a profile of you. This matches Hayya's Google Play Data safety declaration.
+        <strong>Data safety summary:</strong> We collect no personal data. Your location, prayer history, and settings are processed on-device only and are never transmitted. The only data stored on a server is optional: if you vote or post on the in-app ideas board, your posts, votes, app version and platform are kept under an anonymous ID, and you can delete them in the app. The app contacts Expo's update service on launch, which makes your IP address and app/device version visible to Expo as our processor; this is used to deliver updates, not to build a profile of you. This matches Hayya's Google Play Data safety declaration.
       </div>
     </div>
   </main>
