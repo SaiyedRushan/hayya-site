@@ -616,13 +616,18 @@ function swapImage(img, src, alt) {
   });
 }
 
+// data-tabs="aw" drives #aw-img, "wear" #wear-img, "tv" #tv-img (and #tv-cap,
+// the line under the TV that says what the chosen screen does).
 for (const group of $$('[data-tabs]')) {
-  const img = group.dataset.tabs === 'aw' ? $('#aw-img') : $('#wear-img');
+  const img = $(`#${group.dataset.tabs}-img`);
+  const cap = $(`#${group.dataset.tabs}-cap`);
+  if (!img) continue;
   const tabs = $$('button', group);
   tabs.forEach((tab, i) => {
     tab.addEventListener('click', () => {
       tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
       swapImage(img, tab.dataset.src, tab.dataset.alt);
+      if (cap && tab.dataset.cap) cap.textContent = tab.dataset.cap;
     });
     tab.addEventListener('keydown', (e) => {
       const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;

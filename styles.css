@@ -152,7 +152,9 @@ img { max-width: 100%; }
   .nav-links { gap: 18px; }
 }
 
-@media (max-width: 940px) {
+/* The home page's links to its own sections. With all of them shown the menu is about
+   960px wide, so they go below 1000px; Blog and the social icons stay until 640px. */
+@media (max-width: 1000px) {
   .nav-only-wide { display: none; }
 }
 

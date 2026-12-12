@@ -73,6 +73,17 @@ Which files, and their order, are set at the top of the script. It falls back to
 `store/screenshots-ios-1284x2778` folder if the revamp one isn't there. Needs `cwebp`
 (`brew install webp`); `sips` is built into macOS.
 
+### TV screens
+
+```bash
+tools/sync-tv.sh [path-to-hayya-tv-repo]
+```
+
+Writes `tv/` (five 1600x900 WebPs) from the TV app's store screenshots in
+`../samsung-tv/hayya-tv/store`: four from `appletv/`, and the screensaver from the Android
+TV set. The Shows and films capture is left out because its posters show people. The `#tv`
+section on the home page shows them in a drawn TV, one per tab.
+
 ## The home page
 
 `index.html` is the markup, `home.css` its styles (on top of the shared `styles.css`), and
@@ -89,6 +100,8 @@ Which files, and their order, are set at the top of the script. It falls back to
   five. They're the app's own ringtones, encoded to MP3.
 - **Every duʿā** from `data/duas.json`.
 - **The Wear OS face picker** loads one of `watch/faces/*.webp` per choice.
+- **The TV section** (`#tv`) swaps `tv/*.webp` in the drawn TV and the line under it from
+  each tab's `data-src` and `data-cap`. The same tab code drives the watch screens.
 
 Fonts are the app's own, Amiri and Figtree, served from `assets/fonts/` (`assets/fonts.css`).
 
