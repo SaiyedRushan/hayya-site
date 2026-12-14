@@ -2,6 +2,47 @@
  "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu and ghusl guides are written by tools/build-wudu-guide.py and tools/build-ghusl-guide.py). Five posts were first published on Learn Quran; since Learn Quran stopped (2026-12-13), Hayya is their home and learn-quran.app sends its blog here. A post with a \"source\" was first published elsewhere and names that page as its canonical URL.",
  "posts": [
   {
+   "slug": "recite-what-youve-memorized-in-your-salah",
+   "title": "Recite What You've Memorised in Your Salah (A Reminder to Myself First)",
+   "summary": "The fear of making a mistake pushes us back to the same few surahs. Why reciting what you're still learning in salah keeps it alive.",
+   "date": "2026-12-14",
+   "readingMinutes": 2,
+   "arabic": "وَٱلَّذِينَ جَـٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+   "arabicMeaning": "And those who strive for Us, We will surely guide them to Our ways. And indeed, Allāh is with the doers of good.",
+   "arabicRef": "Al-ʿAnkabūt 29:69",
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Before this is advice to anyone else, it's a reminder to myself."
+    },
+    {
+     "type": "paragraph",
+     "text": "I'll be honest: I get scared. When I stand in salah and think about reciting something I've been memorising, there's a real fear that I'll slip: forget a word, mix up a verse. And that fear is sneaky. It quietly pushes me back to the same handful of short surahs I've known forever, the ones I can recite on autopilot without any risk."
+    },
+    {
+     "type": "paragraph",
+     "text": "But reciting on autopilot isn't really facing anything. And keeping what I've memorised alive means I have to face the fear, not hide from it."
+    },
+    {
+     "type": "paragraph",
+     "text": "So here's what I keep telling myself. What counts is the effort. Making a mistake in salah while sincerely trying is not a failure. It's the price of actually challenging yourself. The real loss is staying comfortable, reciting the same four surahs on repeat, and slowly letting everything else I worked to memorise fade away."
+    },
+    {
+     "type": "paragraph",
+     "text": "Salah is the best place to keep memorisation fresh, because it's built into the day and it demands your presence. So challenge yourself there. Don't recite on autocomplete. Reach for the surah you're less sure of. When you stumble on a word (and you will), take note of it instead of being discouraged. That stumble just showed you a weak spot, and a weak spot you can see is one you can drill."
+    },
+    {
+     "type": "paragraph",
+     "text": "That's why Hayya lets you tap a word you trip over and save it, so you can come back to your saved words on the Learn tab and drill those spots later. Between prayers, recite the surah with the words hidden to check yourself. The more angles you review from, the more solid it becomes."
+    },
+    {
+     "type": "paragraph",
+     "text": "Face the fear. Put in the effort. Let your salah be the place your memorisation lives, not just where your safest surahs go on repeat."
+    }
+   ],
+   "bridge": "Hayya helps with the step that makes a surah stick: reciting it in your next prayer. Open Qur’an, tap Memorise surahs and mark the surah you’re learning. Hayya then puts a section of it on your Home screen to recite in your next prayer."
+  },
+  {
    "slug": "why-turning-quran-memorization-into-a-game-works",
    "title": "Why Turning Qur'an Memorisation Into a Game Actually Works",
    "summary": "Fill in the blanks, putting ayahs in order, guessing the meaning and a picture for each ayah each fix a different way memorisation slips.",
