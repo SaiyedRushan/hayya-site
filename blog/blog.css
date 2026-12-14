@@ -16,6 +16,8 @@
 /* Date, reading time, and where a post was first published. Spaced, not joined with dots. */
 .doc .post-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 28px; font-size: 14px; color: var(--muted); }
 .doc .post-meta a { color: var(--green); text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .3); text-underline-offset: 3px; }
+/* Links inside a post's own text: always underlined, since a phone has no hover. */
+.doc .post > p:not([class]) a, .doc .post > ul a, .doc .post aside a { color: var(--green); text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .3); text-underline-offset: 3px; }
 
 /* Arabic inside English text: Amiri, a size up, kept in its own direction. */
 .ar { font-family: var(--serif); font-size: 1.28em; line-height: 1; unicode-bidi: isolate; }

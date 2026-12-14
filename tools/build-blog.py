@@ -8,7 +8,8 @@ Writes the blog from data/blog.json:
 
 Post bodies are blocks (heading, paragraph, list, callout), the same model the
 Learn Quran site uses, so a post can be copied across as it is. Inline text takes
-**bold** and *italic*, and runs of Arabic are set in Amiri, a size up.
+**bold**, *italic* and [links](https://...), and runs of Arabic are set in Amiri, a
+size up. A link to another site opens in a new tab.
 
 A post with a "source" was first published elsewhere: its page links there and
 names it as the canonical URL, so search engines don't treat it as a copy.
@@ -30,6 +31,9 @@ POSTS = json.loads((ROOT / 'data/blog.json').read_text())['posts']
 ARABIC = '؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿'
 ARABIC_RUN = re.compile(f'([{ARABIC}][{ARABIC}\\s]*)')
 TAG = re.compile(r'(<[^>]+>)')
+# [words](address): a full https address, a site path (/x) or another post's slug.
+# No quotes or spaces in the address, so it can never break out of href="".
+LINK = re.compile(r'\[([^\]]+)\]\((https?://[^\s)"<>]+|/[^\s)"<>]*|[a-z0-9-]+)\)')
 
 STORE_IOS = 'https://apps.apple.com/ca/app/hayya-prayer-alarm/id6795738268'
 STORE_PLAY = 'https://play.google.com/store/apps/details?id=com.saiyedrushan.hayya'
@@ -41,8 +45,15 @@ def nice_date(iso):
 
 
 def inline(text):
-    """Escapes the text, then turns **bold**, *italic* and Arabic runs into markup."""
+    """Escapes the text, then turns links, **bold**, *italic* and Arabic runs into markup."""
     out = html.escape(text, quote=False)
+
+    def link(m):
+        words, href = m.group(1), m.group(2)
+        external = ' target="_blank" rel="noopener"' if href.startswith('http') else ''
+        return f'<a href="{href}"{external}>{words}</a>'
+
+    out = LINK.sub(link, out)
     out = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', out)
     out = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', out)
 

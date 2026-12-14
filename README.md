@@ -128,8 +128,8 @@ python3 tools/build-blog.py
 
 Writes `blog/index.html` and one page per post from `data/blog.json`. A post is a list of
 blocks (heading, paragraph, list, callout), the same model as the Learn Quran site, so a post
-can be copied across unchanged; inline `**bold**` and `*italic*` work, and Arabic is set in
-Amiri automatically. Each post opens with an ayah or hadith (`arabic`, `arabicMeaning`,
+can be copied across unchanged; inline `**bold**`, `*italic*` and `[words](https://...)` links
+work (a link to another site opens in a new tab), and Arabic is set in Amiri automatically. Each post opens with an ayah or hadith (`arabic`, `arabicMeaning`,
 `arabicRef`; ayat and meanings from Quran.com, Sahih International) and ends with a `bridge`:
 the Hayya feature that does what the post teaches.
 

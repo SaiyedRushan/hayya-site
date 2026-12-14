@@ -2,6 +2,71 @@
  "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu and ghusl guides are written by tools/build-wudu-guide.py and tools/build-ghusl-guide.py). Five posts were first published on Learn Quran; since Learn Quran stopped (2026-12-13), Hayya is their home and learn-quran.app sends its blog here. A post with a \"source\" was first published elsewhere and names that page as its canonical URL.",
  "posts": [
   {
+   "slug": "why-turning-quran-memorization-into-a-game-works",
+   "title": "Why Turning Qur'an Memorisation Into a Game Actually Works",
+   "summary": "Fill in the blanks, putting ayahs in order, guessing the meaning and a picture for each ayah each fix a different way memorisation slips.",
+   "date": "2026-12-14",
+   "readingMinutes": 4,
+   "arabic": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+   "arabicMeaning": "And We have certainly made the Qur'ān easy for remembrance, so is there any who will remember?",
+   "arabicRef": "Al-Qamar 54:17",
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "I'll be honest: for a long time, my memorisation routine was just repetition. Read the verse, repeat it, repeat it again, and hope it sticks. And it does stick, until it doesn't. Anyone who has memorised even a small portion of the Qur'an knows the specific ways it slips. You're reciting smoothly and suddenly one word just vanishes. Or you finish an ayah and completely blank on which one comes next. Or you catch yourself reciting sounds without really knowing what you're saying."
+    },
+    {
+     "type": "paragraph",
+     "text": "What changed my perspective was realising that each of those failures is a *specific* problem, and each one can be trained with a specific kind of practice. That's what I mean by turning memorisation into a game: practice aimed at the exact place your memory is weak, done with the same respect you'd bring to any sitting with the Qur'an."
+    },
+    {
+     "type": "heading",
+     "text": "Fill in the blanks: for the words that vanish"
+    },
+    {
+     "type": "paragraph",
+     "text": "When you always recite a verse from start to finish, your memory leans on momentum. The weak words hide behind the strong ones. A fill-in-the-blank exercise takes away that crutch: the verse appears with a word missing, and your mind has to produce it cold. The words you consistently miss get exposed immediately, and those are exactly the words that would have failed you mid-recitation. Instead of repeating the whole verse ten more times, you spend your effort precisely where your memory is weakest."
+    },
+    {
+     "type": "heading",
+     "text": "Putting the ayahs in order: for knowing what comes before and after"
+    },
+    {
+     "type": "paragraph",
+     "text": "This one humbled me. You can \"know\" a surah in the sense that if someone starts a verse, you can finish it. But ask yourself what comes *after* a given ayah, with no prompt, and you freeze. That's chain memory: each verse only exists as a link to the next. Arranging shuffled verses back into order forces you to build a map of the surah instead of just a chain. You start to know where you are in the surah at any moment, which is exactly what you need when your mind wanders mid-recitation and you have to find your place again."
+    },
+    {
+     "type": "heading",
+     "text": "Guess the meaning: for understanding what you're reciting"
+    },
+    {
+     "type": "paragraph",
+     "text": "For those of us who don't speak Arabic, this might be the most important one. When you connect words to their meanings, every verse gains anchors. You're no longer holding a sequence of sounds; you're holding a message, and the words attach themselves to it. I've found that verses I understand are dramatically harder to forget, and reciting them feels completely different, because I'm present in what I'm saying rather than just producing it."
+    },
+    {
+     "type": "heading",
+     "text": "A picture for each ayah: for seeing the meaning and the order"
+    },
+    {
+     "type": "paragraph",
+     "text": "This is the newest part of my own revision. I've been making videos for the surahs of the last juz: the full recitation, with one picture drawn for each ayah and the meaning of each word on screen. Once an ayah has a picture, I remember both what it means and where it sits."
+    },
+    {
+     "type": "paragraph",
+     "text": "Surah An-Nazi'at is a good example. When I reach ayah 30, *\"And after that He spread the earth\"*, its picture comes back before the words do, and the pictures that follow lead me on to ayah 32, *\"And the mountains He set firmly.\"* The picture carries the meaning, and the order of the pictures carries the order of the ayahs. That helps with two of the problems above at once."
+    },
+    {
+     "type": "paragraph",
+     "text": "You can [watch the whole of Surah An-Nazi'at](https://www.instagram.com/reel/DfPVfsIsz8F/), all 46 ayahs in just under five minutes. Surahs 78 to 99 each have one, and in Hayya you'll find each surah's video under its name. New ones go up on Hayya's Instagram, TikTok and YouTube as they're made."
+    },
+    {
+     "type": "paragraph",
+     "text": "None of this replaces the traditional path: a teacher, consistent repetition, reciting what you've memorised in your salah. But games like these tighten the weak points *between* sittings. They work because they make you remember instead of re-read: you're constantly being asked to produce, place, picture and understand what you've memorised. That effort is what makes it stay."
+    }
+   ],
+   "bridge": "Mark the surahs you know in Memorise and recite them with the words hidden to check yourself. Surahs 78 to 99 each have a video with a picture for each ayah, under the surah's name."
+  },
+  {
    "slug": "how-to-make-wudu",
    "handwritten": true,
    "title": "How to make wudu, step by step, and what each madhab requires",
