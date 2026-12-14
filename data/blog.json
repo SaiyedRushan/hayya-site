@@ -2,6 +2,47 @@
  "_about": "The blog. tools/build-blog.py writes blog/index.html and a page per post from this file (a post marked handwritten keeps its own page; the wudu and ghusl guides are written by tools/build-wudu-guide.py and tools/build-ghusl-guide.py). Five posts were first published on Learn Quran; since Learn Quran stopped (2026-12-13), Hayya is their home and learn-quran.app sends its blog here. A post with a \"source\" was first published elsewhere and names that page as its canonical URL.",
  "posts": [
   {
+   "slug": "why-learn-the-99-names-of-allah",
+   "title": "Why Learning the 99 Names of Allah Deserves a Place in Your Routine",
+   "summary": "Learning the names of Allah changes how you make dua. How to learn them a few at a time and use each one that same week.",
+   "date": "2026-12-14",
+   "readingMinutes": 2,
+   "arabic": "إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمَا مِائَةً إِلاَّ وَاحِدًا مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
+   "arabicMeaning": "Allah has ninety-nine names, i.e. one-hundred minus one, and whoever knows them will go to Paradise.",
+   "arabicRef": "Sahih al-Bukhari 2736",
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "There's a well-known hadith that whoever learns and internalizes the names of Allah is promised Jannah ([Sahih al-Bukhari 2736](https://sunnah.com/bukhari:2736)). That alone should stop us in our tracks. Of all the things we memorise in our lives (passwords, phone numbers, song lyrics from years ago), how much space have we given to the names of the One who created us?"
+    },
+    {
+     "type": "paragraph",
+     "text": "But I don't think the reward is the whole story. I think the reward points at something deeper: you cannot learn the names of Allah without your relationship with Him changing."
+    },
+    {
+     "type": "paragraph",
+     "text": "Every name is a doorway. When you learn that He is Al-Ghaffar, the repeatedly Forgiving, your sins stop feeling like a dead end. When you learn He is Ar-Razzaq, the Provider, the anxiety about rizq loosens its grip. When you know Him as Al-Wadud, the Loving, worship stops being a checklist and starts being a relationship. The names aren't trivia to memorise. They're how Allah has described Himself to us, so that we can know who we're talking to when we raise our hands in dua."
+    },
+    {
+     "type": "paragraph",
+     "text": "And that's the practical part I want to focus on: the Qur'an teaches us to call on Allah by His beautiful names: *\"And to Allāh belong the best names, so invoke Him by them\"* ([Al-Aʿrāf 7:180](https://quran.com/7/180)). Your duas change when you match the name to the need. Asking for forgiveness? Call on Al-Ghafur. Asking for guidance? Call on Al-Hadi. It turns dua from a script into a conversation."
+    },
+    {
+     "type": "paragraph",
+     "text": "If you want to actually learn them, here's what I'd suggest: don't try to swallow all ninety-nine at once. Take them in small batches, three to five at a time. Learn the meaning, not just the Arabic. And then use each name in your dua that same week, because a name you've called on is a name you won't forget. That's active recall in its most blessed form: retrieval with your heart, not just your head."
+    },
+    {
+     "type": "paragraph",
+     "text": "Memorising the Qur'an and learning the names of Allah feed each other, too. The names appear constantly at the ends of ayat. Once you know them, those verse endings stop being a blur and start confirming what you already know about Him."
+    },
+    {
+     "type": "paragraph",
+     "text": "May Allah make us among those who know Him by His names, call on Him by them, and meet Him having been shaped by them."
+    }
+   ],
+   "bridge": "On the Learn tab, a game matches the 99 names of Allah to their meanings, ten at a time, so you can learn them in small batches. For all 99 as flashcards and quizzes, Hayya links to a free deck on MugUp."
+  },
+  {
    "slug": "recite-what-youve-memorized-in-your-salah",
    "title": "Recite What You've Memorised in Your Salah (A Reminder to Myself First)",
    "summary": "The fear of making a mistake pushes us back to the same few surahs. Why reciting what you're still learning in salah keeps it alive.",
