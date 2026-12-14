@@ -133,9 +133,13 @@ Amiri automatically. Each post opens with an ayah or hadith (`arabic`, `arabicMe
 `arabicRef`; ayat and meanings from Quran.com, Sahih International) and ends with a `bridge`:
 the Hayya feature that does what the post teaches.
 
-- A post with a `source` was first published on Learn Quran. Its page links there and uses
-  that URL as its canonical address, so search engines don't count it as a copy. Those pages
-  stay out of `sitemap.xml` for the same reason.
+- Five posts (transliteration, the qirāʾāt, tajweed, stopping signs, Juz ʿAmma) were first
+  published on Learn Quran. Learn Quran stopped on 2026-12-13, so they no longer carry a
+  `source`: Hayya is their canonical home, they are in `sitemap.xml`, and learn-quran.app
+  redirects its blog pages to them (its `vercel.json`).
+- A post with a `source` was first published elsewhere. Its page links there and uses that
+  URL as its canonical address, so search engines don't count it as a copy. Such a page
+  stays out of `sitemap.xml` for the same reason.
 - A post marked `handwritten` (the hifz guide) keeps its own page in `blog/`; the script only
   lists it. Edit that page by hand.
 - The wudu guide (`blog/how-to-make-wudu.html`) is written by `tools/build-wudu-guide.py`, which holds
