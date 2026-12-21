@@ -24,6 +24,9 @@ TITLE = 'How to make wudu, step by step, and what each madhab requires'
 SUMMARY = ('Every step of wudu with a picture, and for each one, whether the Hanafi, Maliki, Shafiʿi and '
            'Hanbali madhabs count it as required, sunnah or recommended. With the Qur’an, hadith and fiqh '
            'books behind each ruling.')
+# Shorter than TITLE and SUMMARY, for search results (the page itself shows TITLE and SUMMARY).
+HEAD_TITLE = 'How to make wudu: 11 steps and what each madhab requires | Hayya'
+DESCRIPTION = 'How to make wudu in 11 steps, with pictures, and whether the Hanafi, Maliki, Shafiʿi and Hanbali madhabs count each one as required or sunnah.'
 DATE = '2026-11-26'
 MODIFIED = '2026-11-27'
 MINUTES = 10
@@ -387,7 +390,7 @@ def page():
     groups = [(f'{i}. {s["title"]}', s['rows'], f'step-{i}') for i, s in enumerate(STEPS, 1)] + [
         ('The whole wudu', WHOLE_ROWS, 'whole')]
     ld = json.dumps({
-        '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': SUMMARY,
+        '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': DESCRIPTION,
         'datePublished': DATE, 'dateModified': MODIFIED, 'url': url, 'mainEntityOfPage': url,
         'image': f'{SITE}/blog/img/wudu-hands.jpg', 'inLanguage': 'en',
         'author': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/'},
@@ -400,15 +403,15 @@ def page():
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{e(TITLE)} | Hayya</title>
-  <meta name="description" content="{e(SUMMARY)}" />
+  <title>{e(HEAD_TITLE)}</title>
+  <meta name="description" content="{e(DESCRIPTION)}" />
   <link rel="canonical" href="{url}" />
   <meta name="theme-color" content="#0c2b21" />
 
 {icons}  <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Hayya" />
-  <meta property="og:title" content="{e(TITLE)}" />
-  <meta property="og:description" content="{e(SUMMARY)}" />
+  <meta property="og:title" content="{e(HEAD_TITLE)}" />
+  <meta property="og:description" content="{e(DESCRIPTION)}" />
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{SITE}/blog/img/wudu-hands.jpg" />
   <meta name="twitter:card" content="summary_large_image" />

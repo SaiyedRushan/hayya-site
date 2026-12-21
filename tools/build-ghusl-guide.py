@@ -31,6 +31,9 @@ SITE = 'https://hayyaprayer.com'
 TITLE = 'How to do ghusl, step by step, and what each madhab requires'
 SUMMARY = ('When ghusl is required, how the Prophet ﷺ did it step by step, and for each step whether the '
            'Hanafi, Maliki, Shafiʿi and Hanbali madhabs count it as required, sunnah or recommended.')
+# Shorter than TITLE and SUMMARY, for search results (the page itself shows TITLE and SUMMARY).
+HEAD_TITLE = 'How to do ghusl: 8 steps and what each madhab requires | Hayya'
+DESCRIPTION = 'When ghusl is required, the 8 steps as the Prophet ﷺ did them, and what the Hanafi, Maliki, Shafiʿi and Hanbali madhabs require at each one.'
 DATE = '2026-11-26'
 MODIFIED = '2026-11-27'
 MINUTES = 9
@@ -180,7 +183,7 @@ def page():
     url = f'{SITE}/blog/{SLUG}'
     e = lambda s: html.escape(s, quote=True)
     ld = json.dumps({
-        '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': SUMMARY,
+        '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': TITLE, 'description': DESCRIPTION,
         'datePublished': DATE, 'dateModified': MODIFIED, 'url': url, 'mainEntityOfPage': url,
         'image': f'{SITE}/assets/og-image.png', 'inLanguage': 'en',
         'author': {'@type': 'Organization', 'name': 'Hayya', 'url': f'{SITE}/'},
@@ -193,15 +196,15 @@ def page():
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{e(TITLE)} | Hayya</title>
-  <meta name="description" content="{e(SUMMARY)}" />
+  <title>{e(HEAD_TITLE)}</title>
+  <meta name="description" content="{e(DESCRIPTION)}" />
   <link rel="canonical" href="{url}" />
   <meta name="theme-color" content="#0c2b21" />
 
 {icons}  <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Hayya" />
-  <meta property="og:title" content="{e(TITLE)}" />
-  <meta property="og:description" content="{e(SUMMARY)}" />
+  <meta property="og:title" content="{e(HEAD_TITLE)}" />
+  <meta property="og:description" content="{e(DESCRIPTION)}" />
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{SITE}/assets/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
