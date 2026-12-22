@@ -13,12 +13,14 @@
     ]
   },
   "android": {
+    "version": "1.4.4",
     "notes": [
-      "One time limit for a group of apps, and the time you have saved.",
-      "Smoother swipes, your phone’s own time wheels, and taps that sound right away.",
-      "Choose a background: a star pattern, deep green, or a sky that changes with the prayer times.",
-      "Edit your adhkar lists, with 57 new duas, the duas of the prayer and durood on the Prophet ﷺ.",
-      "Qur’an grammar lessons on the Learn tab."
+      "Count your dhikr on a tasbih, with 6 kinds of beads you can feel and hear.",
+      "Use the sound of a video from your photos as your ringtone (Android 10 and newer).",
+      "Take a course on telling people about Islam: 8 short lessons and a badge.",
+      "Pull Home down to find any page, surah or setting.",
+      "Pick from 5 button sounds.",
+      "41 Qur’an reciters and 12 adhans to choose from."
     ]
   }
 }
