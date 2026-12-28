@@ -1,0 +1,3098 @@
+{
+ "courses": [
+  {
+   "id": "dawah",
+   "title": "Daʿwah: telling people about Islam",
+   "line": "How to start, what to say, and what to do when you don’t know the answer.",
+   "badge": {
+    "title": "Daʿwah",
+    "line": "You finished all 8 lessons of “Telling people about Islam”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "What daʿwah means",
+     "line": "It is an invitation, and people can say no",
+     "picture": "door",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Daʿwah means “invitation”",
+       "lines": [
+        "When you tell someone about Islam, you are inviting them to look at it. They can say yes, no, or not now.",
+        "You don’t need to be a scholar or a good speaker to invite someone. You need to be kind, and honest about what you know."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        16,
+        125
+       ],
+       "title": "How Allah says to do it",
+       "note": "Three things are named here: wisdom, good instruction, and arguing only in the best way. The rest of this course is about what those look like in a real conversation."
+      },
+      {
+       "kind": "sort",
+       "title": "An invitation, or pressure?",
+       "ask": "Read what someone says, then choose which one it is.",
+       "bins": [
+        "An invitation",
+        "Pressure"
+       ],
+       "cards": [
+        {
+         "text": "“Would you like to see how we pray?”",
+         "bin": 0,
+         "why": "They can easily say no to this."
+        },
+        {
+         "text": "“You have to decide today.”",
+         "bin": 1,
+         "why": "Nobody can think properly about something this big with a deadline."
+        },
+        {
+         "text": "“I’m reading this. Do you want to borrow it after me?”",
+         "bin": 0,
+         "why": "It offers something and leaves the choice to them."
+        },
+        {
+         "text": "“If you were really my friend, you would listen.”",
+         "bin": 1,
+         "why": "Now they have to listen to stay your friend."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You invite a colleague to visit the mosque. They say, “Not today, maybe another time.” What do you do?",
+       "choices": [
+        "Say that’s fine, and stay friendly",
+        "Quickly explain why they should come",
+        "Ask them what they are afraid of"
+       ],
+       "notes": [
+        "They said not today. If you carry on, they learn that you don’t listen.",
+        "They never said they were afraid. This would feel like blame."
+       ],
+       "why": "An invitation can be turned down. If you take a “no” well, they will be happy to talk to you again."
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Your part, and Allah’s part",
+     "line": "Why you don’t have to convince anyone",
+     "picture": "plant",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Convincing them is not your job",
+       "lines": [
+        "You might stay quiet because you worry that you won’t convince the other person.",
+        "You can plant a seed and water it. You can’t make it grow. Talking about Islam is like that too, and the Qur’an says so to the Prophet ﷺ himself."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        28,
+        56
+       ],
+       "title": "Only Allah guides",
+       "note": "This was said to the Prophet ﷺ. Even he could not put faith in someone’s heart because he wanted it for them."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        88,
+        21
+       ],
+       "to": 22,
+       "title": "So what is your part?",
+       "note": "To remind people. Not to control what they do next."
+      },
+      {
+       "kind": "sort",
+       "title": "Whose part is it?",
+       "ask": "Choose who each one belongs to.",
+       "bins": [
+        "My part",
+        "Allah’s part"
+       ],
+       "cards": [
+        {
+         "text": "Speaking clearly and kindly",
+         "bin": 0,
+         "why": "You choose your words and your tone."
+        },
+        {
+         "text": "Changing what is in someone’s heart",
+         "bin": 1,
+         "why": "“Allāh guides whom He wills” (Al-Qasas 28:56)."
+        },
+        {
+         "text": "Telling the truth about what Islam teaches",
+         "bin": 0,
+         "why": "That means saying only what you know."
+        },
+        {
+         "text": "Making duʿā for them",
+         "bin": 0,
+         "why": "You can always do this, even when they don’t want to talk."
+        },
+        {
+         "text": "Knowing who will be guided in the end",
+         "bin": 1,
+         "why": "“He is most knowing of the [rightly] guided” (Al-Qasas 28:56). So never write anyone off."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You explained Islam to a friend as well as you could. They weren’t interested. Did you fail?",
+       "choices": [
+        "No, I did my part",
+        "Yes, someone better would have convinced them",
+        "Yes, unless I keep going until they agree"
+       ],
+       "notes": [
+        "No one speaks better than the Prophet ﷺ, and Allah told him he does not guide whom he likes.",
+        "Al-Ghashiyah 88:22 says, “You are not over them a controller.”"
+       ],
+       "why": "You were asked to remind people, and you did. What happens in their heart is with Allah."
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Say it gently",
+     "line": "The same answer can bring someone closer or push them away",
+     "picture": "bubbles",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "How would you speak to Pharaoh?",
+       "lines": [
+        "Allah sent Musa and his brother Harun to Pharaoh, a cruel king who kept their people as slaves.",
+        "Before you go on, guess: what kind of voice were they told to use?"
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        20,
+        43
+       ],
+       "to": 44,
+       "title": "Gentle speech, even with him",
+       "note": "If Pharaoh was to be spoken to gently, then so is your neighbour, your classmate and your cousin."
+      },
+      {
+       "kind": "tones",
+       "title": "One question, three answers",
+       "ask": "At dinner, a friend asks why you don’t drink alcohol. Tap each answer to see what your friend hears.",
+       "tones": [
+        {
+         "name": "Telling off",
+         "says": "“Because it’s wrong. You shouldn’t drink it either.”",
+         "hears": "“You are a bad person.” They won’t ask you anything again.",
+         "lands": "bad"
+        },
+        {
+         "name": "Lecture",
+         "says": "“Good question. There are eleven points I’d like to go through…”",
+         "hears": "They wanted one sentence. By the third point they have stopped listening.",
+         "lands": "soso"
+        },
+        {
+         "name": "Answer",
+         "says": "“My faith asks me not to, and I’m happier without it. I can tell you more if you like.”",
+         "hears": "They got a real answer, and they can ask for more if they want it.",
+         "lands": "good"
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        3,
+        159
+       ],
+       "title": "Why people stayed close to him",
+       "note": "This is about the Prophet ﷺ. The truth he brought would have been the same, but if he had been harsh, people would have left."
+      },
+      {
+       "kind": "ask",
+       "ask": "Someone at work makes a joke about fasting. What is the best thing to say first?",
+       "choices": [
+        "“It does sound strange at first! Do you want to know why we do it?”",
+        "“That’s offensive.”",
+        "Nothing. Walk away."
+       ],
+       "notes": [
+        "It may have been. But they may only be curious, and a calm reply is how you find out.",
+        "Then they don’t learn why you fast, or why you left."
+       ],
+       "why": "You stayed calm and offered them a real answer. Now it’s easy for them to ask."
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Explain Islam in one minute",
+     "line": "Four sentences to know by heart",
+     "picture": "lanterns",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "“So what do Muslims believe?”",
+       "lines": [
+        "One day someone will ask you this, and you’ll have about a minute.",
+        "You can answer it in four sentences. On the next screen, you’ll put them in order."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Build the answer",
+       "ask": "Tap the sentence that should come first, then the next one.",
+       "parts": [
+        {
+         "text": "There is one God, who made everything.",
+         "why": "Everything else depends on this, so it goes first (Az-Zumar 39:62)."
+        },
+        {
+         "text": "Only He should be worshipped.",
+         "why": "He made everything, so worship belongs to Him alone (Al-Anbya 21:25)."
+        },
+        {
+         "text": "He sent prophets to teach people this. The last one was Muhammad ﷺ.",
+         "why": "This is how people came to know it (Al-Ahzab 33:40)."
+        },
+        {
+         "text": "After we die, He will judge us all fairly.",
+         "why": "This is why what we do now matters (Al-Anbya 21:47)."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        112,
+        1
+       ],
+       "to": 4,
+       "title": "“Who is Allah?”, in four short ayahs",
+       "note": "If someone asks you who Allah is, you can read them this. You may already know it in Arabic. Learn what it means in your own language too."
+      },
+      {
+       "kind": "flip",
+       "title": "Use words they know",
+       "ask": "You may know these words. The person you are talking to probably doesn’t. Tap each one to see a plain way to say it.",
+       "cards": [
+        {
+         "front": "Tawḥīd",
+         "back": "God is one. He has no partner and no equal."
+        },
+        {
+         "front": "Ākhirah",
+         "back": "The life after this one."
+        },
+        {
+         "front": "Risālah",
+         "back": "God’s message, sent to people through prophets."
+        },
+        {
+         "front": "Sunnah",
+         "back": "The way the Prophet Muhammad ﷺ lived and taught."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "A classmate asks, “Is Allah a different god from the one Christians and Jews believe in?”",
+       "choices": [
+        "“No. Allah is the Arabic word for God, the one who made everything.”",
+        "“Yes, He is the god of the Muslims.”",
+        "“It’s complicated.”"
+       ],
+       "notes": [
+        "The Qur’an tells Muslims to say, “our God and your God is one” (Al-ʿAnkabut 29:46).",
+        "It has a short answer, and they asked you for it."
+       ],
+       "why": "We believe there is only one God. You can add that we understand some things about Him differently."
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "Begin with what you share",
+     "line": "Talking with Christians and Jews",
+     "picture": "bridge",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You already agree on a lot",
+       "lines": [
+        "If the person you’re talking to is Christian or Jewish, you both believe in one God, in prophets, and in books that God sent.",
+        "So begin there. The Qur’an tells us to."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        3,
+        64
+       ],
+       "title": "Come to what we share",
+       "note": "“People of the Scripture” means Jews and Christians. The first thing they are invited to is to worship God alone."
+      },
+      {
+       "kind": "sort",
+       "title": "Do Muslims believe this?",
+       "ask": "You may be asked about any of these. Choose yes or no.",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "Jesus is the Messiah, the son of Mary",
+         "bin": 0,
+         "why": "The Qur’an calls him that in Ali ʿImran 3:45."
+        },
+        {
+         "text": "Jesus is the son of God",
+         "bin": 1,
+         "why": "“He neither begets nor is born” (Al-Ikhlas 112:3)."
+        },
+        {
+         "text": "Noah, Abraham and David were prophets",
+         "bin": 0,
+         "why": "All three are named in An-Nisa 4:163."
+        },
+        {
+         "text": "God gave Moses a book",
+         "bin": 0,
+         "why": "The Torah (Al-Baqarah 2:87)."
+        },
+        {
+         "text": "God has a partner",
+         "bin": 1,
+         "why": "“Nor is there to Him any equivalent” (Al-Ikhlas 112:4)."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Maria",
+       "turns": [
+        {
+         "them": "I’m Christian. I suppose we believe completely different things.",
+         "replies": [
+          {
+           "text": "Some things are different. But we both believe in one God, who sent Abraham, Moses and Jesus.",
+           "good": true,
+           "note": "It’s true, it’s friendly, and it doesn’t hide that there are differences."
+          },
+          {
+           "text": "Yes, and what you believe is wrong.",
+           "note": "You haven’t told her anything about Islam yet, and she already has to defend herself."
+          },
+          {
+           "text": "Not really. It’s all the same.",
+           "note": "This is kind, but it isn’t true. Later she’ll feel you misled her."
+          }
+         ]
+        },
+        {
+         "them": "Wait, Muslims believe in Jesus?",
+         "replies": [
+          {
+           "text": "We do. We believe he was a great prophet, and that God alone is worshipped.",
+           "good": true,
+           "note": "Two short facts, and one of them shows her where the difference is (Al-Ma’idah 5:75)."
+          },
+          {
+           "text": "Of course. Didn’t you know that?",
+           "note": "Now she feels silly for asking."
+          }
+         ]
+        }
+       ],
+       "end": "I had no idea. Tell me more some time."
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "When you don’t know the answer",
+     "line": "Three good words: “I don’t know”",
+     "picture": "book",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "It will happen, and it’s fine",
+       "lines": [
+        "Sooner or later, someone will ask you something you can’t answer.",
+        "That isn’t a problem. Guessing is, because they will think your guess is what Islam says."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        17,
+        36
+       ],
+       "title": "Don’t say what you don’t know",
+       "note": "We will be asked about what we heard, what we saw and what we held in our hearts. “I’m not sure” is a much safer thing to have said than a guess."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Daniel",
+       "turns": [
+        {
+         "them": "Why do you pray five times a day, and not three or four?",
+         "replies": [
+          {
+           "text": "I don’t know. Let me ask someone who does, and I’ll tell you on Friday.",
+           "good": true,
+           "note": "It’s honest, and he knows when he’ll hear from you."
+          },
+          {
+           "text": "I think it’s because we have five fingers.",
+           "note": "You made that up. Now Daniel may repeat it as something Islam teaches."
+          },
+          {
+           "text": "You shouldn’t ask questions like that.",
+           "note": "It was a fair question. Now he’ll think there is something to hide."
+          }
+         ]
+        }
+       ],
+       "end": "Sure, I’d like that."
+      },
+      {
+       "kind": "order",
+       "title": "What to do with a hard question",
+       "ask": "Tap what you would do first, then what comes next.",
+       "parts": [
+        {
+         "text": "Say “I don’t know, but I’ll find out”",
+         "why": "They get an honest answer straight away."
+        },
+        {
+         "text": "Write the question down",
+         "why": "So that you ask what they really asked, and don’t forget."
+        },
+        {
+         "text": "Ask someone who has studied Islam",
+         "why": "An imam or a teacher you trust. Ask where the answer comes from."
+        },
+        {
+         "text": "Go back and tell them",
+         "why": "They see that you took their question seriously."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "What does “I don’t know” tell the other person?",
+       "choices": [
+        "That you won’t make things up about Islam",
+        "That Islam has no answer",
+        "That you should have stayed quiet"
+       ],
+       "notes": [
+        "It only says that you don’t have the answer yet.",
+        "If only people with every answer could speak, nobody could."
+       ],
+       "why": "And it means they can believe you when you do give an answer."
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "When it turns into an argument",
+     "line": "How to calm it down, and when to stop",
+     "picture": "teapot",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You only choose your own words",
+       "lines": [
+        "Sometimes the other person gets angry, or wants to make you angry.",
+        "You can’t choose what they say. You can choose what you say next."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        41,
+        34
+       ],
+       "title": "Answer bad with better",
+       "note": "Not just with silence, and not with the same. With something better. The ayah says even an enemy can become like a close friend."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        6,
+        108
+       ],
+       "title": "Never insult what they worship",
+       "note": "The ayah gives the reason: they may insult Allah in return, without knowing what they are saying."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Alex",
+       "turns": [
+        {
+         "them": "All religion does is start wars.",
+         "replies": [
+          {
+           "text": "People have done terrible things and blamed religion. Is there something that made you think of it?",
+           "good": true,
+           "note": "You agreed with the part that is true, and asked about him."
+          },
+          {
+           "text": "You don’t know anything about history.",
+           "note": "That’s about him, not about what he said. He’ll say something worse back."
+          },
+          {
+           "text": "And what has not believing ever done for anyone?",
+           "note": "Now you’re both attacking, and nobody is listening."
+          }
+         ]
+        },
+        {
+         "them": "My grandparents had to leave their home because of one. Anyway, I don’t want to talk about it.",
+         "replies": [
+          {
+           "text": "I’m sorry that happened to them. We don’t have to.",
+           "good": true,
+           "note": "He asked to stop, so you stopped. He’ll remember that you cared."
+          },
+          {
+           "text": "But Islam says something important about that…",
+           "note": "It does. But he just asked you to stop."
+          },
+          {
+           "text": "So you have no answer?",
+           "note": "You would win the argument and lose the person."
+          }
+         ]
+        }
+       ],
+       "end": "Thanks. I didn’t expect you to say that."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        25,
+        63
+       ],
+       "title": "And if they only want to insult you",
+       "note": "You don’t have to stay for it. Say something peaceful, and leave."
+      },
+      {
+       "kind": "ask",
+       "ask": "When is it time to stop?",
+       "choices": [
+        "When they ask to, or when it has become a fight",
+        "When you have won",
+        "Not until they agree with you"
+       ],
+       "notes": [
+        "It was never a contest, so there is nothing to win.",
+        "You are there to remind them, not to control them (Al-Ghashiyah 88:21-22)."
+       ],
+       "why": "If you stop well, you can talk again another day."
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "A whole conversation",
+     "line": "Use everything you learned, then get your badge",
+     "picture": "tea",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Tea with Sam",
+       "lines": [
+        "You work with Sam. You’re having tea together, and Sam has some questions for you.",
+        "For each one, pick the reply you would give."
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Tea with Sam",
+       "who": "Sam",
+       "turns": [
+        {
+         "them": "I saw you go and pray earlier. Can I ask you about it?",
+         "replies": [
+          {
+           "text": "Of course. Ask me anything you like.",
+           "good": true,
+           "note": "Sam can ask freely now (lesson 1)."
+          },
+          {
+           "text": "Only if you’re thinking of becoming Muslim.",
+           "note": "Sam only has a question. This puts a price on asking it (lesson 1)."
+          },
+          {
+           "text": "You wouldn’t understand.",
+           "note": "Sam asked kindly. This says Sam isn’t worth an answer (lesson 3)."
+          }
+         ]
+        },
+        {
+         "them": "What do Muslims actually believe?",
+         "replies": [
+          {
+           "text": "That one God made everything, and only He should be worshipped. He sent prophets to teach us that, and Muhammad was the last.",
+           "good": true,
+           "note": "Three of your four sentences, in words Sam knows (lesson 4)."
+          },
+          {
+           "text": "It’s about tawḥīd, risālah and the ākhirah.",
+           "note": "All true, but Sam doesn’t know those words (lesson 4)."
+          },
+          {
+           "text": "How long have you got? I’ll start with the year 610.",
+           "note": "Sam asked for an answer, not a course (lesson 3)."
+          }
+         ]
+        },
+        {
+         "them": "I grew up Christian. So does Jesus mean nothing to you?",
+         "replies": [
+          {
+           "text": "He means a lot to us. We believe he was the Messiah and a messenger of God. We don’t believe he was God’s son.",
+           "good": true,
+           "note": "You began with what you share and were honest about the difference (lesson 5)."
+          },
+          {
+           "text": "We believe exactly what you believe about him.",
+           "note": "That’s not true, and Sam will find out (lesson 5)."
+          },
+          {
+           "text": "Christians have got him all wrong.",
+           "note": "Sam’s family is Christian. This is a harsh way to begin (lesson 3)."
+          }
+         ]
+        },
+        {
+         "them": "Then why does God let children get ill?",
+         "replies": [
+          {
+           "text": "That’s a big question, and I don’t want to give you a quick answer. Can I ask someone who knows more, and come back to you?",
+           "good": true,
+           "note": "Honest, and it treats the question as a serious one (lesson 6)."
+          },
+          {
+           "text": "It must be because of something their parents did.",
+           "note": "You don’t know that. It’s a guess, and a painful one to hear (lesson 6)."
+          },
+          {
+           "text": "It’s better not to think about it.",
+           "note": "Sam is thinking about it, and may have a reason to (lesson 6)."
+          }
+         ]
+        },
+        {
+         "them": "Fair enough. I’m not looking to change my religion, you know.",
+         "replies": [
+          {
+           "text": "That’s fine. I’m glad you asked me. Tea again tomorrow?",
+           "good": true,
+           "note": "You did your part. The rest is with Allah (lesson 2)."
+          },
+          {
+           "text": "You’ll be sorry one day.",
+           "note": "That’s a threat, and it’s the last thing Sam will remember (lesson 7)."
+          },
+          {
+           "text": "Then why did you waste my time?",
+           "note": "It wasn’t wasted. Sam now knows more about Islam than this morning (lesson 2)."
+          }
+         ]
+        }
+       ],
+       "end": "Yes. And I want to hear what you find out about my question."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        41,
+        33
+       ],
+       "title": "Who is better in speech?",
+       "note": "Look at what comes with inviting: doing good. People who know you will learn about Islam from how you treat them."
+      },
+      {
+       "kind": "say",
+       "title": "Three things to try this week",
+       "lines": [
+        "Say the four sentences from lesson 4 out loud, until you can do it without looking.",
+        "Make duʿā for one person you would like to talk to.",
+        "The next time someone asks you about Islam, say, “Ask me anything you like.”"
+       ],
+       "numbered": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prophets",
+   "title": "Prophets and their stories",
+   "line": "Stories from the Qur’an, and what you can learn from each one.",
+   "badge": {
+    "title": "Prophets",
+    "line": "You finished all 10 lessons of “Prophets and their stories”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "Who the prophets were",
+     "line": "People Allah chose to teach other people",
+     "picture": "path",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "A prophet is a person Allah chose",
+       "lines": [
+        "Allah chose some people to receive His message and teach it to everyone else. We call them prophets.",
+        "They ate food and walked in the markets like other people (Al-Furqan 25:20). When Muslims say a prophet’s name, they add “peace be upon him”."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        21,
+        25
+       ],
+       "title": "They all brought one message",
+       "note": "They lived in different times and spoke different languages. The first thing each of them taught was the same: worship Allah alone."
+      },
+      {
+       "kind": "flip",
+       "title": "You may know them already",
+       "ask": "These are their names in Arabic. Tap a card to see the English name.",
+       "cards": [
+        {
+         "front": "Nuh",
+         "back": "Noah"
+        },
+        {
+         "front": "Ibrahim",
+         "back": "Abraham"
+        },
+        {
+         "front": "Yusuf",
+         "back": "Joseph"
+        },
+        {
+         "front": "Musa",
+         "back": "Moses"
+        },
+        {
+         "front": "Yunus",
+         "back": "Jonah"
+        },
+        {
+         "front": "ʿIsa",
+         "back": "Jesus"
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "True or not true?",
+       "ask": "Read what someone says about the prophets, then choose.",
+       "bins": [
+        "True",
+        "Not true"
+       ],
+       "cards": [
+        {
+         "text": "The prophets were human beings",
+         "bin": 0,
+         "why": "They told their people, “We are only men like you” (Ibrahim 14:11)."
+        },
+        {
+         "text": "The prophets knew everything",
+         "bin": 1,
+         "why": "They knew what Allah told them. The Prophet ﷺ was told to say that he doesn’t know the unseen (Al-Aʿraf 7:188)."
+        },
+        {
+         "text": "Allah sent a messenger to every nation",
+         "bin": 0,
+         "why": "“We certainly sent into every nation a messenger” (An-Nahl 16:36)."
+        },
+        {
+         "text": "The Qur’an tells us about every prophet",
+         "bin": 1,
+         "why": "Allah told us about some of them and not about others (An-Nisa 4:164)."
+        },
+        {
+         "text": "Muslims believe in all of them",
+         "bin": 0,
+         "why": "“We make no distinction between any of His messengers” (Al-Baqarah 2:285)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "A friend asks, “So did each prophet start his own religion?” What do you say?",
+       "choices": [
+        "“No. They all told people to worship Allah alone.”",
+        "“Yes, and Islam is the newest one.”",
+        "“Nobody knows what the earlier ones taught.”"
+       ],
+       "notes": [
+        "Some of their laws were different (Al-Ma’idah 5:48). What they taught about Allah was the same.",
+        "We do know. Allah tells us in the ayah you just read (Al-Anbya 21:25)."
+       ],
+       "why": "From the first prophet to the last, the message was the same. You’ll see it in every story in this course."
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Adam, the first human being",
+     "line": "What he did after he made a mistake",
+     "picture": "tree",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Everyone makes mistakes",
+       "lines": [
+        "Adam, peace be upon him, was the first human being. All of us are his children.",
+        "His story shows two ways to act after you do something wrong. See if you can find both."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "What happened in the garden",
+       "beats": [
+        {
+         "text": "Allah made Adam from clay and taught him the names of all things. Then He told the angels to bow to him, and they did.",
+         "refs": [
+          [
+           38,
+           71
+          ],
+          [
+           2,
+           31
+          ],
+          [
+           2,
+           34
+          ]
+         ]
+        },
+        {
+         "text": "Iblis (Satan) refused. “I am better than him,” he said. He was made from fire, and Adam was made from clay.",
+         "refs": [
+          [
+           7,
+           12
+          ]
+         ]
+        },
+        {
+         "text": "Adam and his wife lived in Paradise. They could eat whatever they liked, but not from one tree.",
+         "refs": [
+          [
+           7,
+           19
+          ]
+         ]
+        },
+        {
+         "text": "Iblis swore that he was giving them good advice. It was a lie, and they ate from the tree.",
+         "refs": [
+          [
+           7,
+           20,
+           22
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        7,
+        23
+       ],
+       "title": "What Adam and his wife said next",
+       "note": "They didn’t blame each other, and they didn’t blame Iblis. They said they were wrong and asked Allah to forgive them. You can use these same words as a duʿā."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        2,
+        37
+       ],
+       "title": "And Allah forgave him",
+       "note": "Even the words Adam said came to him from Allah. Then Allah accepted them."
+      },
+      {
+       "kind": "sort",
+       "title": "Adam or Iblis?",
+       "ask": "Both of them disobeyed Allah. Choose who did each of these next.",
+       "bins": [
+        "Adam",
+        "Iblis"
+       ],
+       "cards": [
+        {
+         "text": "He said he had done wrong",
+         "bin": 0,
+         "why": "He and his wife both said, “We have wronged ourselves” (Al-Aʿraf 7:23)."
+        },
+        {
+         "text": "He said he was better than someone else",
+         "bin": 1,
+         "why": "“I am better than him” (Al-Aʿraf 7:12). He was talking about Adam."
+        },
+        {
+         "text": "He asked Allah to forgive him",
+         "bin": 0,
+         "why": "And Allah did (Al-Baqarah 2:37)."
+        },
+        {
+         "text": "He blamed Allah",
+         "bin": 1,
+         "why": "He told Allah, “You have put me in error” (Al-Aʿraf 7:16)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You said something unkind to your brother, and now you feel bad. What would Adam’s story tell you to do?",
+       "choices": [
+        "Admit it was wrong, and ask Allah to forgive you",
+        "Think of the reasons it was his fault",
+        "Nothing. It’s too late to fix it now"
+       ],
+       "notes": [
+        "That is what Iblis did. He looked for someone to blame.",
+        "Allah forgave Adam, and He can forgive you."
+       ],
+       "why": "Then say sorry to your brother too, because he is the one you hurt."
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Nuh and the ship",
+     "line": "He kept going when almost nobody listened",
+     "picture": "ark",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "How long would you keep trying?",
+       "lines": [
+        "Nuh (Noah), peace be upon him, asked his people to worship Allah alone. Most of them wouldn’t listen.",
+        "Before you go on, guess how many years he stayed with them."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        29,
+        14
+       ],
+       "title": "A thousand years, minus fifty",
+       "note": "That is 950 years. The flood came after all of that."
+      },
+      {
+       "kind": "story",
+       "title": "The ship",
+       "beats": [
+        {
+         "text": "Nuh spoke to his people night and day, in public and in private. They put their fingers in their ears.",
+         "refs": [
+          [
+           71,
+           5,
+           9
+          ]
+         ]
+        },
+        {
+         "text": "Allah told him to build a ship. Whenever the leaders of his people walked past, they made fun of him.",
+         "refs": [
+          [
+           11,
+           37,
+           38
+          ]
+         ]
+        },
+        {
+         "text": "Rain poured down, and springs burst out of the ground. Nuh took the believers on board, with two of every kind of creature.",
+         "refs": [
+          [
+           54,
+           11,
+           12
+          ],
+          [
+           11,
+           40
+          ]
+         ]
+        },
+        {
+         "text": "Then the rain stopped and the water went down. The ship came to rest on a mountain called Judiyy.",
+         "refs": [
+          [
+           11,
+           44
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        11,
+        42
+       ],
+       "to": 43,
+       "title": "His son said no",
+       "note": "Nuh called his own son, and his son chose the mountain. A prophet could ask the people he loved to believe. He couldn’t make them."
+      },
+      {
+       "kind": "sort",
+       "title": "Did Nuh do this?",
+       "ask": "Think back over the story, then choose.",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "Talked to people in private too",
+         "bin": 0,
+         "why": "He tried every way he could (Nuh 71:8-9)."
+        },
+        {
+         "text": "Stopped building when they laughed",
+         "bin": 1,
+         "why": "He answered them and finished the ship (Hud 11:38)."
+        },
+        {
+         "text": "Called his son to come on board",
+         "bin": 0,
+         "why": "Even as the waves were rising (Hud 11:42)."
+        },
+        {
+         "text": "Took only his family on the ship",
+         "bin": 1,
+         "why": "He took everyone who believed (Hud 11:40)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "After 950 years, only a few people believed Nuh. Did he fail?",
+       "choices": [
+        "No. He did what Allah asked him to do",
+        "Yes, because so few people listened",
+        "Yes. He should have stopped sooner"
+       ],
+       "notes": [
+        "Allah told him to warn his people (Nuh 71:1). He did that for 950 years.",
+        "Some people did believe him, and Allah saved them with him (Al-ʿAnkabut 29:15)."
+       ],
+       "why": "You decide how hard you try. You don’t decide what other people do."
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Ibrahim and the fire",
+     "line": "He was right, and everyone around him was wrong",
+     "picture": "fire",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "“What are these statues?”",
+       "lines": [
+        "The people around Ibrahim (Abraham), peace be upon him, worshipped statues. When he asked them why, they said that their fathers had done it (Al-Anbya 21:52-53).",
+        "Ibrahim didn’t think that was a good reason."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Star, moon or sun?",
+       "ask": "Ibrahim showed his people that nothing in the sky is God. Tap what he looked at first, then what came next.",
+       "parts": [
+        {
+         "text": "A star",
+         "why": "It set. “I like not those that set” (Al-An’am 6:76)."
+        },
+        {
+         "text": "The moon",
+         "why": "It was brighter, but it set too (Al-An’am 6:77)."
+        },
+        {
+         "text": "The sun",
+         "why": "It was the biggest, and it set as well (Al-An’am 6:78)."
+        },
+        {
+         "text": "The One who made them all",
+         "why": "He turned to Allah, “who created the heavens and the earth” (Al-An’am 6:79)."
+        }
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The broken statues",
+       "beats": [
+        {
+         "text": "When the people had gone away, Ibrahim broke all their statues except a large one.",
+         "refs": [
+          [
+           21,
+           57,
+           58
+          ]
+         ]
+        },
+        {
+         "text": "They asked him if he had done it. He told them to ask the statues, if statues could speak.",
+         "refs": [
+          [
+           21,
+           62,
+           63
+          ]
+         ]
+        },
+        {
+         "text": "They knew that statues can’t speak. But they wanted to defend them, so they decided to throw Ibrahim into a fire.",
+         "refs": [
+          [
+           21,
+           65,
+           68
+          ],
+          [
+           37,
+           97
+          ]
+         ]
+        },
+        {
+         "text": "Allah told the fire to be cool and safe for Ibrahim. Their plan failed.",
+         "refs": [
+          [
+           21,
+           69,
+           70
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        21,
+        69
+       ],
+       "title": "What Allah said to the fire",
+       "note": "Fire burns because Allah made it that way. When He told it not to burn Ibrahim, it didn’t."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        2,
+        127
+       ],
+       "title": "Later, he built the Kaʿbah",
+       "note": "“The House” is the Kaʿbah, which Muslims face when they pray. Ibrahim built it with his son Ismaʿil (Ishmael). Even while they were doing something this good, they asked Allah to accept it."
+      },
+      {
+       "kind": "ask",
+       "ask": "Everyone in your group chat is making fun of a classmate, and they want you to join in. What would Ibrahim’s story tell you to do?",
+       "choices": [
+        "Tell them it’s wrong, even if nobody agrees with you",
+        "Join in, because everyone else is doing it",
+        "Wait until someone older says something"
+       ],
+       "notes": [
+        "That was his people’s reason too: they did what they found others doing (Al-Anbya 21:53).",
+        "Ibrahim was a young man when he spoke up (Al-Anbya 21:60)."
+       ],
+       "why": "Something isn’t right just because everyone does it."
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "Yusuf and his brothers",
+     "line": "From the bottom of a well to the king’s storehouses",
+     "picture": "well",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "It began with a dream",
+       "lines": [
+        "Yusuf (Joseph), peace be upon him, was the son of a prophet, Yaʿqub (Jacob).",
+        "One day he told his father about a dream. His father told him not to tell his brothers (Yusuf 12:5)."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        12,
+        4
+       ],
+       "title": "What he saw",
+       "note": "Remember this dream. It comes true at the end of the story, and you’ll be asked how."
+      },
+      {
+       "kind": "story",
+       "title": "What happened to Yusuf",
+       "beats": [
+        {
+         "text": "His brothers thought their father loved him more than them. They put him at the bottom of a well.",
+         "refs": [
+          [
+           12,
+           8
+          ],
+          [
+           12,
+           15
+          ]
+         ]
+        },
+        {
+         "text": "Travellers let down a bucket for water and found him. They sold him for a few coins, and he was taken into a home in Egypt.",
+         "refs": [
+          [
+           12,
+           19,
+           21
+          ]
+         ]
+        },
+        {
+         "text": "The woman of the house tried to make him do something wrong. He refused, and he was put in prison for years.",
+         "refs": [
+          [
+           12,
+           32,
+           35
+          ],
+          [
+           12,
+           42
+          ]
+         ]
+        },
+        {
+         "text": "The king had a dream that nobody could explain. Yusuf explained it, and he was trusted with the storehouses of the land.",
+         "refs": [
+          [
+           12,
+           43,
+           44
+          ],
+          [
+           12,
+           54,
+           55
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Put his life in order",
+       "ask": "Tap what happened to Yusuf first, then what happened next.",
+       "parts": [
+        {
+         "text": "He had a dream about stars",
+         "why": "Eleven stars, the sun and the moon (Yusuf 12:4)."
+        },
+        {
+         "text": "His brothers put him in a well",
+         "why": "There, Allah told him that one day he would talk to them about it (Yusuf 12:15)."
+        },
+        {
+         "text": "He was sold in Egypt",
+         "why": "The man who bought him wanted him to be looked after well (Yusuf 12:21)."
+        },
+        {
+         "text": "He was put in prison",
+         "why": "He said he would rather be there than do wrong (Yusuf 12:33)."
+        },
+        {
+         "text": "He looked after Egypt’s food",
+         "why": "Grain from seven good years was saved for seven hard ones (Yusuf 12:47-48)."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        12,
+        92
+       ],
+       "title": "What he told his brothers",
+       "note": "Years later, his brothers came to him for food and didn’t know who he was (Yusuf 12:58). Now he was the one with power. He forgave them."
+      },
+      {
+       "kind": "ask",
+       "ask": "Do you remember the dream? How did it come true?",
+       "choices": [
+        "His parents and brothers came to Egypt and bowed to him",
+        "He counted eleven stars from his prison window",
+        "He explained it to the king"
+       ],
+       "notes": [
+        "The Qur’an doesn’t say that. The dream was about his family.",
+        "That was the king’s own dream, about cows and grain (Yusuf 12:43)."
+       ],
+       "why": "Yusuf told his father, “This is the explanation of my vision of before” (Yusuf 12:100). It took years, a well and a prison to get there."
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "Musa and the sea",
+     "line": "What he said when there was no way out",
+     "picture": "sea",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "A baby in danger",
+       "lines": [
+        "Pharaoh, the king of Egypt, was killing the baby boys of the Children of Israel.",
+        "When Musa (Moses), peace be upon him, was a baby, Allah told his mother to put him in the river and not to be afraid. He promised to bring him back to her (Al-Qasas 28:7)."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "From the river to the sea",
+       "beats": [
+        {
+         "text": "His mother put him in a chest and let the river carry it away.",
+         "refs": [
+          [
+           20,
+           38,
+           39
+          ]
+         ]
+        },
+        {
+         "text": "Pharaoh’s own family picked him up, and he grew up in their home. Allah brought him back to his mother too.",
+         "refs": [
+          [
+           28,
+           8,
+           9
+          ],
+          [
+           28,
+           13
+          ],
+          [
+           26,
+           18
+          ]
+         ]
+        },
+        {
+         "text": "Years later, Allah sent Musa to tell Pharaoh to let the Children of Israel go. They left by night, and Pharaoh’s army came after them.",
+         "refs": [
+          [
+           26,
+           16,
+           17
+          ],
+          [
+           26,
+           52,
+           53
+          ],
+          [
+           26,
+           60
+          ]
+         ]
+        },
+        {
+         "text": "They were trapped between the army and the sea. Allah told Musa to hit the sea with his staff, and it split open.",
+         "refs": [
+          [
+           26,
+           61,
+           63
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        26,
+        62
+       ],
+       "title": "What Musa said at the sea",
+       "note": "His people had just said, “Indeed, we are to be overtaken!” (Ash-Shuʿara 26:61). Musa could see the same army. He gave this answer before the sea opened."
+      },
+      {
+       "kind": "order",
+       "title": "The duʿā he made before Pharaoh",
+       "ask": "Musa had to speak to the most powerful man in Egypt, so he asked Allah for help. Tap what he asked for first, then what came next.",
+       "parts": [
+        {
+         "text": "Make my heart calm",
+         "why": "Before anything else, he asked for help with how he felt (Taha 20:25)."
+        },
+        {
+         "text": "Make my task easy",
+         "why": "“Ease for me my task” (Taha 20:26)."
+        },
+        {
+         "text": "Untie the knot from my tongue",
+         "why": "So that he could speak clearly (Taha 20:27)."
+        },
+        {
+         "text": "So that they understand me",
+         "why": "“That they may understand my speech” (Taha 20:28)."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        20,
+        25
+       ],
+       "to": 28,
+       "title": "Now read it in his words",
+       "note": "It’s short enough to learn by heart. Try it before an exam, an interview, or anything else that makes you nervous."
+      },
+      {
+       "kind": "ask",
+       "ask": "You have to speak in front of your class, and your hands are shaking. What did Musa do when he was afraid?",
+       "choices": [
+        "He told Allah he was afraid, and then he went",
+        "He waited until he wasn’t afraid any more",
+        "He pretended he wasn’t afraid"
+       ],
+       "notes": [
+        "Allah told him, “Fear not. Indeed, I am with you both” (Taha 20:46). Then he went.",
+        "He and his brother said it: “We are afraid” (Taha 20:45)."
+       ],
+       "why": "He also asked for his brother Harun (Aaron) to help him (Taha 20:29-32). You can ask someone to help you too."
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "Yunus and Ayyub",
+     "line": "Two short duʿās from two very hard times",
+     "picture": "deep",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "When everything goes wrong",
+       "lines": [
+        "There are two prophets in this lesson, peace be upon them. Yunus (Jonah) was swallowed by a fish. Ayyub (Job) was in pain and had lost his family.",
+        "Both of them called out to Allah, and He answered them both."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Yunus in the dark",
+       "beats": [
+        {
+         "text": "Yunus went away angry, and got on a ship that was already full.",
+         "refs": [
+          [
+           21,
+           87
+          ],
+          [
+           37,
+           139,
+           140
+          ]
+         ]
+        },
+        {
+         "text": "They drew lots on the ship, and Yunus lost. Then a fish swallowed him.",
+         "refs": [
+          [
+           37,
+           141,
+           142
+          ]
+         ]
+        },
+        {
+         "text": "He was in the dark, inside a fish, under the sea. From there he called out to Allah.",
+         "refs": [
+          [
+           21,
+           87
+          ]
+         ]
+        },
+        {
+         "text": "Allah saved him. He came out onto an empty shore, ill, and Allah made a plant grow over him.",
+         "refs": [
+          [
+           21,
+           88
+          ],
+          [
+           37,
+           145,
+           146
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        21,
+        87
+       ],
+       "to": 88,
+       "title": "What he said in the dark",
+       "note": "The “man of the fish” is Yunus. Look at how it ends: “And thus do We save the believers.” That means it isn’t only about him."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        21,
+        83
+       ],
+       "to": 84,
+       "title": "What Ayyub said",
+       "note": "He said two things: that he was hurting, and that Allah is the most merciful. You can make a duʿā as short as that."
+      },
+      {
+       "kind": "sort",
+       "title": "Yunus or Ayyub?",
+       "ask": "Choose whose story each one is from.",
+       "bins": [
+        "Yunus",
+        "Ayyub"
+       ],
+       "cards": [
+        {
+         "text": "He called Allah from inside a fish",
+         "bin": 0,
+         "why": "“He called out within the darknesses” (Al-Anbya 21:87)."
+        },
+        {
+         "text": "Allah gave him his family back",
+         "bin": 1,
+         "why": "And as many again with them (Al-Anbya 21:84)."
+        },
+        {
+         "text": "He hit the ground with his foot, and there was cool water",
+         "bin": 1,
+         "why": "It was for him to wash with and drink (Sad 38:42)."
+        },
+        {
+         "text": "A hundred thousand people or more believed him",
+         "bin": 0,
+         "why": "Allah sent him to them, and they believed (As-Saffat 37:147-148)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You’re in trouble, and it’s your own fault. Can you still ask Allah for help?",
+       "choices": [
+        "Yes. Yunus did, and Allah saved him",
+        "Not until I’ve fixed it myself",
+        "No, only if it wasn’t my fault"
+       ],
+       "notes": [
+        "Yunus couldn’t fix anything from inside a fish. He asked first.",
+        "Yunus said that he was in the wrong: “I have been of the wrongdoers” (Al-Anbya 21:87)."
+       ],
+       "why": "You don’t have to wait until things are better. Say what you did, and ask."
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Dawud and Sulayman",
+     "line": "Two kings who kept thanking Allah",
+     "picture": "throne",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "A father and his son",
+       "lines": [
+        "Dawud (David) and his son Sulayman (Solomon), peace be upon them, were prophets, and they were kings too.",
+        "Allah gave them things that other kings only dream of. You’ll see some of them on the next screen."
+       ]
+      },
+      {
+       "kind": "flip",
+       "title": "What Allah gave them",
+       "ask": "Tap each card to see what they could do with it.",
+       "cards": [
+        {
+         "front": "Iron",
+         "back": "Allah made it soft for Dawud, and he made armour from it (Saba 34:10-11)."
+        },
+        {
+         "front": "Mountains",
+         "back": "They praised Allah together with Dawud (Saba 34:10)."
+        },
+        {
+         "front": "Wind",
+         "back": "It blew wherever Sulayman told it to go (Sad 38:36)."
+        },
+        {
+         "front": "Birds",
+         "back": "Sulayman was taught their language (An-Naml 27:16)."
+        }
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The queen who worshipped the sun",
+       "beats": [
+        {
+         "text": "A bird brought Sulayman news from a land called Sheba. A queen ruled there, and she and her people worshipped the sun.",
+         "refs": [
+          [
+           27,
+           22,
+           24
+          ]
+         ]
+        },
+        {
+         "text": "Sulayman sent her a letter. It began with the name of Allah, and it asked her to come to him.",
+         "refs": [
+          [
+           27,
+           28,
+           31
+          ]
+         ]
+        },
+        {
+         "text": "Before she arrived, he had her throne brought to him. It was there before he could blink.",
+         "refs": [
+          [
+           27,
+           38
+          ],
+          [
+           27,
+           40
+          ]
+         ]
+        },
+        {
+         "text": "The queen walked into his palace and thought the floor was water. It was glass. Then she said that she believed in Allah, the Lord of the worlds.",
+         "refs": [
+          [
+           27,
+           44
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        27,
+        19
+       ],
+       "title": "What he said when an ant spoke",
+       "note": "An ant had warned the others that his army was coming, and Sulayman understood her. He smiled, and asked Allah to help him be thankful."
+      },
+      {
+       "kind": "ask",
+       "ask": "You get the best mark in your class. What would Sulayman’s story tell you to say?",
+       "choices": [
+        "“This is from the favor of my Lord”",
+        "“I’m cleverer than everyone else”",
+        "“I was just lucky”"
+       ],
+       "notes": [
+        "Sulayman had an army of jinn, people and birds (An-Naml 27:17), and he didn’t talk like that.",
+        "He didn’t call it luck. He knew who had given it to him."
+       ],
+       "why": "Those are his own words when he saw the throne in front of him. He said it was a test, to see if he would be grateful (An-Naml 27:40)."
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "title": "Maryam and ʿIsa",
+     "line": "A mother, a palm tree, and a baby who spoke",
+     "picture": "palm",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "A surah with her name",
+       "lines": [
+        "A whole surah of the Qur’an is called Maryam (Mary). She was the mother of the prophet ʿIsa (Jesus), peace be upon them both.",
+        "She had to go through something very hard, and she had to do it alone."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "How ʿIsa was born",
+       "beats": [
+        {
+         "text": "Maryam used to stay in a prayer room. Each time Zakariyya (Zechariah) came to see her, he found food there. “It is from Allāh,” she told him.",
+         "refs": [
+          [
+           3,
+           37
+          ]
+         ]
+        },
+        {
+         "text": "An angel came to tell her she would have a son. She asked how, when no man had touched her. He told her it was easy for Allah.",
+         "refs": [
+          [
+           19,
+           17
+          ],
+          [
+           19,
+           19,
+           21
+          ]
+         ]
+        },
+        {
+         "text": "She went far away. When the pain came, she was beside a palm tree. There was a stream below her, and fresh dates fell when she shook the tree.",
+         "refs": [
+          [
+           19,
+           22,
+           25
+          ]
+         ]
+        },
+        {
+         "text": "She carried the baby home, and people said she had done something terrible. She pointed to the baby, and he spoke.",
+         "refs": [
+          [
+           19,
+           27,
+           30
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        19,
+        30
+       ],
+       "to": 31,
+       "title": "What the baby said",
+       "note": "He began with who he was: a servant of Allah, and a prophet."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        3,
+        59
+       ],
+       "title": "Born without a father",
+       "note": "Adam had no father and no mother, and nobody says that he was God. So having no father doesn’t make ʿIsa God either."
+      },
+      {
+       "kind": "sort",
+       "title": "Does the Qur’an say this about ʿIsa?",
+       "ask": "You may be asked about any of these. Choose yes or no.",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "He is called the Messiah",
+         "bin": 0,
+         "why": "The angels used that name when they told Maryam about him (Ali ʿImran 3:45)."
+        },
+        {
+         "text": "He cured people who were born blind",
+         "bin": 0,
+         "why": "With Allah’s permission (Ali ʿImran 3:49)."
+        },
+        {
+         "text": "He is the son of God",
+         "bin": 1,
+         "why": "Allah doesn’t take a son (Maryam 19:35)."
+        },
+        {
+         "text": "He was killed on a cross",
+         "bin": 1,
+         "why": "“They did not kill him, nor did they crucify him” (An-Nisa 4:157)."
+        },
+        {
+         "text": "He told people to worship Allah",
+         "bin": 0,
+         "why": "“Allāh is my Lord and your Lord, so worship Him” (Maryam 19:36)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "What did Maryam do when people said she had done something terrible?",
+       "choices": [
+        "She said nothing, and pointed to her baby",
+        "She argued until they believed her",
+        "She ran away from them"
+       ],
+       "notes": [
+        "She had been told not to speak to anyone that day (Maryam 19:26).",
+        "She had been far away, and she came back to them, carrying him (Maryam 19:27)."
+       ],
+       "why": "She did what she had been told to do, and Allah let the baby answer for her."
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "Muhammad ﷺ, the last prophet",
+     "line": "His story, then everyone’s, then your badge",
+     "picture": "cave",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Sent to everyone",
+       "lines": [
+        "Muhammad ﷺ was sent to all people (Saba 34:28), and to us as well.",
+        "There is far more to his life than one lesson can hold. Here are four moments from it that are in the Qur’an."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Four moments from his life",
+       "beats": [
+        {
+         "text": "He was an orphan, and Allah gave him a place where he was safe.",
+         "refs": [
+          [
+           93,
+           6
+          ]
+         ]
+        },
+        {
+         "text": "Allah sent the Qur’an to him, so that he could bring people out of darkness and into the light.",
+         "refs": [
+          [
+           14,
+           1
+          ]
+         ]
+        },
+        {
+         "text": "He was driven out of Makkah. In a cave, he told his companion, “Do not grieve; indeed Allāh is with us.”",
+         "refs": [
+          [
+           9,
+           40
+          ]
+         ]
+        },
+        {
+         "text": "Then Allah gave him victory, and people came into Islam in crowds.",
+         "refs": [
+          [
+           110,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        33,
+        40
+       ],
+       "title": "No prophet comes after him",
+       "note": "A seal is what closes a letter when it is finished. He is the last of the prophets."
+      },
+      {
+       "kind": "match",
+       "title": "Whose story is it?",
+       "ask": "Tap a name, then tap what belongs in his story.",
+       "pairs": [
+        {
+         "a": "Nuh",
+         "b": "A ship on the flood",
+         "why": "He called his people for 950 years (lesson 3)."
+        },
+        {
+         "a": "Ibrahim",
+         "b": "A fire that was cool",
+         "why": "He spoke up when nobody else did (lesson 4)."
+        },
+        {
+         "a": "Yusuf",
+         "b": "Eleven stars",
+         "why": "He forgave his brothers (lesson 5)."
+        },
+        {
+         "a": "Musa",
+         "b": "A path through the sea",
+         "why": "He said that his Lord was with him (lesson 6)."
+        },
+        {
+         "a": "Yunus",
+         "b": "A fish",
+         "why": "He called Allah from the dark (lesson 7)."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Who came first?",
+       "ask": "Tap the prophet who lived first, then the next one.",
+       "parts": [
+        {
+         "text": "Adam",
+         "why": "The first human being (lesson 2)."
+        },
+        {
+         "text": "Nuh",
+         "why": "Ibrahim came after him and followed the same way (As-Saffat 37:83)."
+        },
+        {
+         "text": "Ibrahim",
+         "why": "He lived before the Torah was sent down (Ali ʿImran 3:65)."
+        },
+        {
+         "text": "Musa",
+         "why": "Allah gave him the Torah (Al-Baqarah 2:87)."
+        },
+        {
+         "text": "ʿIsa",
+         "why": "He confirmed the Torah that came before him (Al-Ma’idah 5:46)."
+        },
+        {
+         "text": "Muhammad ﷺ",
+         "why": "ʿIsa told people that he would come (As-Saff 61:6)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "What did every one of them tell people to do?",
+       "choices": [
+        "Worship Allah alone",
+        "Leave their homes and travel",
+        "Build a place of prayer"
+       ],
+       "notes": [
+        "Some of them had to, like Musa and Muhammad ﷺ. It wasn’t the message.",
+        "Ibrahim built the Kaʿbah with Ismaʿil. It isn’t what every prophet was sent to say."
+       ],
+       "why": "You read it in lesson 1: “There is no deity except Me, so worship Me” (Al-Anbya 21:25)."
+      },
+      {
+       "kind": "say",
+       "title": "Three things to try this week",
+       "lines": [
+        "Learn Musa’s duʿā from lesson 6, and say it before something that makes you nervous.",
+        "The next time you make a mistake, say what Adam said in lesson 2.",
+        "Tell one of these stories to someone at home."
+       ],
+       "numbered": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madhabs",
+   "title": "The four madhabs",
+   "line": "Who the four imams were, and why Muslims pray a little differently.",
+   "badge": {
+    "title": "Madhabs",
+    "line": "You finished all 9 lessons of “The four madhabs”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "What a madhab is",
+     "line": "Four ways of learning the same religion",
+     "picture": "streams",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "A way to find the answer",
+       "lines": [
+        "The Qur’an tells you to pray. But what if you bleed a little during the prayer, or you’re on a plane? Somebody has to work out the answer.",
+        "A madhab is a way of working out answers like these from the Qur’an and from what the Prophet ﷺ taught. The word means “a way to go”."
+       ]
+      },
+      {
+       "kind": "flip",
+       "title": "The four madhabs",
+       "ask": "Each one is named after the scholar it began with. Tap a card to see where many people follow it today.",
+       "cards": [
+        {
+         "front": "Hanafi",
+         "back": "Turkey, and South and Central Asia"
+        },
+        {
+         "front": "Maliki",
+         "back": "North and West Africa"
+        },
+        {
+         "front": "Shafiʿi",
+         "back": "East Africa and Southeast Asia"
+        },
+        {
+         "front": "Hanbali",
+         "back": "Saudi Arabia and Qatar"
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        16,
+        43
+       ],
+       "title": "If you don’t know, ask",
+       "note": "The ayah was first about asking people who knew the earlier books. Scholars use it for every question about Islam: if you don’t know, ask someone who does."
+      },
+      {
+       "kind": "sort",
+       "title": "True or not true?",
+       "ask": "Read what someone says about the madhabs, then choose.",
+       "bins": [
+        "True",
+        "Not true"
+       ],
+       "cards": [
+        {
+         "text": "They are four different religions",
+         "bin": 1,
+         "why": "All four are Islam. They have the same Qur’an and the same Prophet ﷺ."
+        },
+        {
+         "text": "All four say there are five prayers a day",
+         "bin": 0,
+         "why": "They agree on the big things. The differences are mostly in the details."
+        },
+        {
+         "text": "A madhab is just one man’s opinions",
+         "bin": 1,
+         "why": "It began with one scholar and his students. Thousands of scholars have checked and added to it since."
+        },
+        {
+         "text": "There used to be more than four",
+         "bin": 0,
+         "why": "Other scholars had madhabs too. Most of them ended because too few students carried them on."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You notice that your cousin prays a little differently from you. What is a likely reason?",
+       "choices": [
+        "Your cousin learned from a different madhab",
+        "Your cousin made it up",
+        "One of you isn’t really Muslim"
+       ],
+       "notes": [
+        "It’s possible, but ask before you think so. Many differences come from the madhabs.",
+        "Muslims have prayed with small differences like these from the start."
+       ],
+       "why": "By the end of this course you’ll know where some of those differences come from."
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "One sentence, two meanings",
+     "line": "The day the Companions disagreed",
+     "picture": "journey",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "It happened in his own time",
+       "lines": [
+        "You might think that Muslims only began to disagree long after the Prophet ﷺ.",
+        "But one day his own Companions understood his words in two ways. Look at what he did about it."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Asr on the road",
+       "beats": [
+        {
+         "text": "The Prophet ﷺ told his Companions that nobody should pray Asr until they were at a place called Banu Qurayza. So they set off.",
+         "from": "Sahih al-Bukhari 946"
+        },
+        {
+         "text": "While they were still on the way, the time for Asr came.",
+         "from": "Sahih al-Bukhari 946"
+        },
+        {
+         "text": "Some of them waited, because that is what he had said. Others prayed on the road. They thought he hadn’t meant it that way.",
+         "from": "Sahih al-Bukhari 946"
+        },
+        {
+         "text": "Later, someone told the Prophet ﷺ. He didn’t blame either group.",
+         "from": "Sahih al-Bukhari 946"
+        }
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:946",
+       "title": "Read it for yourself",
+       "note": "Both groups heard the same sentence. One kept to the exact words. The other looked at what the words were for."
+      },
+      {
+       "kind": "ask",
+       "ask": "Who did the Prophet ﷺ say was wrong?",
+       "choices": [
+        "Neither group",
+        "The ones who prayed on the road",
+        "The ones who waited"
+       ],
+       "notes": [
+        "They worked out what they thought he meant, and he didn’t blame them.",
+        "They did exactly what the words said, and he didn’t blame them either."
+       ],
+       "why": "Both groups were trying their best to do what he had asked."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:1716a",
+       "title": "A reward for trying",
+       "note": "Scholars say this is also about a scholar who works out a ruling. It isn’t about guessing: it’s for someone who has the knowledge, and who tries hard."
+      },
+      {
+       "kind": "ask",
+       "ask": "A scholar studies a question as carefully as he can, and still gets it wrong. What does he get?",
+       "choices": [
+        "One reward",
+        "Two rewards",
+        "No reward"
+       ],
+       "notes": [
+        "Two are for the one who tries and gets it right.",
+        "He tried his best, and the hadith says that he is rewarded for that."
+       ],
+       "why": "So two scholars can disagree, and Allah can reward them both."
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Where an answer comes from",
+     "line": "What scholars look at first, and what comes next",
+     "picture": "stand",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Scholars don’t just say what they think",
+       "lines": [
+        "Imagine that someone asks a scholar a new question, one that nobody asked in the time of the Prophet ﷺ.",
+        "The scholar has to look in the right places, and in the right order."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        4,
+        59
+       ],
+       "title": "Where to look when people disagree",
+       "note": "To take it back to Allah is to look in the Qur’an. To take it back to the Messenger is to look at what he said and did, which is called the Sunnah."
+      },
+      {
+       "kind": "order",
+       "title": "Which one first?",
+       "ask": "These are the four main places to look. Tap the one a scholar begins with, then what comes next.",
+       "parts": [
+        {
+         "text": "The Qur’an",
+         "why": "The words of Allah always come first."
+        },
+        {
+         "text": "The Sunnah",
+         "why": "What the Prophet ﷺ said, did, and allowed. You’ll find it in hadiths."
+        },
+        {
+         "text": "What the scholars all agreed on",
+         "why": "This is called ijmaʿ."
+        },
+        {
+         "text": "Comparing it with something similar",
+         "why": "This is called qiyas. You’ll try it on the next two screens."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        5,
+        90
+       ],
+       "title": "An ayah about wine",
+       "note": "An intoxicant is something that makes you drunk, so that you can’t think clearly. The ayah doesn’t mention cannabis or other drugs by name."
+      },
+      {
+       "kind": "ask",
+       "ask": "So how do scholars know that taking cannabis to get high isn’t allowed?",
+       "choices": [
+        "It clouds your mind like wine does, so the rule is the same",
+        "They don’t, because the Qur’an doesn’t mention it",
+        "They just don’t like it"
+       ],
+       "notes": [
+        "The name isn’t there. The reason behind the rule is.",
+        "A scholar has to show where a ruling comes from."
+       ],
+       "why": "You just used qiyas: the same reason, so the same rule."
+      },
+      {
+       "kind": "match",
+       "title": "Four words to remember",
+       "ask": "Tap a word, then tap what it means.",
+       "pairs": [
+        {
+         "a": "Sunnah",
+         "b": "What the Prophet ﷺ said and did",
+         "why": "It explains the Qur’an and shows you how to live by it."
+        },
+        {
+         "a": "Ijmaʿ",
+         "b": "All the scholars agree",
+         "why": "For example, that there are five prayers a day."
+        },
+        {
+         "a": "Qiyas",
+         "b": "Same reason, same rule",
+         "why": "Like wine and cannabis."
+        },
+        {
+         "a": "Fiqh",
+         "b": "Knowing what Islam says to do",
+         "why": "It’s what the madhabs teach. Each one also has some tools of its own."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Abu Hanifa",
+     "line": "He let his students speak first",
+     "picture": "silk",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The first of the four",
+       "lines": [
+        "Abu Hanifa was born around the year 699, less than 70 years after the Prophet ﷺ died. He lived in Kufa, a city in Iraq.",
+        "More Muslims follow his madhab, the Hanafi madhab, than any other."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The silk seller who became a teacher",
+       "beats": [
+        {
+         "text": "Abu Hanifa sold silk cloth for a living. He also went to the lessons of Hammad, a great scholar in Kufa."
+        },
+        {
+         "text": "When Hammad died, Abu Hanifa became the teacher. He gave each question to his students first. Sometimes they talked about one question for three days before they wrote the answer down."
+        },
+        {
+         "text": "The ruler, al-Mansur, wanted him to be the chief judge. Abu Hanifa said no."
+        },
+        {
+         "text": "Al-Mansur put him in prison. It’s said that he went on teaching there. He died in the year 767."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Did Abu Hanifa do this?",
+       "ask": "Think back over the story, then choose.",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "Listened to his students before he answered",
+         "bin": 0,
+         "why": "The newer students spoke first, then the ones who had studied longer."
+        },
+        {
+         "text": "Worked out every answer alone",
+         "bin": 1,
+         "why": "His students knew about language, hadith and law, and they talked it over together."
+        },
+        {
+         "text": "Changed his mind sometimes",
+         "bin": 0,
+         "why": "He told his student Abu Yusuf not to write down everything he said, because he might think differently later."
+        },
+        {
+         "text": "Became the chief judge",
+         "bin": 1,
+         "why": "He refused. Years later, his student Abu Yusuf took that job."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You’re the oldest in your group, and there is a hard question to answer. What would Abu Hanifa do?",
+       "choices": [
+        "Hear what everyone thinks, then decide",
+        "Answer straight away, because you’re the oldest",
+        "Let somebody else worry about it"
+       ],
+       "notes": [
+        "He was the teacher, and he still let the others speak first.",
+        "He took part, and he helped his students find the answer."
+       ],
+       "why": "You may hear something you hadn’t thought of."
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "Malik",
+     "line": "A great scholar who said “I don’t know”",
+     "picture": "muwatta",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The scholar of Madinah",
+       "lines": [
+        "Malik was born around the year 711 in Madinah, the city of the Prophet ﷺ.",
+        "He looked closely at how the people of Madinah did things. Their parents and grandparents had learned from the Prophet ﷺ and his Companions."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "A question from far away",
+       "beats": [
+        {
+         "text": "Malik learned the Qur’an by heart when he was young. Then he studied with the scholars of his city."
+        },
+        {
+         "text": "He put together a book of hadiths and rulings called the Muwatta. The name means a path that many people have walked on."
+        },
+        {
+         "text": "A man travelled for six months to bring him a question. Malik told him that he didn’t know the answer, and that he should go home and say so.",
+         "from": "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm"
+        },
+        {
+         "text": "The ruler wanted to send Malik’s book to every land and make everyone follow it. Malik asked him not to.",
+         "from": "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm"
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Why didn’t Malik want everyone to be made to follow his book?",
+       "choices": [
+        "People in other lands had already learned from other Companions",
+        "He thought that his book was no good",
+        "He wanted to keep it a secret"
+       ],
+       "notes": [
+        "He had worked on it for many years, and he taught it to his students.",
+        "He taught it to anyone who came to learn."
+       ],
+       "why": "The Companions had moved to many places and taught people there. Malik said to leave people with what they had learned."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Bilal",
+       "turns": [
+        {
+         "them": "You know a lot about Islam. If I miss Fajr because I didn’t wake up, do I pray it later?",
+         "replies": [
+          {
+           "text": "I’m not sure. Let me ask the imam, and I’ll tell you tomorrow.",
+           "good": true,
+           "note": "It’s honest, and Bilal knows when he’ll get his answer."
+          },
+          {
+           "text": "I think so. Probably. Just do that.",
+           "note": "That is a guess, and Bilal will think it’s an answer."
+          },
+          {
+           "text": "Why are you asking me?",
+           "note": "He asked because he trusts you. Now he may not ask again."
+          }
+         ]
+        },
+        {
+         "them": "Isn’t it embarrassing to say that you don’t know?",
+         "replies": [
+          {
+           "text": "No. Imam Malik said it to a man who had travelled for six months.",
+           "good": true,
+           "note": "If Malik could say it, so can you."
+          },
+          {
+           "text": "A bit. Next time I’ll just say something.",
+           "note": "Then Bilal could end up doing something wrong because of you."
+          }
+         ]
+        }
+       ],
+       "end": "Good point. Tell me what the imam says."
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "Al-Shafiʿi",
+     "line": "He learned from both sides",
+     "picture": "bones",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Born the year Abu Hanifa died",
+       "lines": [
+        "Al-Shafiʿi was born in Gaza in the year 767. By then, scholars in Madinah and scholars in Iraq had different ways of working out answers.",
+        "Al-Shafiʿi went and learned from both of them."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The boy who had no paper",
+       "beats": [
+        {
+         "text": "His father died when he was small. When he was about two, his mother took him to live in Makkah."
+        },
+        {
+         "text": "They were poor. It’s said that his mother couldn’t buy him paper, so he wrote his lessons on bones."
+        },
+        {
+         "text": "He learned Malik’s book by heart, and went to Madinah to study with him. Later, he studied in Iraq with one of Abu Hanifa’s students."
+        },
+        {
+         "text": "He wrote the Risala, a book about how to work out an answer from the Qur’an and the Sunnah. He died in Egypt in the year 820."
+        }
+       ]
+      },
+      {
+       "kind": "match",
+       "title": "People in his life",
+       "ask": "Tap a name, then tap who he was.",
+       "pairs": [
+        {
+         "a": "Malik",
+         "b": "His teacher in Madinah",
+         "why": "Al-Shafiʿi knew his book by heart before they met."
+        },
+        {
+         "a": "Muhammad al-Shaybani",
+         "b": "His teacher in Iraq",
+         "why": "He had been a student of Abu Hanifa, and of Malik too."
+        },
+        {
+         "a": "Ahmad ibn Hanbal",
+         "b": "His student",
+         "why": "The fourth madhab is named after him. He’s in the next lesson."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "What did al-Shafiʿi say to do if a sound hadith goes against something he said?",
+       "choices": [
+        "Follow the hadith, and leave what he said",
+        "Follow him, because he studied for longer",
+        "Stop asking questions"
+       ],
+       "notes": [
+        "He told people not to do that.",
+        "He asked questions all his life."
+       ],
+       "why": "Al-Nawawi, a later scholar of his madhab, wrote this down from him. It takes a lot of study to do it properly, because one question can have many hadiths about it."
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "Ahmad ibn Hanbal",
+     "line": "He wouldn’t say what he believed was wrong",
+     "picture": "musnad",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The last of the four",
+       "lines": [
+        "Ahmad ibn Hanbal was born in the year 780. He studied with al-Shafiʿi, who had studied with Malik.",
+        "He loved hadiths, and he went a very long way to collect them."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The man who said no to the ruler",
+       "beats": [
+        {
+         "text": "Ahmad grew up in Baghdad. His father died when he was small, and his mother brought him up."
+        },
+        {
+         "text": "As a young man he travelled through many lands to hear hadiths from the people who knew them."
+        },
+        {
+         "text": "He put them together in a huge book called the Musnad. It has tens of thousands of hadiths in it."
+        },
+        {
+         "text": "The ruler ordered the scholars to say that the Qur’an was created. Ahmad believed that it is the speech of Allah and wasn’t created. He was put in prison and beaten, and he still wouldn’t say it."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Ahmad or Malik?",
+       "ask": "Choose who each one is about.",
+       "bins": [
+        "Ahmad",
+        "Malik"
+       ],
+       "cards": [
+        {
+         "text": "He wrote the Musnad",
+         "bin": 0,
+         "why": "It’s a huge book of hadiths, put in order by the Companion who passed each one on."
+        },
+        {
+         "text": "He wrote the Muwatta",
+         "bin": 1,
+         "why": "It’s one of the oldest books of hadith and fiqh that we still have."
+        },
+        {
+         "text": "He was the scholar of Madinah",
+         "bin": 1,
+         "why": "He was born there, and people came from far away to learn from him."
+        },
+        {
+         "text": "He was put in prison for what he believed",
+         "bin": 0,
+         "why": "After some years the ruler changed, and Ahmad was welcomed back in Baghdad."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Who taught whom?",
+       "ask": "Three of the four imams are joined like a chain. Tap the first teacher, then his student, then his student’s student.",
+       "parts": [
+        {
+         "text": "Malik",
+         "why": "He taught in Madinah."
+        },
+        {
+         "text": "Al-Shafiʿi",
+         "why": "He went to Madinah to learn from Malik."
+        },
+        {
+         "text": "Ahmad ibn Hanbal",
+         "why": "He learned from al-Shafiʿi."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Al-Shafiʿi disagreed with Malik on some things. How did he speak about him?",
+       "choices": [
+        "With respect, as his teacher",
+        "He told people not to listen to him",
+        "He never talked about him again"
+       ],
+       "notes": [
+        "He said that Malik was like a star among the scholars.",
+        "He talked about him often, and with thanks."
+       ],
+       "why": "You can disagree with someone and still respect them. The four imams did."
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Why Asr has two times",
+     "line": "Move the sun and see for yourself",
+     "picture": "stick",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "One prayer, two starting times",
+       "lines": [
+        "Some prayer timetables show two times for Asr. Neither one is a mistake.",
+        "Before there were clocks, people knew it was time for Asr by looking at shadows. You can try it on the next screen."
+       ]
+      },
+      {
+       "kind": "shadow",
+       "title": "When does Asr start?",
+       "ask": "It’s just after noon, and the stick has a short shadow. Drag the slider to move the sun, and watch the shadow grow.",
+       "marks": [
+        {
+         "times": 1,
+         "who": "Maliki, Shafiʿi and Hanbali",
+         "wait": "Asr starts when the shadow has grown by the length of the stick"
+        },
+        {
+         "times": 2,
+         "who": "Hanafi",
+         "wait": "Asr starts when the shadow has grown by twice the length of the stick"
+        }
+       ],
+       "started": "Asr has started",
+       "slider": "Time of day, from noon towards sunset",
+       "value": "The shadow has grown by {n} times the length of the stick",
+       "note": "The short shadow from noon isn’t counted. In Hayya, tap the name Asr on Home to see both times for today."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        5,
+        6
+       ],
+       "title": "Now a difference in wudu",
+       "note": "Find the words “wipe over your heads”. Does that mean all of your head, or some of it? The scholars looked closely at the Arabic, and at how the Prophet ﷺ made wudu."
+      },
+      {
+       "kind": "match",
+       "title": "How much of your head has to be wiped?",
+       "ask": "You haven’t been told the answers, so make a good guess. Tap a name, then tap an amount.",
+       "pairs": [
+        {
+         "a": "Maliki and Hanbali",
+         "b": "All of it",
+         "why": "They take “your heads” to mean the whole head."
+        },
+        {
+         "a": "Hanafi",
+         "b": "A quarter of it",
+         "why": "They say that a quarter is the least you can wipe."
+        },
+        {
+         "a": "Shafiʿi",
+         "b": "Any part of it",
+         "why": "They say that wiping even a small part is enough."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You want your wudu to be right in all four madhabs. How much of your head do you wipe?",
+       "choices": [
+        "All of it",
+        "A quarter of it",
+        "Just the front"
+       ],
+       "notes": [
+        "That is enough for Hanafis and Shafiʿis, but not for Malikis and Hanbalis.",
+        "That could be enough in some madhabs, but not in all four."
+       ],
+       "why": "Wiping all of it is enough in every one of them."
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "title": "Praying side by side",
+     "line": "What to do about differences, then your badge",
+     "picture": "mats",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Do you have to pick one?",
+       "lines": [
+        "Scholars don’t all say the same. Many say that you don’t have to follow one madhab in everything. Some say that you should choose one and stay with it.",
+        "Learning from one madhab is often easier, because you aren’t mixing different answers. Ask an imam or a teacher you trust what they would suggest for you."
+       ]
+      },
+      {
+       "kind": "flip",
+       "title": "What you may see at the masjid",
+       "ask": "Tap a card to see who does this.",
+       "cards": [
+        {
+         "front": "Arms down at the sides",
+         "back": "Many Malikis stand like this in prayer."
+        },
+        {
+         "front": "Hands raised before bowing",
+         "back": "Shafiʿis and Hanbalis do. Hanafis raise them only at the start."
+        },
+        {
+         "front": "A duʿā out loud in Fajr",
+         "back": "It’s called qunut. Shafiʿis say it in every Fajr."
+        },
+        {
+         "front": "Asr prayed later",
+         "back": "It may be a Hanafi masjid. You saw why in lesson 8."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Sami",
+       "turns": [
+        {
+         "them": "Did you see that man? He prayed with his arms down at his sides. That’s wrong!",
+         "replies": [
+          {
+           "text": "Many Malikis pray like that. It’s a real difference between the madhabs.",
+           "good": true,
+           "note": "You told him something true, and nobody was embarrassed."
+          },
+          {
+           "text": "You’re right. Let’s go and tell him.",
+           "note": "He may have learned it from his teachers, and they from theirs."
+          },
+          {
+           "text": "Who cares? It doesn’t matter how you pray.",
+           "note": "It does matter. That’s why the scholars studied it so carefully."
+          }
+         ]
+        },
+        {
+         "them": "What if the imam prays like that? Can I still pray behind him?",
+         "replies": [
+          {
+           "text": "Yes. The Companions and the four imams prayed behind people who did some things differently.",
+           "good": true,
+           "note": "Ibn Taymiyyah, a famous Hanbali scholar, wrote this when somebody asked him the same question."
+          },
+          {
+           "text": "No. Find a masjid where everyone prays like you.",
+           "note": "If everyone did that, we could never pray together."
+          }
+         ]
+        }
+       ],
+       "end": "I didn’t know that. I’ll say salam to him next time."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        3,
+        103
+       ],
+       "title": "Stay together",
+       "note": "Having different answers isn’t the same as being divided. You can follow another madhab from the person beside you and still stand in one row."
+      },
+      {
+       "kind": "match",
+       "title": "Which imam is it?",
+       "ask": "Tap a name, then tap what you remember about him.",
+       "pairs": [
+        {
+         "a": "Abu Hanifa",
+         "b": "Let his students speak first",
+         "why": "He sold silk in Kufa (lesson 4)."
+        },
+        {
+         "a": "Malik",
+         "b": "Said that he didn’t know",
+         "why": "To a man who had travelled for six months (lesson 5)."
+        },
+        {
+         "a": "Al-Shafiʿi",
+         "b": "Wrote his lessons on bones",
+         "why": "His mother couldn’t buy him paper (lesson 6)."
+        },
+        {
+         "a": "Ahmad",
+         "b": "Said no to the ruler",
+         "why": "He went to prison for it (lesson 7)."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Who was born first?",
+       "ask": "Tap the imam who was born first, then the next one.",
+       "parts": [
+        {
+         "text": "Abu Hanifa",
+         "why": "Around the year 699, in Iraq."
+        },
+        {
+         "text": "Malik",
+         "why": "Around the year 711, in Madinah."
+        },
+        {
+         "text": "Al-Shafiʿi",
+         "why": "In 767, in Gaza."
+        },
+        {
+         "text": "Ahmad ibn Hanbal",
+         "why": "In 780. He grew up in Baghdad."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "Three things to try this week",
+       "lines": [
+        "Ask someone in your family which madhab they learned to pray from.",
+        "If somebody asks you something you aren’t sure about, say “I don’t know, I’ll ask.”",
+        "Look at both Asr times in Hayya, and see how far apart they are today."
+       ],
+       "numbered": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ayahs": {
+  "16:125": [
+   "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَـٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+   "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided."
+  ],
+  "28:56": [
+   "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَـٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+   "Indeed, [O Muḥammad], you do not guide whom you like, but Allāh guides whom He wills. And He is most knowing of the [rightly] guided."
+  ],
+  "88:21": [
+   "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ",
+   "So remind, [O Muḥammad]; you are only a reminder."
+  ],
+  "88:22": [
+   "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+   "You are not over them a controller."
+  ],
+  "20:43": [
+   "ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+   "Go, both of you, to Pharaoh. Indeed, he has transgressed."
+  ],
+  "20:44": [
+   "فَقُولَا لَهُۥ قَوْلًا لَّيِّنًا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ",
+   "And speak to him with gentle speech that perhaps he may be reminded or fear [Allāh].\""
+  ],
+  "3:159": [
+   "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+   "So by mercy from Allāh, [O Muḥammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allāh. Indeed, Allāh loves those who rely [upon Him]."
+  ],
+  "112:1": [
+   "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+   "Say, \"He is Allāh, [who is] One,"
+  ],
+  "112:2": [
+   "ٱللَّهُ ٱلصَّمَدُ",
+   "Allāh, the Eternal Refuge."
+  ],
+  "112:3": [
+   "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+   "He neither begets nor is born,"
+  ],
+  "112:4": [
+   "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+   "Nor is there to Him any equivalent.\""
+  ],
+  "3:64": [
+   "قُلْ يَـٰٓأَهْلَ ٱلْكِتَـٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+   "Say, \"O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allāh and not associate anything with Him and not take one another as lords instead of Allāh.\" But if they turn away, then say, \"Bear witness that we are Muslims [submitting to Him].\""
+  ],
+  "17:36": [
+   "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَـٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا",
+   "And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned."
+  ],
+  "41:34": [
+   "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
+   "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon, the one whom between you and him is enmity [will become] as though he was a devoted friend."
+  ],
+  "6:108": [
+   "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+   "And do not insult those they invoke other than Allāh, lest they insult Allāh in enmity without knowledge. Thus We have made pleasing to every community their deeds. Then to their Lord is their return, and He will inform them about what they used to do."
+  ],
+  "25:63": [
+   "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًا",
+   "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,"
+  ],
+  "41:33": [
+   "وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَآ إِلَى ٱللَّهِ وَعَمِلَ صَـٰلِحًا وَقَالَ إِنَّنِى مِنَ ٱلْمُسْلِمِينَ",
+   "And who is better in speech than one who invites to Allāh and does righteousness and says, \"Indeed, I am of the Muslims.\""
+  ],
+  "21:25": [
+   "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدُونِ",
+   "And We sent not before you any messenger except We revealed to him that, \"There is no deity except Me, so worship Me.\""
+  ],
+  "7:23": [
+   "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+   "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\""
+  ],
+  "2:37": [
+   "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+   "Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance, the Merciful."
+  ],
+  "29:14": [
+   "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا فَأَخَذَهُمُ ٱلطُّوفَانُ وَهُمْ ظَـٰلِمُونَ",
+   "And We certainly sent Noah to his people, and he remained among them a thousand years minus fifty years, and the flood seized them while they were wrongdoers."
+  ],
+  "11:42": [
+   "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَـٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَـٰفِرِينَ",
+   "And it sailed with them through waves like mountains, and Noah called to his son who was apart [from them], \"O my son, come aboard with us and be not with the disbelievers.\""
+  ],
+  "11:43": [
+   "قَالَ سَـَٔاوِىٓ إِلَىٰ جَبَلٍ يَعْصِمُنِى مِنَ ٱلْمَآءِ ۚ قَالَ لَا عَاصِمَ ٱلْيَوْمَ مِنْ أَمْرِ ٱللَّهِ إِلَّا مَن رَّحِمَ ۚ وَحَالَ بَيْنَهُمَا ٱلْمَوْجُ فَكَانَ مِنَ ٱلْمُغْرَقِينَ",
+   "[But] he said, \"I will take refuge on a mountain to protect me from the water.\" [Noah] said, \"There is no protector today from the decree of Allāh, except for whom He gives mercy.\" And the waves came between them, and he was among the drowned."
+  ],
+  "21:69": [
+   "قُلْنَا يَـٰنَارُ كُونِى بَرْدًا وَسَلَـٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+   "We [i.e., Allāh] said, \"O fire, be coolness and safety upon Abraham.\""
+  ],
+  "2:127": [
+   "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+   "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing."
+  ],
+  "12:4": [
+   "إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ",
+   "[Of these stories mention] when Joseph said to his father, \"O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me.\""
+  ],
+  "12:92": [
+   "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "He said, \"No blame will there be upon you today. May Allāh forgive you; and He is the most merciful of the merciful."
+  ],
+  "26:62": [
+   "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
+   "[Moses] said, \"No! Indeed, with me is my Lord; He will guide me.\""
+  ],
+  "20:25": [
+   "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+   "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]"
+  ],
+  "20:26": [
+   "وَيَسِّرْ لِىٓ أَمْرِى",
+   "And ease for me my task"
+  ],
+  "20:27": [
+   "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى",
+   "And untie the knot from my tongue"
+  ],
+  "20:28": [
+   "يَفْقَهُوا۟ قَوْلِى",
+   "That they may understand my speech."
+  ],
+  "21:87": [
+   "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+   "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\""
+  ],
+  "21:88": [
+   "فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ",
+   "So We responded to him and saved him from the distress. And thus do We save the believers."
+  ],
+  "21:83": [
+   "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and You are the most merciful of the merciful.\""
+  ],
+  "21:84": [
+   "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ",
+   "So We responded to him and removed what afflicted him of adversity. And We gave him [back] his family and the like thereof with them as mercy from Us and a reminder for the worshippers [of Allāh]."
+  ],
+  "27:19": [
+   "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ",
+   "So [Solomon] smiled, amused at her speech, and said, \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants.\""
+  ],
+  "19:30": [
+   "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَـٰبَ وَجَعَلَنِى نَبِيًّا",
+   "[Jesus] said, \"Indeed, I am the servant of Allāh. He has given me the Scripture and made me a prophet."
+  ],
+  "19:31": [
+   "وَجَعَلَنِى مُبَارَكًا أَيْنَ مَا كُنتُ وَأَوْصَـٰنِى بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ مَا دُمْتُ حَيًّا",
+   "And He has made me blessed wherever I am and has enjoined upon me prayer and zakāh as long as I remain alive"
+  ],
+  "3:59": [
+   "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+   "Indeed, the example of Jesus to Allāh is like that of Adam. He created him from dust; then He said to him, \"Be,\" and he was."
+  ],
+  "33:40": [
+   "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍ مِّن رِّجَالِكُمْ وَلَـٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًا",
+   "Muḥammad is not the father of [any] one of your men, but [he is] the Messenger of Allāh and seal [i.e., last] of the prophets. And ever is Allāh, of all things, Knowing."
+  ],
+  "16:43": [
+   "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+   "And We sent not before you except men to whom We revealed [Our message]. So ask the people of the message [i.e., former scriptures] if you do not know."
+  ],
+  "4:59": [
+   "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَـٰزَعْتُمْ فِى شَىْءٍ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا",
+   "O you who have believed, obey Allāh and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allāh and the Messenger, if you should believe in Allāh and the Last Day. That is the best [way] and best in result."
+  ],
+  "5:90": [
+   "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَـٰمُ رِجْسٌ مِّنْ عَمَلِ ٱلشَّيْطَـٰنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ",
+   "O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allāh], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful."
+  ],
+  "5:6": [
+   "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَـٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءً فَتَيَمَّمُوا۟ صَعِيدًا طَيِّبًا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍ وَلَـٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+   "O you who have believed, when you rise to [perform] prayer, wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles. And if you are in a state of janābah, then purify yourselves. But if you are ill or on a journey or one of you comes from the place of relieving himself or you have contacted women and do not find water, then seek clean earth and wipe over your faces and hands with it. Allāh does not intend to make difficulty for you, but He intends to purify you and complete His favor upon you that you may be grateful."
+  ],
+  "3:103": [
+   "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+   "And hold firmly to the rope of Allāh all together and do not become divided. And remember the favor of Allāh upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allāh make clear to you His verses that you may be guided."
+  ]
+ },
+ "hadiths": {
+  "bukhari:946": {
+   "arabic": "قَالَ النَّبِيُّ صلى الله عليه وسلم لَنَا لَمَّا رَجَعَ مِنَ الأَحْزَابِ «لاَ يُصَلِّيَنَّ أَحَدٌ الْعَصْرَ إِلاَّ فِي بَنِي قُرَيْظَةَ». فَأَدْرَكَ بَعْضُهُمُ الْعَصْرَ فِي الطَّرِيقِ فَقَالَ بَعْضُهُمْ لاَ نُصَلِّي حَتَّى نَأْتِيَهَا، وَقَالَ بَعْضُهُمْ بَلْ نُصَلِّي لَمْ يُرَدْ مِنَّا ذَلِكَ. فَذُكِرَ لِلنَّبِيِّ صلى الله عليه وسلم فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ.",
+   "english": "When the Prophet (ﷺ) returned from the battle of Al-Ahzab (The confederates), he said to us, \"None should offer the 'Asr prayer but at Bani Quraiza.\" The 'Asr prayer became due for some of them on the way. Some of them decided not to offer the Salat but at Bani Quraiza while others decided to offer the Salat on the spot and said that the intention of the Prophet (ﷺ) was not what the former party had understood. And when that was told to the Prophet (ﷺ) he did not blame anyone of them.",
+   "name": "Sahih al-Bukhari 946",
+   "url": "https://sunnah.com/bukhari:946"
+  },
+  "muslim:1716a": {
+   "arabic": "«إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ. وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ».",
+   "english": "When a judge gives a decision, having tried his best to decide correctly and is right, there are two rewards for him; and if he gave a judgment after having tried his best (to arrive at a correct decision) but erred, there is one reward for him.",
+   "name": "Sahih Muslim 1716a",
+   "url": "https://sunnah.com/muslim:1716a"
+  }
+ }
+}

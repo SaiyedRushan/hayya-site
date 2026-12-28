@@ -1,0 +1,147 @@
+/*
+ * The courses: the list of them and each course's page, on top of styles.css and
+ * blog/blog.css. Pages are written by tools/build-courses.py. The drawings are the app's own,
+ * always on their dark green panel.
+ */
+
+.course img, .courses-home img { display: block; height: auto; }
+
+/* ---- The list of courses ---- */
+
+.courses-home .wrap { max-width: 980px; }
+.courses-home h1 { font-size: clamp(40px, 7vw, 56px); }
+.doc .course-rows { list-style: none; margin: 44px 0 0; padding: 0; display: grid; gap: 64px; }
+.doc .course-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 40px;
+  grid-template-rows: auto auto auto 1fr auto; margin: 0;
+}
+/* The picture beside the name, line and button, then the lessons under all of it. */
+.course-pic { position: relative; grid-row: 1 / 5; align-self: start; }
+.course-row h2 { grid-row: 1; }
+.course-row > p { grid-row: 2; }
+.course-row .btn { grid-row: 3; }
+.course-row .lesson-list { grid-column: 1 / -1; grid-row: 5; columns: 3; column-gap: 32px; }
+.course-row .lesson-list li { break-inside: avoid; }
+.course-pic > img:first-child { width: 100%; border-radius: 22px; }
+.course-badge { position: absolute; right: 18px; bottom: -30px; width: 84px; height: 84px; }
+.doc .course-row h2 { margin: 0 0 6px; font-family: var(--serif); font-size: clamp(27px, 4vw, 33px); line-height: 1.2; text-wrap: balance; }
+.doc .course-row > p { margin: 0 0 12px; font-size: 17px; }
+.course-row .btn { justify-self: start; margin-top: 4px; }
+.doc .course-row .lesson-list { margin-top: 40px; }
+
+.doc .lesson-list { margin: 0; padding: 0 0 0 24px; font-size: 15.5px; }
+.doc .lesson-list li { margin: 0; padding: 4px 0 4px 4px; }
+.lesson-list li::marker { color: var(--gold-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+.lesson-list a { text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .25); text-underline-offset: 3px; }
+
+/* ---- A course ---- */
+
+.course h1, .course h2, .course h3 { text-wrap: balance; }
+.course p, .course li, .course dd { text-wrap: pretty; overflow-wrap: break-word; }
+.course .post-meta { margin-bottom: 30px; }
+
+.lesson-nav { padding: 20px 24px 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; }
+.doc .lesson-nav h2 { margin: 0 0 8px; font-size: 18px; }
+@media (min-width: 621px) { .lesson-nav .lesson-list { columns: 2; column-gap: 32px; } }
+.lesson-nav .lesson-list li { break-inside: avoid; }
+
+.lesson { margin-top: 76px; }
+.doc .lesson > h2 { margin: 0 0 4px; font-family: var(--serif); font-size: clamp(30px, 5vw, 38px); line-height: 1.2; }
+.lesson-n { display: block; margin-bottom: 4px; font: 700 15px/1.3 var(--sans); color: var(--gold-ink); }
+.doc .lesson-line { margin: 0 0 22px; font-size: 18px; color: var(--muted); }
+.lesson-pic img { width: 100%; border-radius: 22px; }
+.doc .lesson h3 { margin: 38px 0 8px; font-size: 20px; line-height: 1.35; color: var(--green); }
+.lesson p, .doc .c-list li { font-size: 17px; line-height: 1.7; }
+.doc .lesson p { margin: 0 0 12px; }
+.lesson p a, .lesson li a, .lesson dd a, .lesson figcaption a, .more-courses a, .course .refs a {
+  color: var(--green); text-decoration: underline; text-decoration-color: rgba(12, 43, 33, .3); text-underline-offset: 3px;
+}
+
+/* An ayah or a hadith. */
+.c-quote { margin: 14px 0 16px; padding: 20px 24px 18px; background: #fffdf7; border: 1px solid var(--line); border-radius: 18px; }
+.doc .lesson .c-ar { margin: 0 0 12px; font-family: var(--serif); font-size: clamp(23px, 4vw, 27px); line-height: 2; color: var(--green); text-wrap: wrap; }
+.c-quote blockquote { margin: 0; font-size: 17px; line-height: 1.65; color: var(--ink); }
+.c-quote figcaption { margin-top: 10px; font-size: 14.5px; }
+
+/* A story in parts, each with its drawing. */
+.doc .c-story { list-style: none; margin: 14px 0 16px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 20px; }
+.doc .c-story li { margin: 0; }
+.c-story img { width: 100%; border-radius: 16px; }
+.doc .c-story p { margin: 10px 0 0; font-size: 16px; line-height: 1.6; }
+.doc .c-story .c-cite { margin-top: 4px; font-size: 14px; color: var(--muted); }
+
+/* Things in order. */
+.doc .c-list { margin: 10px 0 14px; padding-left: 26px; }
+.doc .c-list li { margin: 0 0 10px; padding-left: 6px; }
+.c-list li::marker { color: var(--gold-ink); font-weight: 700; }
+
+/* A word or a name, and what goes with it. */
+.c-pairs { margin: 10px 0 16px; border-top: 1px solid var(--line); }
+.c-pairs > div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.c-pairs dt { font-weight: 700; font-size: 16px; line-height: 1.6; color: var(--green); }
+.c-pairs dd { margin: 0; font-size: 16px; line-height: 1.6; color: #33403a; }
+.c-says { display: block; color: var(--ink); font-weight: 600; }
+
+/* Something people say, and which of the two answers it is. */
+.doc .c-sort { list-style: none; margin: 10px 0 16px; padding: 0; border-top: 1px solid var(--line); }
+.doc .c-sort li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 18px; align-items: start; margin: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.doc .c-sort p { margin: 0; font-size: 16px; line-height: 1.55; }
+.doc .c-sort .c-said { font-weight: 600; color: var(--ink); }
+.doc .c-sort .c-why { color: #45534b; }
+.c-sort .chip { grid-row: 1 / 3; grid-column: 2; min-width: 88px; }
+
+/* A conversation: them on the left, you on the right. */
+.c-chat { margin: 14px 0 16px; }
+.doc .c-chat .c-them, .doc .c-chat .c-you { width: fit-content; max-width: min(84%, 30em); margin: 0; padding: 12px 18px 13px; border-radius: 20px; font-size: 16.5px; line-height: 1.5; }
+.doc .c-chat .c-them { background: #fff; box-shadow: inset 0 0 0 1px var(--line); border-bottom-left-radius: 6px; color: var(--ink); }
+.doc .c-chat .c-you { margin: 12px 0 0 auto; background: var(--green); border-bottom-right-radius: 6px; color: var(--cream); }
+.c-chat b { display: block; margin-bottom: 1px; font-size: 13.5px; color: var(--muted); }
+.c-chat .c-you b { color: var(--gold-bright); }
+.c-chat .c-you a { color: inherit; }
+.doc .c-chat .c-note { width: fit-content; max-width: min(84%, 34em); margin: 8px 0 0 auto; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.c-chat .c-more { max-width: min(84%, 34em); margin: 4px 0 22px auto; }
+
+/* The wrong answers, closed until asked for. */
+.doc .c-more { margin: 4px 0 16px; }
+.c-more summary { width: fit-content; padding: 9px 0; font-size: 15px; font-weight: 600; color: var(--green); cursor: pointer; touch-action: manipulation; }
+.c-more summary::marker { color: var(--gold-ink); }
+.doc .c-more ul { margin: 2px 0 8px; padding-left: 20px; }
+.doc .c-more li { font-size: 15.5px; line-height: 1.6; }
+
+.course .refs, .more-courses { margin-top: 64px; }
+.doc .course .refs p { font-size: 16px; }
+.course .refs li { font-size: 15px; line-height: 1.55; }
+.course .callout.bridge p + p { margin-top: 8px; }
+.doc .more-courses ul { list-style: none; margin: 0; padding: 0; }
+.doc .more-courses li { font-size: 17px; }
+.more-courses a { font-weight: 600; }
+.more-courses span { margin-left: 8px; font-size: 14.5px; color: var(--muted); }
+
+@media (hover: hover) and (pointer: fine) {
+  .lesson-list a:hover, .lesson p a:hover, .more-courses a:hover { text-decoration-color: currentColor; }
+  .c-more summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+}
+
+@media (max-width: 720px) {
+  .doc .course-rows { gap: 56px; }
+  .doc .course-row { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .course-pic, .course-row h2, .course-row > p, .course-row .btn, .course-row .lesson-list { grid-row: auto; }
+  .course-pic { margin-bottom: 24px; }
+  .course-row .lesson-list { columns: 1; }
+  .doc .course-row .lesson-list { margin-top: 18px; }
+  .course-badge { width: 72px; height: 72px; bottom: -22px; }
+  .doc .lesson-list li { padding-top: 7px; padding-bottom: 7px; }
+}
+
+@media (max-width: 520px) {
+  .lesson { margin-top: 60px; }
+  .lesson p, .doc .c-list li, .c-quote blockquote { font-size: 16px; }
+  .lesson-pic img { border-radius: 18px; }
+  .lesson-nav { padding: 18px 18px 14px; }
+  .c-quote { padding: 16px 16px 15px; }
+  .doc .c-story { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .c-pairs > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .doc .c-sort li { grid-template-columns: minmax(0, 1fr); }
+  .c-sort .chip { grid-row: auto; grid-column: auto; justify-self: start; margin: 4px 0; min-width: 0; }
+  .doc .c-chat .c-them, .doc .c-chat .c-you, .doc .c-chat .c-note, .c-chat .c-more { max-width: 92%; }
+}

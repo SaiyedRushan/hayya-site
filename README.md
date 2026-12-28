@@ -14,6 +14,7 @@ in the app (share, support, and the `version.json` update check) keep working.
 | Privacy Policy | `privacy.html` | **Privacy policy URL (required)** |
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
+| Courses | `courses/index.html` and a page per course, written by `tools/build-courses.py` | None |
 | Blog | `blog/index.html` and a page per post, written by `tools/build-blog.py` | None |
 
 ## Store links
@@ -158,6 +159,28 @@ the Hayya feature that does what the post teaches.
   as each page's canonical tag and `sitemap.xml`, so Google indexes one address per post. GitHub
   Pages serves it; `python3 -m http.server` doesn't, so add `.html` by hand when previewing.
 - No em dashes in posts: this is public copy.
+
+### The courses
+
+```bash
+node tools/export-courses.mjs [path-to-hayya-repo]   # words and drawings, from the app
+python3 tools/build-courses.py                       # the pages
+```
+
+The app's Learn tab courses, as pages to read. The first script copies the lessons, ayahs and
+hadiths into `data/courses.json` and draws every picture into `courses/img/` as SVG, from the app's
+own files. The second writes `courses/index.html` and a page per course. Run both when a course
+changes in the app.
+
+- `data/courses-web.json` lists the courses on the site and holds what the app doesn't have: search
+  title, introduction, picture descriptions, and new words for lines like "tap a card". The build
+  stops if one of those lines no longer matches the app, or if an app-only word is left on a page.
+- **To add a course:** add it there, run both scripts, then add it to `sitemap.xml` and `llms.txt`.
+  The history course uses a `map` step, which `step_html()` can't write yet.
+- **When a course comes out in the app, change its `app` line.** On 2026-12-28 daʿwah was on Android
+  only, and the prophets and madhabs courses weren't in any released version.
+- `courses/img/share-<slug>.png` (1200x630) is the picture in link previews, made by hand from the
+  course's cover.
 
 ### Duʿās
 

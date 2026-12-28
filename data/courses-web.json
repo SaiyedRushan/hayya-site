@@ -1,0 +1,158 @@
+{
+  "_comment": "What the course pages need that the app's courses don't have. 'intro' answers the page's question in a few sentences. 'asks' is the line under an activity's title: in the app it says what to tap, so every one is written again here, or left empty when the title is enough. 'titles' and 'edits' replace words that only make sense in the app. Steps are named lesson.step, counted from 1. 'app' says where the course can be taken: change it when a release changes that.",
+  "date": "2026-12-28",
+  "courses": [
+    {
+      "id": "dawah",
+      "slug": "dawah",
+      "name": "Daʿwah: telling people about Islam",
+      "headTitle": "How to give daʿwah, in 8 short lessons | Hayya",
+      "description": "How to start talking about Islam, how to explain it in one minute, what to say to Christians and Jews, and what to do when you don’t know the answer.",
+      "summary": "How to start, what to say, and what to do when you don’t know the answer.",
+      "intro": "Daʿwah means inviting someone to look at Islam. Your part is to tell them clearly and kindly, and to be honest about what you don’t know. Whether they believe is with Allah.",
+      "cover": "tea",
+      "app": "This course is in the Hayya app on Android too, where you answer the questions yourself and earn a badge at the end. It isn’t in the iPhone app yet.",
+      "alts": {
+        "door": "An open door at night, with light falling out of it",
+        "plant": "A young plant in a pot, a watering can beside it, and the sun above",
+        "bubbles": "Two speech bubbles, one with spikes and one round",
+        "lanterns": "Four lit lanterns hanging in a row",
+        "bridge": "A stone bridge joining two banks of a river",
+        "book": "An open book with a question mark on one page, and a pencil",
+        "teapot": "A teapot taken off the flame to cool",
+        "tea": "Two glasses of tea on one table"
+      },
+      "lessons": { "8": { "line": "Everything from the first seven lessons, in one talk" } },
+      "titles": {
+        "4.2": "The answer, in four sentences",
+        "5.4": "A conversation with Maria",
+        "6.3": "A conversation with Daniel",
+        "7.4": "A conversation with Alex",
+        "8.2": "What Sam asked"
+      },
+      "asks": {
+        "1.3": "",
+        "2.4": "",
+        "3.3": "At dinner, a friend asks why you don’t drink alcohol.",
+        "4.2": "",
+        "4.4": "You may know these words. The person you are talking to probably doesn’t. Here is a plain way to say each one.",
+        "5.3": "You may be asked about any of these.",
+        "6.4": ""
+      },
+      "edits": {
+        "On the next screen, you’ll put them in order.": "",
+        "For each one, pick the reply you would give.": "As you read, think about what you would say."
+      }
+    },
+    {
+      "id": "prophets",
+      "slug": "prophets",
+      "name": "Prophets and their stories",
+      "headTitle": "Stories of the prophets in the Qur’an, in 10 lessons | Hayya",
+      "description": "Adam, Nuh, Ibrahim, Yusuf, Musa, Yunus, Ayyub, Dawud, Sulayman, ʿIsa and Muhammad ﷺ: their stories from the Qur’an, and what each one teaches you.",
+      "summary": "Stories from the Qur’an, and what you can learn from each one.",
+      "intro": "Prophets are people Allah chose to receive His message and teach it to everyone else. The Qur’an tells the stories of many of them. They lived in different times, and they all taught the same thing first: worship Allah alone.",
+      "cover": "ark-3",
+      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "alts": {
+        "path": "A path at night with lamps along it"
+      },
+      "lessons": {
+        "3": { "title": "Nuh (Noah) and the ship" },
+        "4": { "title": "Ibrahim (Abraham) and the fire" },
+        "5": { "title": "Yusuf (Joseph) and his brothers" },
+        "6": { "title": "Musa (Moses) and the sea" },
+        "7": { "title": "Yunus (Jonah) and Ayyub (Job)" },
+        "8": { "title": "Dawud (David) and Sulayman (Solomon)" },
+        "9": { "title": "Maryam (Mary) and ʿIsa (Jesus)" },
+        "10": { "line": "His story, and how all the stories fit together" }
+      },
+      "titles": {
+        "5.4": "His life in order"
+      },
+      "asks": {
+        "1.3": "Their names in Arabic, and in English.",
+        "1.4": "",
+        "2.5": "Both of them disobeyed Allah. This is what each of them did next.",
+        "3.5": "",
+        "4.2": "Ibrahim showed his people that nothing in the sky is God. This is what he looked at.",
+        "5.4": "",
+        "6.4": "Musa had to speak to the most powerful man in Egypt, so he asked Allah for help. These are the things he asked for.",
+        "7.5": "",
+        "8.2": "",
+        "9.5": "You may be asked about any of these.",
+        "10.4": "",
+        "10.5": ""
+      },
+      "edits": {
+        "It comes true at the end of the story, and you’ll be asked how.": "It comes true at the end of the story.",
+        "You’ll see some of them on the next screen.": "Here are some of them."
+      }
+    },
+    {
+      "id": "madhabs",
+      "slug": "four-madhabs",
+      "name": "The four madhabs",
+      "headTitle": "The four madhabs explained, in 9 short lessons | Hayya",
+      "description": "What a madhab is, who Abu Hanifa, Malik, al-Shafiʿi and Ahmad were, and why Hanafis, Malikis, Shafiʿis and Hanbalis pray a little differently.",
+      "summary": "Who the four imams were, and why Muslims pray a little differently.",
+      "intro": "A madhab is a way of working out what Islam says to do, from the Qur’an and from what the Prophet ﷺ taught. The four that are followed today are Hanafi, Maliki, Shafiʿi and Hanbali. They agree on the big things, such as five prayers a day, and differ mostly in the details.",
+      "cover": "streams",
+      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "alts": {
+        "streams": "Four streams from one spring, all watering the same field",
+        "stand": "Four steps leading up to an open Qur’an on a stand",
+        "stick": "A stick in the sun and its shadow on the ground",
+        "mats": "Four prayer mats side by side in one row"
+      },
+      "lessons": {
+        "8": { "line": "How a shadow tells you the time" },
+        "9": { "line": "What to do about differences" }
+      },
+      "titles": {
+        "5.4": "A conversation with Bilal",
+        "9.3": "A conversation with Sami"
+      },
+      "asks": {
+        "1.2": "Each one is named after the scholar it began with. This is where many people follow it today.",
+        "1.4": "",
+        "3.3": "These are the four main places to look, in order.",
+        "3.6": "",
+        "4.3": "",
+        "6.3": "",
+        "7.3": "",
+        "7.4": "Three of the four imams are joined like a chain.",
+        "8.2": "Think of a stick in the ground. Just after noon it has a short shadow, and the shadow grows as the sun goes down.",
+        "8.4": "",
+        "9.2": "",
+        "9.5": "",
+        "9.6": ""
+      },
+      "edits": {
+        "You can try it on the next screen.": "",
+        "You’ll try it on the next two screens.": "There is an example just below.",
+        "You just used qiyas: the same reason, so the same rule.": "This is qiyas: the same reason, so the same rule."
+      },
+      "related": [
+        ["How to make wudu, and what each madhab requires", "../blog/how-to-make-wudu"],
+        ["How to do ghusl, and what each madhab requires", "../blog/how-to-do-ghusl"]
+      ],
+      "sources": [
+        ["What a madhab is, and how the four agree and differ", "Yaqeen Institute, What is a Madhhab?", "https://yaqeeninstitute.org/read/paper/what-is-a-madhhab-exploring-the-role-of-islamic-schools-of-law"],
+        ["Where each madhab is followed", "Wikipedia, Madhhab", "https://en.wikipedia.org/wiki/Madhhab"],
+        ["Abu Hanifa’s life", "Wikipedia, Abu Hanifa", "https://en.wikipedia.org/wiki/Abu_Hanifa"],
+        ["How Abu Hanifa taught", "SeekersGuidance, The Method of Abu Hanifa", "https://seekersguidance.org/articles/featured-articles/hanafi-way-method-abu-hanifa/"],
+        ["Malik’s life", "Wikipedia, Malik ibn Anas", "https://en.wikipedia.org/wiki/Malik_ibn_Anas"],
+        ["Malik saying he didn’t know", "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 2/838", "https://www.abuaminaelias.com/dailyhadithonline/2021/08/06/malik-i-do-not-know/"],
+        ["Malik asking the ruler not to force his book on people", "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 870", "https://www.abuaminaelias.com/dailyhadithonline/2012/12/10/malik-fiqh-force-caliph/"],
+        ["Al-Shafiʿi’s life", "Wikipedia, Al-Shafiʿi", "https://en.wikipedia.org/wiki/Al-Shafi%27i"],
+        ["Al-Shafiʿi saying to follow the hadith over him", "Al-Nawawi, al-Majmuʿ 1/104", "https://www.abuaminaelias.com/dailyhadithonline/2017/10/22/shafii-leave-opinion-for-sunnah/"],
+        ["Ahmad’s life", "Wikipedia, Ahmad ibn Hanbal", "https://en.wikipedia.org/wiki/Ahmad_ibn_Hanbal"],
+        ["When Asr starts", "Wikipedia, Asr prayer", "https://en.wikipedia.org/wiki/Asr_prayer"],
+        ["How much of the head is wiped", "Islamweb 449212", "https://www.islamweb.net/en/fatwa/449212/"],
+        ["Whether you have to follow one madhab", "SeekersGuidance", "https://seekersguidance.org/answers/hanafi-fiqh/is-following-one-madhab-obligatory/"],
+        ["Praying behind an imam of another madhab", "Islamweb 84271", "https://www.islamweb.net/en/fatwa/84271/"]
+      ]
+    }
+  ]
+}
