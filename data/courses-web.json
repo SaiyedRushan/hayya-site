@@ -53,7 +53,7 @@
       "summary": "Stories from the Qur’an, and what you can learn from each one.",
       "intro": "Prophets are people Allah chose to receive His message and teach it to everyone else. The Qur’an tells the stories of many of them. They lived in different times, and they all taught the same thing first: worship Allah alone.",
       "cover": "ark-3",
-      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "app": "This course is in the Hayya app on Android too, where you answer the questions yourself and earn a badge at the end. It isn’t in the iPhone app yet.",
       "alts": {
         "path": "A path at night with lamps along it"
       },
@@ -131,6 +131,8 @@
       "edits": {
         "You can try it on the next screen.": "",
         "You’ll try it on the next two screens.": "There is an example just below.",
+        "In Hayya, tap the name Asr on Home to see both times for today.": "In the Hayya app on Android, press the name Asr on Home to see both times for today.",
+        "Look at both Asr times in Hayya, and see how far apart they are today.": "Look up both Asr times for today, and see how far apart they are.",
         "You just used qiyas: the same reason, so the same rule.": "This is qiyas: the same reason, so the same rule."
       },
       "related": [

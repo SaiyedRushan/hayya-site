@@ -59,9 +59,7 @@ class Page:
             if old in s:
                 self.used.add(old)
                 s = s.replace(old, new).strip()
-        # The one place the word belongs: what you press in the app to see both times.
-        left = s.replace('In Hayya, tap the name Asr', '')
-        if APP_ONLY.search(left):
+        if APP_ONLY.search(s):
             raise SystemExit(f'{self.web["id"]}: this only makes sense in the app, add it to "edits": {s}')
         out = blog.inline(s)
         out = REF.sub(lambda m: f'<a href="https://quran.com/{m[2]}/{m[3]}" target="_blank" rel="noopener">{m[1]} {m[2]}:{m[3]}</a>', out)
