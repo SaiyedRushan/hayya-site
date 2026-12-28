@@ -1,0 +1,54 @@
+/* The page an invite's link opens (friend.html), on top of styles.css. */
+
+/* friend.js says which of the two to show. Until it has, neither flashes by. */
+.friend .when-code, .friend .when-none { display: none; }
+.friend[data-state="code"] .when-code, .friend[data-state="none"] .when-none { display: block; }
+.friend .on-computer { display: none; }
+.friend[data-on="computer"] .on-computer { display: block; }
+.friend[data-on="computer"] .on-phone { display: none; }
+
+.invite {
+  background: var(--green); color: var(--cream);
+  text-align: center; padding: 28px 0 40px; min-height: 420px;
+}
+.invite h1 {
+  font: 700 clamp(31px, 7.4vw, 46px)/1.15 var(--serif);
+  max-width: 15em; margin: 14px auto 10px; text-wrap: balance;
+}
+.invite .lead { max-width: 33em; margin: 0 auto; color: var(--cream-dim); font-size: 17px; text-wrap: pretty; }
+.invite .small { max-width: 30em; margin: 14px auto 0; color: var(--cream-dim); font-size: 14.5px; text-wrap: balance; }
+.invite .on-computer { font-size: 16px; margin-top: 22px; }
+.invite .open { margin-top: 26px; padding: 17px 30px; font-size: 17px; touch-action: manipulation; }
+
+/* Two lanterns: your friend's is lit already, and yours lights as the page opens. */
+.lanterns { display: block; width: min(236px, 62vw); height: auto; margin: 0 auto; overflow: visible; }
+.lanterns .flame { transform-box: fill-box; transform-origin: 50% 100%; }
+.friend[data-state="code"] .yours .flame { animation: light .7s .55s cubic-bezier(.23, 1, .32, 1) backwards; }
+.friend[data-state="code"] .yours .glow { animation: glow 1.1s .6s cubic-bezier(.23, 1, .32, 1) backwards; }
+.friend[data-state="none"] .yours .flame, .friend[data-state="none"] .yours .glow { display: none; }
+@keyframes light { from { opacity: 0; transform: scale(.5, .3); } }
+@keyframes glow { from { opacity: 0; } }
+
+.after { padding-top: 34px; padding-bottom: 72px; }
+.after h2 { font-size: 21px; color: var(--green); margin: 0 0 10px; }
+.after .when-code { margin-bottom: 40px; }
+.after p { color: #33403a; margin: 0 0 12px; text-wrap: pretty; }
+.after p a { text-decoration: underline; text-underline-offset: 3px; }
+.todo { margin: 0; padding-left: 24px; }
+.todo li { margin: 0 0 22px; padding-left: 6px; color: #33403a; }
+.todo li::marker { color: var(--green); font-weight: 700; }
+.todo strong { color: var(--ink); }
+.todo .store-badges { justify-content: flex-start; margin: 14px 0 0; }
+.friend[data-phone="ios"] .todo .android, .friend[data-phone="android"] .todo .ios { display: none; }
+.code { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 14px; }
+.code output {
+  font: 700 27px/1.2 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: .06em;
+  color: var(--green); user-select: all; -webkit-user-select: all;
+}
+.copied { min-height: 1.6em; margin: 8px 0 0; font-size: 14.5px; }
+.after .note { color: var(--muted); font-size: 14.5px; }
+
+@media (hover: none) { .friend .btn:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .friend .yours .flame, .friend .yours .glow { animation: none !important; }
+}

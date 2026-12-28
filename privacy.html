@@ -55,7 +55,7 @@
         <h2>The short version</h2>
         <p><strong>If you don't make an account</strong>, your prayers, settings, location and everything you write in Hayya stay on your phone. We never receive them.</p>
         <p><strong>If you make an account</strong>, which is optional and free, our server keeps your email address and a copy of your progress and settings, so you have them on a new phone or on two phones. Your location, your birthday and the apps you block are never sent. You can delete the account in the app at any time, and the copy is deleted with it. <a href="#account">Section 3</a> has the details.</p>
-        <p>There are no ads, no analytics SDK and no tracking, and we never sell your data. The ideas board in the app is separate, and anonymous unless you add your email to a post to get a reply (<a href="#board">section 8</a>). Hayya on your TV has no account and collects nothing (<a href="#tv">section 7</a>).</p>
+        <p>There are no ads, no analytics SDK and no tracking, and we never sell your data. <strong>If you use Friends</strong>, the people you add see the name you typed and only what you choose to share. Your prayers can't be shared (<a href="#friends">section 3</a>). The ideas board in the app is separate, and anonymous unless you add your email to a post to get a reply (<a href="#board">section 8</a>). Hayya on your TV has no account and collects nothing (<a href="#tv">section 7</a>).</p>
       </div>
 
       <p>This Privacy Policy explains how the Hayya mobile application ("Hayya", "the app", "we", "us") handles information. By using Hayya you agree to this policy.</p>
@@ -65,6 +65,7 @@
       <ul>
         <li><strong>Just the app:</strong> nothing about you. The app checks for updates (<a href="#updates">section 6</a>) and downloads things you open, such as Qur'an text and recitations (<a href="#third">section 5</a>).</li>
         <li><strong>An account:</strong> your email address and a copy of your progress and settings (<a href="#account">section 3</a>).</li>
+        <li><strong>Friends:</strong> the name you type, who your friends are and what you choose to share with them (<a href="#friends">section 3</a>).</li>
         <li><strong>The ideas board:</strong> your posts and votes, under a random ID (<a href="#board">section 8</a>).</li>
         <li><strong>A crash report:</strong> what broke and your phone's model, only if you press send (<a href="#crash">section 2</a>).</li>
       </ul>
@@ -94,7 +95,7 @@
       <p>If you ask Hayya to block apps at prayer time or remind you how long you've used them, it checks which app is open on your phone. The list and the times stay on your phone, with or without an account.</p>
 
       <h3>Notifications and alarms</h3>
-      <p>Prayer alarms are scheduled locally on your device using its notification and alarm systems. We send no push notifications, and no server is involved in your alarms firing — they work with no connection at all.</p>
+      <p>Prayer alarms are scheduled locally on your device using its notification and alarm systems. No server is involved in your alarms, so they work with no connection at all. The only notification that comes to you over the internet is a reminder from a friend, and only if you use <a href="#friends">Friends</a>.</p>
 
       <h3 id="crash">If Hayya stops working</h3>
       <p>When something in the app breaks, a report about it is saved on your phone. Hayya then asks if you want to send it to us. If you don't press send, we never receive it.</p>
@@ -119,13 +120,29 @@
       <p>Your location and city, your birthday, the days you paused prayers for your period, the apps you block or limit and how long you use them, sound files you chose on your phone, and anything from your microphone.</p>
 
       <h3>What we use it for</h3>
-      <p>Signing you in, and giving your phones the same progress and settings. Nothing else: no ads, no profiling, no selling or sharing, and no training of AI.</p>
+      <p>Signing you in, giving your phones the same progress and settings, and running Friends if you use it. Nothing else: no ads, no profiling, no selling or sharing, and no training of AI.</p>
 
       <h3>Who can see it</h3>
-      <p>No other user can. It travels over an encrypted connection and is kept in a database run by Supabase in the United States. It isn't end-to-end encrypted, so as the people who run the server we are technically able to read it. We don't, unless you ask us to fix a problem with your account.</p>
+      <p>No other user can, apart from what you choose to share with your friends, as described below. It travels over an encrypted connection and is kept in a database run by Supabase in the United States. It isn't end-to-end encrypted, so as the people who run the server we are technically able to read it. We don't, unless you ask us to fix a problem with your account.</p>
+
+      <h3 id="friends">If you use Friends</h3>
+      <p>Friends lets you and people you know see when each of you finishes your adhkar, and remind each other to read them. It is off until you start it. Nobody can search for you: you become friends only when one of you sends an invite and the other accepts it.</p>
+      <p><strong>What your friends see:</strong> the name you type, and what you turn on. You can share that you finished your morning, evening or before-sleep adhkar, that you read or listened to the Qur'an, and that you studied. They see which of these you did today, and on how many of the last 7 days you did any of them. They are never told what you didn't do. Your prayers can't be shared, and your friends don't see your email address.</p>
+      <p><strong>What we keep for it:</strong></p>
+      <ul>
+        <li>The name you typed, what you chose to share, and the difference between your phone's clock and universal time, so that "today" is your own day.</li>
+        <li>What you did on each of the last 7 days, only for the things you share. Older days are deleted the next time the app updates them.</li>
+        <li>Who your friends are, the people you blocked, and whose reminders you turned off. We don't tell people you blocked them or turned off their reminders.</li>
+        <li>Your invite codes. A code stops working once somebody uses it, or after 7 days.</li>
+        <li>If you get reminders: an address that lets us send a notification to your phone, and the language the app is set to.</li>
+        <li>Which reminders were sent, by whom and for which list. This is there so that nobody can send too many. Older ones are deleted the next time a friend reminds you.</li>
+      </ul>
+      <p><strong>Reminders:</strong> a reminder always says the same thing: your friend's name, and which adhkar list it is for. Nobody can write their own message. To reach your phone it goes through Expo, and then Apple or Google. You can turn reminders off for everybody or for one friend on the Friends page.</p>
+      <p><strong>The invite page on this website:</strong> the code is in the part of the link after the #, which your browser doesn't send to any server.</p>
+      <p><strong>Deleting it:</strong> press "Stop using Friends" on the Friends page. That takes you off your friends' lists and deletes all of this straight away, except the list of people you blocked, which stays so they remain blocked. Unblock them first, or delete your account, to remove that too.</p>
 
       <h3 id="delete-account">Deleting your account</h3>
-      <p>In the app, open Settings, then Your account, then "Delete my account". That deletes your account and everything saved in it from our database straight away. What is on your phone stays there until you uninstall Hayya. If you can't open the app, see <a href="delete-account.html">how to delete your account</a>.</p>
+      <p>In the app, open Settings, then Your account, then "Delete my account". That deletes your account and everything saved in it, Friends included, from our database straight away. What is on your phone stays there until you uninstall Hayya. If you can't open the app, see <a href="delete-account.html">how to delete your account</a>.</p>
       <p>Signing out doesn't delete anything: your progress stays on the phone and in your account. We keep an account until you delete it.</p>
 
       <h2>4. Device permissions and why they are used</h2>
@@ -146,10 +163,11 @@
       <p>We do not sell or share your personal data with third parties, and we do not integrate any advertising or analytics SDK. These external services are involved in running the app:</p>
       <ul>
         <li><strong>Your device's operating system</strong> (Apple or Google) provides the location and geocoding that turn a city name or GPS reading into coordinates. Their handling of that request is governed by your device maker's privacy policy.</li>
-        <li><strong>Expo</strong> (Expo, Inc.) provides the over-the-air update service described in the next section, acting as a processor on our behalf.</li>
+        <li><strong>Expo</strong> (Expo, Inc.) provides the over-the-air update service described in the next section, and passes on reminders from friends (<a href="#friends">section 3</a>), acting as a processor on our behalf.</li>
         <li><strong>Supabase</strong> (Supabase, Inc.) hosts the database for accounts (<a href="#account">section 3</a>), for the ideas board (<a href="#board">section 8</a>) and for crash reports you send (<a href="#crash">section 2</a>), as a processor on our behalf.</li>
         <li><strong>Resend</strong> (Resend, Inc.) sends the emails with your sign-in codes, and emails us each new post or report on the ideas board so we can review it. It is a processor on our behalf too.</li>
         <li><strong>Google and Apple</strong> confirm who you are, only if you choose to sign in with them. They learn that you use Hayya, and nothing you do in it.</li>
+        <li><strong>Apple and Google</strong> also deliver reminders from friends to your phone, only if you use Friends. A reminder holds your friend's name and which adhkar list it is for.</li>
         <li><strong>Services the app downloads from,</strong> only when you open what they provide: Qur'an text, page fonts and recitations from alquran.cloud, quran.com, everyayah.com and jsDelivr. They see your IP address and which file was asked for, and nothing else about you.</li>
         <li><strong>GitHub</strong> (GitHub, Inc.) hosts this website, including the small file the app fetches to learn the latest version on the app stores. That request goes to GitHub's servers and is subject to their standard web logging.</li>
       </ul>
@@ -206,7 +224,7 @@
       <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:support@hayyaprayer.com">support@hayyaprayer.com</a>.</p>
 
       <div class="callout">
-        <strong>Data safety summary:</strong> Without an account, your prayers, location and settings stay on your phone. With one, we keep your email address, an account ID, your name and picture link if you use Google, and a copy of your progress and settings, only to run the account. You can delete it all in the app. Your location is never sent. Nothing is shared or sold, and there are no ads or analytics. The ideas board is anonymous, unless you add your email to a post to get a reply.
+        <strong>Data safety summary:</strong> Without an account, your prayers, location and settings stay on your phone. With one, we keep your email address, an account ID, your name and picture link if you use Google, and a copy of your progress and settings, only to run the account. You can delete it all in the app. Friends you add see the name you typed and what you choose to share, never your prayers. Your location is never sent. Nothing is sold, and there are no ads or analytics. The ideas board is anonymous, unless you add your email to a post to get a reply.
       </div>
     </div>
   </main>

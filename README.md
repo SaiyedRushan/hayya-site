@@ -14,8 +14,18 @@ in the app (share, support, and the `version.json` update check) keep working.
 | Privacy Policy | `privacy.html` | **Privacy policy URL (required)** |
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
+| Friend invite | `friend.html`, `friend.css`, `friend.js` | None |
 | Courses | `courses/index.html` and a page per course, written by `tools/build-courses.py` | None |
 | Blog | `blog/index.html` and a page per post, written by `tools/build-blog.py` | None |
+
+## The friend invite page
+
+`friend.html` is where an invite sent from the app's Friends page leads: `friend.html#ABCDE-23456`.
+The code sits after the `#`, so it never reaches GitHub's logs. `friend.js` reads it, points the
+button at `hayya://friend/<code>` and shows the code to copy. The code's letters are the app's own
+(`src/lib/friends/model.ts`), so change both together. On a computer the page says to use a phone,
+and without a whole code it says the link was cut off. It is `noindex` and left out of `sitemap.xml`
+on purpose, and has no "Get the app" button at the top because the page's own button comes first.
 
 ## Store links
 
