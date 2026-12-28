@@ -66,6 +66,7 @@
         <li><strong>Just the app:</strong> nothing about you. The app checks for updates (<a href="#updates">section 6</a>) and downloads things you open, such as Qur'an text and recitations (<a href="#third">section 5</a>).</li>
         <li><strong>An account:</strong> your email address and a copy of your progress and settings (<a href="#account">section 3</a>).</li>
         <li><strong>The ideas board:</strong> your posts and votes, under a random ID (<a href="#board">section 8</a>).</li>
+        <li><strong>A crash report:</strong> what broke and your phone's model, only if you press send (<a href="#crash">section 2</a>).</li>
       </ul>
 
       <h2>2. Information processed on your device</h2>
@@ -94,6 +95,11 @@
 
       <h3>Notifications and alarms</h3>
       <p>Prayer alarms are scheduled locally on your device using its notification and alarm systems. We send no push notifications, and no server is involved in your alarms firing — they work with no connection at all.</p>
+
+      <h3 id="crash">If Hayya stops working</h3>
+      <p>When something in the app breaks, a report about it is saved on your phone. Hayya then asks if you want to send it to us. If you don't press send, we never receive it.</p>
+      <p><strong>What is in a report:</strong> the error message and the part of the app's code it came from, which screen was open, when it happened, your version of Hayya, whether you use an iPhone or Android and which version of it, and on Android your phone's model. It doesn't include your prayers, your location, your email or anything you wrote. Reports aren't linked to your account.</p>
+      <p><strong>Where it is kept:</strong> in a database run by Supabase in the United States, and we use it only to fix the problem. When new reports come in, any older than 180 days are deleted.</p>
 
       <h2 id="account">3. If you make an account</h2>
       <p>You don't need an account to use Hayya. It exists so you can keep your progress when you change phones, or use Hayya on two.</p>
@@ -141,7 +147,7 @@
       <ul>
         <li><strong>Your device's operating system</strong> (Apple or Google) provides the location and geocoding that turn a city name or GPS reading into coordinates. Their handling of that request is governed by your device maker's privacy policy.</li>
         <li><strong>Expo</strong> (Expo, Inc.) provides the over-the-air update service described in the next section, acting as a processor on our behalf.</li>
-        <li><strong>Supabase</strong> (Supabase, Inc.) hosts the database for accounts (<a href="#account">section 3</a>) and for the ideas board (<a href="#board">section 8</a>), as a processor on our behalf.</li>
+        <li><strong>Supabase</strong> (Supabase, Inc.) hosts the database for accounts (<a href="#account">section 3</a>), for the ideas board (<a href="#board">section 8</a>) and for crash reports you send (<a href="#crash">section 2</a>), as a processor on our behalf.</li>
         <li><strong>Resend</strong> (Resend, Inc.) sends the emails with your sign-in codes, and emails us each new post or report on the ideas board so we can review it. It is a processor on our behalf too.</li>
         <li><strong>Google and Apple</strong> confirm who you are, only if you choose to sign in with them. They learn that you use Hayya, and nothing you do in it.</li>
         <li><strong>Services the app downloads from,</strong> only when you open what they provide: Qur'an text, page fonts and recitations from alquran.cloud, quran.com, everyayah.com and jsDelivr. They see your IP address and which file was asked for, and nothing else about you.</li>
@@ -190,7 +196,7 @@
       <p>Hayya is suitable for all ages, and it works fully without an account. Accounts are not meant for children under 13, or under the age your country sets for this. If your child made one, delete it in the app or email us and we will.</p>
 
       <h2>10. Data security and retention</h2>
-      <p>Without an account, your data is protected by your phone's own security and we keep nothing, because we never receive it. With an account, we keep the copy until you delete it. Supabase, Expo and GitHub keep short technical logs of requests, such as IP addresses, under their own policies. Ideas board posts and votes are kept as described in <a href="#board">section 8</a>.</p>
+      <p>Without an account, your data is protected by your phone's own security and we keep nothing, because we never receive it. With an account, we keep the copy until you delete it. Supabase, Expo and GitHub keep short technical logs of requests, such as IP addresses, under their own policies. Ideas board posts and votes are kept as described in <a href="#board">section 8</a>, and crash reports as described in <a href="#crash">section 2</a>.</p>
       <p>You can ask us for a copy of what your account holds, or ask us to correct or delete it, by emailing <a href="mailto:support@hayyaprayer.com">support@hayyaprayer.com</a>.</p>
 
       <h2>11. Changes to this policy</h2>
