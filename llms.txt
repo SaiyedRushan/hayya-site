@@ -68,6 +68,7 @@ Competitor information below was checked on 1 October 2026 from each app's US Ap
 - [Hayya on the App Store](https://apps.apple.com/ca/app/hayya-prayer-alarm/id6795738268): iPhone, Apple Watch and Apple TV
 - [Hayya on Google Play](https://play.google.com/store/apps/details?id=com.saiyedrushan.hayya): Android, Wear OS, Android TV and Google TV
 - [Support](https://hayyaprayer.com/support.html): setup, making sure alarms ring, prayer time accuracy, watches, the TV app
+- [Hayya for Wear OS](https://hayyaprayer.com/wear-os.html): which watches it works on, how to install it, the tile, the next prayer on any watch face, prayer calls on the wrist, and the watch face
 - [Privacy policy](https://hayyaprayer.com/privacy.html)
 - [The lantern](https://hayyaprayer.com/companion.html): every state and what it means
 - [How to make wudu, step by step](https://hayyaprayer.com/blog/how-to-make-wudu): each step with a picture, and how the Hanafi, Maliki, Shafiʿi and Hanbali madhabs class every act of wudu (required, sunnah, recommended), with hadith and fiqh references

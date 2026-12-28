@@ -460,6 +460,7 @@ button.prow:active { transform: scale(.98); }
 .tabs button:hover, .seg-row button:hover { border-color: rgba(227, 201, 131, .5); }
 .tabs button[aria-selected="true"], .seg-row button[aria-pressed="true"] { background: var(--gold-bright); color: var(--green); border-color: var(--gold-bright); }
 .watch-fine { margin: 18px 0 0; font-size: 14.5px; color: rgba(233, 225, 207, .7); text-align: center; }
+.watch-fine a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- TV ---------- */
 /* A plain flat-screen on the paper background: thin dark bezel, a short neck
