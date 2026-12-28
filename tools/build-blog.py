@@ -14,6 +14,9 @@ size up. A link to another site opens in a new tab.
 A post with a "source" was first published elsewhere: its page links there and
 names it as the canonical URL, so search engines don't treat it as a copy.
 
+"headTitle" and "description" are optional: shorter versions of the title and
+summary for search results and link previews. The page itself keeps the full ones.
+
 Run from the repo root after editing data/blog.json:
 
     python3 tools/build-blog.py
@@ -146,7 +149,7 @@ def post_page(p):
     url = f'{SITE}/blog/{p["slug"]}'
     ld = {
         '@context': 'https://schema.org', '@type': 'BlogPosting',
-        'headline': p['title'], 'description': p['summary'],
+        'headline': p['title'], 'description': p.get('description', p['summary']),
         'datePublished': p['date'], 'dateModified': p['date'],
         'url': url, 'mainEntityOfPage': p.get('source', url), 'inLanguage': 'en',
         'image': f'{SITE}/assets/og-image.png',
@@ -161,7 +164,7 @@ def post_page(p):
     source = (f'<span>First published on <a href="{p["source"]}" target="_blank" rel="noopener">Learn Quran</a></span>'
               if p.get('source') else '')
     body = '\n'.join(block(b) for b in p['body'])
-    page = head(f'{p["title"]} | Hayya', p['summary'], p.get('source', url), url, 'article', extra)
+    page = head(p.get('headTitle', f'{p["title"]} | Hayya'), p.get('description', p['summary']), p.get('source', url), url, 'article', extra)
     page += f'''
   <main class="doc">
     <article class="wrap post">
