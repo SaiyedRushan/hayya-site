@@ -830,6 +830,25 @@ button.prow:active { transform: scale(.98); }
 .rail-btn svg { width: 22px; height: 22px; }
 .rail-btn.prev { left: -10px; } .rail-btn.next { right: -10px; }
 
+/* Links under the pictures to the pages with more */
+.more-links { list-style: none; margin: clamp(32px, 5vw, 52px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; border-bottom: 1px solid var(--line); }
+.more-links a { display: grid; grid-template-columns: 1fr auto; column-gap: 20px; align-items: center; align-content: center; height: 100%; padding: 20px 4px; border-top: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.more-links strong { font-size: 18px; color: var(--green); line-height: 1.35; }
+.more-links span { grid-column: 1; color: var(--muted); font-size: 15.5px; line-height: 1.5; }
+.more-links svg { grid-column: 2; grid-row: 1 / span 2; width: 22px; height: 22px; color: var(--gold); transition: transform .2s var(--ease); }
+.more-links a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) { .more-links a:hover svg { transform: translateX(4px); } }
+@media (max-width: 760px) { .more-links { grid-template-columns: 1fr; } }
+
+/* The top and bottom of features.html and whats-new.html */
+.sec h1 { font-family: var(--serif); font-weight: 700; color: var(--green); font-size: clamp(36px, 5.6vw, 62px); line-height: 1.08; margin: 0 0 16px; letter-spacing: -.01em; text-wrap: balance; }
+.page-head { padding-bottom: clamp(36px, 5vw, 56px); text-align: center; }
+.page-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin: 24px 0 0; }
+.page-jump a { display: inline-block; padding: 10px 0; font-weight: 700; color: var(--green); text-underline-offset: 4px; }
+.page-end { text-align: center; }
+.page-end .btn { margin-top: 26px; }
+.tl-body a, .page-end .sub a { color: var(--green); font-weight: 600; }
+
 /* ---------- Compare ---------- */
 .cmp-wrap { overflow-x: auto; border-radius: 24px; border: 1px solid var(--line); background: #fff; box-shadow: 0 24px 50px -30px rgba(12, 43, 33, .3); }
 .cmp { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 15px; }
@@ -901,9 +920,9 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .decks-card .decks a:hover::after { transform: translateX(3px); opacity: 1; }
 
 /* ---------- Reviews ---------- */
-/* A dark banner with the score and one featured review, then a wall of cards.
-   Columns, not a grid: the reviews run from one line to twelve, and columns let
-   each card take the height it needs without leaving gaps under the short ones. */
+/* A dark banner with the score and one featured review, then a strip of cards the
+   full width of the page. home.js moves the strip, stops it under the pointer, and
+   lets you drag it. Without JavaScript, or with Reduce Motion on, it scrolls by hand. */
 #reviews h2 { text-wrap: balance; }
 .reviews-banner {
   position: relative; overflow: hidden; isolation: isolate;
@@ -945,18 +964,36 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .review-featured .review-name { color: var(--cream); }
 .review-featured .review-meta { color: rgba(233, 225, 207, .65); }
 
-.reviews { columns: 3 300px; column-gap: 22px; }
-.review {
-  position: relative; break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 22px;
-  background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 28px 28px 24px;
-  box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 12px 30px -18px rgba(12, 43, 33, .18);
-  transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
+.rev-strip {
+  overflow-x: auto; scrollbar-width: none; padding: 14px 0 44px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
-.review:hover { transform: translateY(-4px); border-color: rgba(201, 162, 75, .55); box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 22px 40px -20px rgba(12, 43, 33, .28); }
+.rev-strip::-webkit-scrollbar { display: none; }
+.rev-strip:focus-visible { outline: 3px solid var(--gold); outline-offset: -6px; border-radius: 28px; }
+.rev-strip.is-moving { overflow: hidden; touch-action: pan-y; cursor: grab; }
+.rev-strip.is-dragging { cursor: grabbing; user-select: none; -webkit-user-select: none; }
+.rev-track { display: flex; width: max-content; }
+.rev-strip.is-moving .rev-track { will-change: transform; }
+/* The gap after the last card is inside the set, so the copy that follows lines up. */
+.rev-set { display: flex; align-items: stretch; gap: 20px; padding-right: 20px; }
+.review {
+  position: relative; flex: none; width: 360px; margin: 0; display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px 22px;
+  box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 12px 30px -18px rgba(12, 43, 33, .18);
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
+}
+.review-short { width: 300px; }
+.review-long { width: 660px; }
+@media (hover: hover) and (pointer: fine) {
+  .review:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 26px 44px -20px rgba(12, 43, 33, .34); }
+  .review:hover::before { opacity: .6; }
+}
 /* An opening quote mark in the corner of every card. */
 .review::before {
   content: "\201C"; position: absolute; top: 6px; right: 20px;
   font-family: var(--serif); font-size: 84px; line-height: 1; color: var(--gold); opacity: .22; pointer-events: none;
+  transition: opacity .25s;
 }
 .review .stars { color: var(--gold); }
 .review .stars svg { width: 16px; height: 16px; }
@@ -966,10 +1003,15 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 /* One-line reviews read as pull quotes, in the serif and larger. */
 .review-short { background: linear-gradient(180deg, #fffaf0, #fff); }
 .review-short blockquote p { font-family: var(--serif); font-size: 21px; line-height: 1.45; color: var(--green); }
+.review [lang="ar"] { font-family: var(--serif); }
+.review h3[dir="rtl"] { padding: 0; }
+.review blockquote[dir="rtl"] p { font-size: 18px; line-height: 1.8; }
+.review-short blockquote[dir="rtl"] p { font-size: 22px; }
 .review-translation { margin: 10px 0 0; font-size: 14px; font-style: italic; color: var(--muted); }
 
+.rev-more { display: none; }
 .review-by { display: flex; align-items: center; gap: 12px; margin-top: 22px; }
-.review .review-by { padding-top: 18px; border-top: 1px dashed var(--line); }
+.review .review-by { margin-top: auto; padding-top: 16px; border-top: 1px dashed var(--line); }
 .review-avatar {
   flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
   font-family: var(--serif); font-weight: 700; font-size: 19px; line-height: 1; padding-top: 3px;
@@ -983,30 +1025,32 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .review-meta { font-size: 13px; color: var(--muted); }
 .review-meta span { margin: 0 4px; }
 
-.reviews-more { text-align: center; margin: 18px 0 0; color: var(--muted); }
+.review > :nth-last-child(2), .review-long > :nth-last-child(3) { margin-bottom: 20px; }
+#rev-pause[hidden] { display: none; }
+.rev-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 24px; }
+.reviews-more { text-align: center; margin: 0; color: var(--muted); }
 .reviews-more a { color: var(--green); font-weight: 700; }
 
 @media (max-width: 760px) {
   .reviews-banner { grid-template-columns: 1fr; text-align: left; }
   .reviews-score { padding: 0 0 26px; border-right: 0; border-bottom: 1px solid var(--line-dark); }
 }
-/* Phones: the cards become one row you swipe through, instead of a very long stack. */
-@media (max-width: 640px) {
-  .reviews {
-    columns: auto; display: flex; align-items: flex-start; gap: 14px;
-    overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
-    margin: 0 -24px; padding: 6px 24px 18px; scroll-padding: 0 24px; scrollbar-width: none;
+/* Phones: long reviews show their first lines, with a button for the rest. */
+@media (max-width: 700px) {
+  .review, .review-long { width: min(82vw, 330px); padding: 22px 22px 18px; }
+  .review-short { width: min(70vw, 280px); }
+  .rev-set { gap: 14px; padding-right: 14px; }
+  .rev-set.has-open { align-items: flex-start; }
+  .js .review-long:not(.is-open) :is(blockquote p, .review-translation) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; }
+  .js .review-long:not(.is-open) .review-translation { -webkit-line-clamp: 3; }
+  .review-long > :nth-last-child(3), .review-long > .rev-more { margin-bottom: 8px; }
+  .js .rev-more {
+    display: block; align-self: flex-start; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none;
+    font: 700 15px var(--sans); color: var(--green); text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
   }
-  .reviews::-webkit-scrollbar { display: none; }
-  .review { flex: 0 0 84%; margin: 0; scroll-snap-align: start; }
-  .review:hover { transform: none; }
-  .reviews-more::before { content: "Swipe for more reviews. "; }
-}
-@media (max-width: 520px) {
-  .reviews { margin: 0 -16px; padding: 6px 16px 18px; scroll-padding: 0 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .review { transition: none; }
+  .review, .review::before { transition: none; }
   .review:hover { transform: none; }
 }
 

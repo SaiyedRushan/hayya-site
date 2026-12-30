@@ -12,6 +12,8 @@ in the app (share, support, and the `version.json` update check) keep working.
 |---|---|---|
 | Home | `index.html` | Website URL (store listing) |
 | Privacy Policy | `privacy.html` | **Privacy policy URL (required)** |
+| Features | `features.html`: Qur’an and app blocking, call styles, the lantern | None |
+| What's new | `whats-new.html` | None |
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
 | Friend invite | `friend.html`, `friend.css`, `friend.js` | None |
@@ -77,8 +79,8 @@ Two sets, both from the app repo's store art:
   five of them, in a phone that follows the step you're reading.
 - **`collages/`**: six wide feature collages from `store/revamp/collages`, resized to 1600px
   wide, as a WebP plus a **JPEG** fallback. Their large soft gradients cost far more as PNG
-  than the artefacts cost as JPEG. One leads the themes section; the other five are the
-  `#tour` "A closer look" section.
+  than the artefacts cost as JPEG. One leads the call styles on `features.html`; the other five are the
+  home page's `#tour` "A closer look" section.
 
 Which files, and their order, are set at the top of the script. It falls back to the old
 `store/screenshots-ios-1284x2778` folder if the revamp one isn't there. Needs `cwebp`
@@ -107,18 +109,28 @@ section on the home page shows them in a drawn TV, one per tab.
   the browser's time zone via `data/zones.json`, so it needs no permission and no request.
   "Use my exact location" asks the browser; the city search calls Open-Meteo's free
   geocoding API.
-- **The preview call** plays `audio/ringtone-phone.mp3`; the call styles section plays all
+- **The reviews strip** (`#rev-strip`) moves on its own and loops. It stops under the pointer, on
+  keyboard focus, when tapped, and with its Pause button; you can also drag it. The cards come from
+  `data/reviews.json`, newest first: add one there, run `tools/build-static.py`, and check the
+  rating and the number of countries in the banner above it. Those come from App Store Connect.
+- **The preview call** plays `audio/ringtone-phone.mp3`; the call styles on `features.html` play all
   five. They're the app's own ringtones, encoded to MP3.
 - **Every duʿā** from `data/duas.json`.
 - **The Wear OS face picker** loads one of `watch/faces/*.webp` per choice.
 - **The TV section** (`#tv`) swaps `tv/*.webp` in the drawn TV and the line under it from
   each tab's `data-src` and `data-cap`. The same tab code drives the watch screens.
 
+Four sections moved off the home page on 2026-12-30 to make it shorter: What's new is
+`whats-new.html`, and Qur'an and focus, call styles and the lantern are on `features.html`. Both
+pages use `home.css` and `sections.js` (scroll reveals, ringtone player, timeline, picture rail),
+which `home.js` imports too. Old links such as `/#new` are sent on by `MOVED` in `home.js`, and the
+links under "A closer look" keep the pages one click from home for people and search engines.
+
 Fonts are the app's own, Amiri and Figtree, served from `assets/fonts/` (`assets/fonts.css`).
 
 ### Search engines and AI assistants
 
-- `tools/build-static.py` writes the 39 duʿā cards into `index.html` and the FAQ's
+- `tools/build-static.py` writes the 39 duʿā cards and the reviews into `index.html`, and the FAQ's
   structured data (schema.org `FAQPage`) from the visible FAQ. Run it after
   `tools/sync-duas.sh` and after editing the FAQ. AI crawlers mostly don't run JavaScript, so
   without this they'd see an empty duʿā section.

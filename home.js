@@ -6,6 +6,7 @@
  * same per-country defaults (methodByCountry and madhabByCountry in the app),
  * so the phone on this page shows what Hayya would show.
  */
+import { audio } from './sections.js?v=20261230';
 import { CalculationMethod, Coordinates, Madhab, PrayerTimes, Qibla, SunnahTimes } from './assets/vendor/adhan.esm.min.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -14,47 +15,18 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const live = (key) => $$(`[data-live="${key}"]`);
 const setLive = (key, text) => live(key).forEach((el) => { if (el.textContent !== text) el.textContent = text; });
 
-/* ---------- Nav colour over the hero, and scroll reveals ---------- */
+/* ---------- Links to sections that moved to pages of their own ---------- */
+
+const MOVED = { '#new': 'whats-new.html', '#quran-and-focus': 'features.html#quran-and-focus', '#ringtones': 'features.html#ringtones', '#lantern': 'features.html#lantern' };
+if (Object.hasOwn(MOVED, location.hash)) location.replace(MOVED[location.hash]);
+
+/* ---------- Nav colour over the hero ---------- */
 
 const nav = $('#nav');
 const hero = $('.hero');
 if (nav && hero) {
   new IntersectionObserver(([e]) => nav.classList.toggle('on-dark', e.isIntersecting), { rootMargin: '-64px 0px 0px 0px' }).observe(hero);
 }
-
-const revealer = new IntersectionObserver((entries) => {
-  for (const e of entries) {
-    if (!e.isIntersecting) continue;
-    e.target.classList.add('is-visible');
-    revealer.unobserve(e.target);
-  }
-}, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-$$('.reveal').forEach((el) => revealer.observe(el));
-
-/* ---------- Sound: one player for every ringtone on the page ---------- */
-
-const audio = (() => {
-  let el = null;
-  let current = null;
-  let onStop = null;
-  function stop() {
-    if (el) { el.pause(); el.currentTime = 0; }
-    const done = onStop;
-    current = null; onStop = null;
-    done?.();
-  }
-  function play(id, { loop = false, stopped } = {}) {
-    stop();
-    el = el || new Audio();
-    el.src = `audio/ringtone-${id}.mp3`;
-    el.loop = loop;
-    el.volume = 0.7;
-    current = id; onStop = stopped;
-    el.onended = () => { if (!el.loop) stop(); };
-    el.play().catch(() => {});
-  }
-  return { play, stop, get current() { return current; } };
-})();
 
 /* ---------- Hero video ---------- */
 
@@ -580,28 +552,6 @@ if (storyImgs.length) {
   steps.forEach((s) => stepObs.observe(s));
 }
 
-/* ---------- What's new: the line fills as you read, the cards light under the pointer ---------- */
-
-const timeline = $('#timeline');
-if (timeline) {
-  let raf = 0;
-  const fill = () => {
-    raf = 0;
-    const r = timeline.getBoundingClientRect();
-    const seen = (innerHeight * 0.6 - r.top) / r.height;
-    timeline.style.setProperty('--tl', Math.min(1, Math.max(0, seen)).toFixed(3));
-  };
-  addEventListener('scroll', () => { raf ||= requestAnimationFrame(fill); }, { passive: true });
-  fill();
-  timeline.addEventListener('pointermove', (e) => {
-    const card = e.target.closest('.tl-body');
-    if (!card) return;
-    const r = card.getBoundingClientRect();
-    card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-    card.style.setProperty('--my', `${e.clientY - r.top}px`);
-  });
-}
-
 /* ---------- Watch screen tabs ---------- */
 
 function swapImage(img, src, alt) {
@@ -670,29 +620,6 @@ if (faceImg) {
   stylesEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { face.style = b.dataset.style; updateFace(); } });
   coloursEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && !b.disabled) { face.colour = b.dataset.colour; updateFace(); } });
   $('#face-aod').addEventListener('change', (e) => { face.aod = e.target.checked; updateFace(); });
-}
-
-/* ---------- Ringtones ---------- */
-
-const tones = $('#tones');
-if (tones) {
-  const reset = (btn) => {
-    btn.setAttribute('aria-pressed', 'false');
-    btn.closest('li').classList.remove('is-playing');
-    btn.innerHTML = '<svg aria-hidden="true"><use href="#i-play"/></svg><span>Play</span>';
-  };
-  tones.addEventListener('click', (e) => {
-    const btn = e.target.closest('.tone-btn');
-    if (!btn) return;
-    const playing = btn.getAttribute('aria-pressed') === 'true';
-    if (playing) { audio.stop(); return; }
-    if (screens.call?.classList.contains('is-on')) { endCall(); show('home'); }
-    if (video && !video.muted) $('#promo-sound').click();
-    audio.play(btn.dataset.tone, { stopped: () => reset(btn) });
-    btn.setAttribute('aria-pressed', 'true');
-    btn.closest('li').classList.add('is-playing');
-    btn.innerHTML = '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span>Stop</span>';
-  });
 }
 
 /* ---------- Every dua ---------- */
@@ -1091,26 +1018,152 @@ async function startHadith() {
   render();
 }
 
-/* ---------- The picture rail ---------- */
+/* ---------- Reviews: a strip that moves, stops to be read, and never ends ---------- */
 
-$$('.rail-wrap').forEach((wrap) => {
-  const rail = wrap.querySelector('.rail');
-  const prev = wrap.querySelector('.rail-btn.prev');
-  const nextBtn = wrap.querySelector('.rail-btn.next');
-  if (!rail || !prev || !nextBtn) return;
-  const sync = () => {
-    prev.disabled = rail.scrollLeft < 10;
-    nextBtn.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 10;
+function startReviews() {
+  const strip = $('#rev-strip');
+  if (!strip) return;
+
+  strip.addEventListener('click', (e) => {
+    const btn = e.target.closest('.rev-more');
+    if (!btn) return;
+    // The same review in the copy opens too, so the two halves stay the same.
+    const set = btn.closest('.rev-set');
+    const i = [...set.children].indexOf(btn.closest('.review'));
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    $$('.rev-set', strip).forEach((half) => {
+      const card = half.children[i];
+      card.classList.toggle('is-open', open);
+      const b = $('.rev-more', card);
+      b.setAttribute('aria-expanded', String(open));
+      b.textContent = open ? 'Show less' : 'Read the whole review';
+      half.classList.toggle('has-open', !!$('.is-open', half));
+    });
+  });
+
+  // Reduce Motion: a row to scroll by hand, as it is without JavaScript.
+  if (reduceMotion || !strip.animate) return;
+
+  const SPEED = 42; // pixels a second
+  const track = $('.rev-track', strip);
+  const first = $('.rev-set', track);
+  const copy = first.cloneNode(true);
+  copy.setAttribute('aria-hidden', 'true');
+  $$('button', copy).forEach((b) => { b.tabIndex = -1; });
+  track.append(copy);
+  strip.scrollLeft = 0;
+  strip.classList.add('is-moving');
+
+  // Half the track is one full set, so the end of the loop looks like its start.
+  const length = () => (first.offsetWidth / SPEED) * 1000;
+  let ms = length();
+  const anim = track.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: ms, iterations: Infinity });
+  new ResizeObserver(() => {
+    const next = length();
+    if (!next || Math.abs(next - ms) < 1) return;
+    const at = (anim.currentTime % ms) / ms;
+    ms = next;
+    anim.effect.updateTiming({ duration: ms });
+    anim.currentTime = at * ms;
+  }).observe(first);
+
+  const move = (px) => {
+    const t = (anim.currentTime - (px / SPEED) * 1000) % ms;
+    anim.currentTime = t < 0 ? t + ms : t;
   };
-  wrap.querySelectorAll('.rail-btn').forEach((b) => b.addEventListener('click', () => {
-    const fig = rail.querySelector('figure');
-    rail.scrollBy({ left: (+b.dataset.rail) * (fig.getBoundingClientRect().width + 22) });
-  }));
-  rail.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
-  window.addEventListener('resize', sync);
-  sync();
-});
+
+  // It moves only while nothing asks it to stand still, and slows down rather than stopping dead.
+  const holds = new Set();
+  let raf = 0;
+  const settle = () => {
+    const want = holds.size ? 0 : 1;
+    const now = anim.playbackRate;
+    const next = Math.abs(want - now) < 0.04 ? want : now + (want - now) * 0.16;
+    anim.playbackRate = next;
+    raf = next === want ? 0 : requestAnimationFrame(settle);
+  };
+  const hold = (why, on) => {
+    holds[on ? 'add' : 'delete'](why);
+    if (!raf) raf = requestAnimationFrame(settle);
+  };
+
+  const pause = $('#rev-pause');
+  const setPaused = (on) => {
+    hold('button', on);
+    pause.innerHTML = `<svg aria-hidden="true"><use href="#i-${on ? 'play' : 'pause'}"/></svg><span>${on ? 'Move the reviews again' : 'Pause the reviews'}</span>`;
+  };
+  pause.hidden = false;
+  pause.addEventListener('click', () => setPaused(!holds.has('button')));
+
+  strip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('hover', true); });
+  strip.addEventListener('pointerleave', () => hold('hover', false));
+  strip.addEventListener('focusin', () => { if (strip.matches(':focus-visible, :has(:focus-visible)')) hold('focus', true); });
+  strip.addEventListener('focusout', () => hold('focus', false));
+  new IntersectionObserver(([e]) => hold('away', !e.isIntersecting)).observe(strip);
+
+  // Slides by a distance, easing out: after a flick, or for the arrow keys.
+  let slide = 0;
+  const glide = (px, time) => {
+    cancelAnimationFrame(slide);
+    const from = performance.now();
+    let done = 0;
+    const step = (now) => {
+      const p = Math.min(1, (now - from) / time);
+      const at = px * (1 - (1 - p) ** 3);
+      move(at - done);
+      done = at;
+      if (p < 1) slide = requestAnimationFrame(step);
+    };
+    slide = requestAnimationFrame(step);
+  };
+
+  strip.addEventListener('keydown', (e) => {
+    if (e.target !== strip || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+    e.preventDefault();
+    glide(e.key === 'ArrowLeft' ? 400 : -400, 250);
+  });
+  strip.addEventListener('wheel', (e) => {
+    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    cancelAnimationFrame(slide);
+    move(-e.deltaX);
+  }, { passive: false });
+
+  let drag = null;
+  strip.addEventListener('pointerdown', (e) => {
+    if (drag || e.button) return;
+    cancelAnimationFrame(slide);
+    drag = { id: e.pointerId, start: e.clientX, x: e.clientX, t: e.timeStamp, v: 0, on: false };
+    hold('drag', true);
+  });
+  strip.addEventListener('pointermove', (e) => {
+    if (e.pointerId !== drag?.id) return;
+    if (!drag.on) {
+      if (Math.abs(e.clientX - drag.start) < 6) return;
+      drag.on = true;
+      strip.setPointerCapture(e.pointerId);
+      strip.classList.add('is-dragging');
+    }
+    const dx = e.clientX - drag.x;
+    drag.v = dx / Math.max(1, e.timeStamp - drag.t);
+    drag.x = e.clientX; drag.t = e.timeStamp;
+    move(dx);
+  });
+  const drop = (e) => {
+    if (e.pointerId !== drag?.id) return;
+    const { on, v, t } = drag;
+    drag = null;
+    strip.classList.remove('is-dragging');
+    hold('drag', false);
+    if (e.type !== 'pointerup') return; // the finger was scrolling the page
+    if (on && Math.abs(v) > 0.1 && e.timeStamp - t < 80) glide(v * 260, 600);
+    // No hover on a phone: a tap or a swipe stops the strip until its button is pressed.
+    if (e.pointerType !== 'mouse') setPaused(true);
+  };
+  for (const type of ['pointerup', 'pointercancel']) addEventListener(type, drop);
+}
 
 startLiveTimes();
+startReviews();
 startDuas();
 startHadith();

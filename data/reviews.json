@@ -1,0 +1,130 @@
+{
+  "note": "App Store reviews in the moving strip on the home page, newest first, in the reviewers' own words. tools/build-static.py writes them into index.html. haisamarshad's review is in the banner above the strip, by hand. Left out: two that are only one or two words (Eslgo, abdoh4839).",
+  "reviews": [
+    {
+      "name": "Mun_1198",
+      "country": "Saudi Arabia",
+      "date": "2026-12-17",
+      "title": "تقييم",
+      "text": "تطبيق Haya من التطبيقات الجميلة والمفيدة جدًا، يساعد على المحافظة على الصلاة ومتابعة الأذكار، ويتميز بإمكانية تخصيص تنبيهات متعددة للتذكير، مما يعين على الالتزام بالعبادات وسط انشغالات الحياة اليومية. الله يكتب أجر القائمين عليه، ويبارك في جهودهم، ويجعل كل صلاة وذكر كان التطبيق سببًا في التذكير به في ميزان حسناتهم 🤍",
+      "lang": "ar",
+      "language": "Arabic",
+      "english": "Review. Hayya is a lovely and very useful app. It helps you keep up your prayers and follow your adhkar, and you can set several different reminders, which helps you stay committed to worship in the middle of a busy day. May Allah write the reward for the people behind it, bless their efforts, and put every prayer and dhikr the app reminded someone of on their scale of good deeds 🤍"
+    },
+    {
+      "name": "UsmonTJ",
+      "country": "Tajikistan",
+      "date": "2026-12-13",
+      "title": "THE BEST APP",
+      "text": "This has been the best app I’ve used to keep me in line,  and never miss a prayer. I absolutely love it. May God bless everyone who’s put an ounce of effort into making such a life-changing decision."
+    },
+    {
+      "name": "Ahmad zayed19992",
+      "country": "Jordan",
+      "date": "2026-12-05",
+      "title": "👍👍👍🙏🙏",
+      "text": "ربنا يجزيكم الخير برنامج جدا رائع",
+      "lang": "ar",
+      "language": "Arabic",
+      "english": "May our Lord reward you with good. A really wonderful app."
+    },
+    {
+      "name": "Allah yolunda biri",
+      "country": "Türkiye",
+      "date": "2026-12-02",
+      "title": "Allah razı olsun",
+      "text": "Yapanın emeğine sağlık harika bi uygulama",
+      "lang": "tr",
+      "language": "Turkish",
+      "english": "May Allah be pleased with you. Well done to whoever made it, a wonderful app."
+    },
+    {
+      "name": "Ayvaz sdt",
+      "country": "Germany",
+      "date": "2026-11-29",
+      "title": "Toll",
+      "text": "Gerçekten bu bu güne kadar kullandığım en iyi ezan ve takip uygulaması. Çok iyi tasarlanmış ve bir düzen olusturmada çok faydalı",
+      "lang": "tr",
+      "language": "German and Turkish",
+      "english": "Great. This really is the best adhan and tracking app I have used so far. It is very well designed, and very useful for building a routine.",
+      "titleLang": "de"
+    },
+    {
+      "name": "Faysal_",
+      "country": "India",
+      "date": "2026-11-26",
+      "title": "Very much helpful app",
+      "text": "This good app I’ve never seeen in my entire life"
+    },
+    {
+      "name": "Subhan77",
+      "country": "Canada",
+      "date": "2026-11-20",
+      "title": "Fantastic app",
+      "text": "Fantastic app. It is the best among the Athan apps I have used so far."
+    },
+    {
+      "name": "Sajidshah saiyed",
+      "country": "Oman",
+      "date": "2026-11-10",
+      "title": "Very useful app for daily adhkar",
+      "text": "I use Hayya every day and I really like it. The daily adhkar are very helpful, and the lock screen widgets remind me without opening the app. My favourite part is that I can play the adhkar and hear how the duas are recited, so I can learn to say them correctly. The app is very easy to use. I have sent some feature requests and bug reports, and the developer fixed them quickly. Highly recommended."
+    },
+    {
+      "name": "abrorakh",
+      "country": "Canada",
+      "date": "2026-11-05",
+      "title": "Better than the rest",
+      "text": "This app has a unique blend of a visually appealing aesthetic, creative notification system to help you pray, and unseen reminders for supplications and prescribed prayers outside the daily five. So many features I still need to experiment with and explore. May Allah accept the goodness from us all and increase us in it 🤲"
+    },
+    {
+      "name": "Emiramiftari",
+      "country": "United Kingdom",
+      "date": "2026-10-27",
+      "title": "Alhamdulillah for this app",
+      "text": "As a non-Arabic speaking person - this app is so well thought out to help everyone learn at all levels. The adhkar it reminds you to do, comes in arabic, phonetically sounded and in english translation aswell as it being narrated for you. What was difficult for me to learn is all in one place now and you can keep track of everything you’ve done throughout the day. Alhamdulillah 🤲🏻"
+    },
+    {
+      "name": "waboziad",
+      "country": "Canada",
+      "date": "2026-10-26",
+      "title": "Amazing",
+      "text": "One of the best Islamic apps I saw so far"
+    },
+    {
+      "name": "Abdul Rawoof Farouqi",
+      "country": "Bahrain",
+      "date": "2026-10-18",
+      "title": "One of the Best app",
+      "text": "Very well compiled and a place for all the dhikr and azkar"
+    },
+    {
+      "name": "Saif@noi",
+      "country": "Canada",
+      "date": "2026-09-23",
+      "title": "Download it nowww!!",
+      "text": "A comprehensive and encompassing application. From prayers (inclusive of the voluntary but virtuous) to adkhars of various times in the day (all backed by legitimate references) to a companion persona, Hayya has integrated several important aspects of a Muslim’s daily life into one unified platform. Hayya is a user friendly app that does not require sign ups or other bothersome features; it is interactive and intuitive to use. My favorite part of the app is how well it tracks and quantifies your progress in prayers and adhkar. This helps better reflection and subsequent improvement as a Muslim. May Allah bless the developer team of this app and bring it prosperity."
+    },
+    {
+      "name": "Rayen!1567",
+      "country": "Canada",
+      "date": "2026-09-19",
+      "title": "An encompassing and very beneficial app for a Muslim",
+      "text": "Subhanallah this app is really good! It is more than a prayer reminder app. It also has the daily Adhkar specific to the Salahs from the sunnah of the prophet pbuh with source links listed and appear specifically when the Salah time comes. It is designed in an intuitive manner, it displays the Salah times as widgets, easily allowing you to choose which Salah time system you follow, has a very helpful “call” feature to remind you pray that is accompanied with a beautiful reminder. And all of it designed in an intuitive and great manner It’s one app that replaces multiple other apps, improving the overall experience. Highly recommend to download Inshallah Ta’ala"
+    },
+    {
+      "name": "hasaannn222",
+      "country": "Canada",
+      "date": "2026-09-11",
+      "title": "Beautiful app MashaAllah",
+      "text": "Very helpful! Has tons of unique features"
+    },
+    {
+      "name": "Ahm@dS",
+      "country": "Canada",
+      "date": "2026-08-30",
+      "title": "Itqan",
+      "text": "The app does many things that other apps do but it combines them into one app and allows for a very smooth experience with no interruptions and ads! Offline access, qibla, widgets and so much more. Can’t talk enough about it. Jazak Allah khair!"
+    }
+  ]
+}

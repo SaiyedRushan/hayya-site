@@ -10,6 +10,7 @@ itself rather than only built by home.js in the browser:
 - the FAQ's structured data (schema.org FAQPage), between <!-- faq-ld:start/end -->,
   copied from the visible FAQ so the two can't disagree.
 
+- the review cards, from data/reviews.json, between <!-- reviews:start/end -->.
 - the Hadith section's shelf of books and the first book's card, from
   data/hadith-books.json (tools/export-hadith-books.mjs), between
   <!-- hadith-shelf:start/end --> and <!-- hadith-card:start/end -->. home.js
@@ -17,7 +18,7 @@ itself rather than only built by home.js in the browser:
   in startHadith() alike.
 
 Run after tools/sync-duas.sh, after tools/export-hadith-books.mjs, and after
-editing the FAQ:
+editing the FAQ or data/reviews.json:
 
   tools/build-static.py
 """
@@ -60,6 +61,29 @@ for d in data["duas"]:
             </div>
           </details>''')
 s = between(s, "duas", "".join(cards), 10)
+
+# Reviews: the wider the card, the longer the review, so they all come out about as tall.
+STARS = '<span class="stars" role="img" aria-label="5 out of 5 stars">' + '<svg><use href="#i-star"/></svg>' * 5 + "</span>"
+MONTHS = "January February March April May June July August September October November December".split()
+reviews = []
+for i, r in enumerate(json.loads((root / "data" / "reviews.json").read_text())["reviews"]):
+    size = len(r["text"]) + len(r.get("english", ""))
+    kind = "review-short" if len(r["text"]) < 75 else "review-long" if size > 330 else ""
+    attrs = lambda lang: f' lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "") if lang else ""
+    y, m, d = r["date"].split("-")
+    english = f'\n              <p class="review-translation">From {esc(r["language"])}: “{esc(r["english"])}”</p>' if r.get("english") else ""
+    more = '\n              <button type="button" class="rev-more" aria-expanded="false">Read the whole review</button>' if kind == "review-long" else ""
+    reviews.append(f'''
+            <figure class="{f"review {kind}".strip()}">
+              {STARS}
+              <h3{attrs(r.get("titleLang") or r.get("lang"))}>{esc(r["title"])}</h3>
+              <blockquote{attrs(r.get("lang"))}><p>{esc(r["text"])}</p></blockquote>{english}{more}
+              <figcaption class="review-by">
+                <span class="review-avatar tone-{i % 3}" aria-hidden="true">{esc(r["name"][0].upper())}</span>
+                <span class="review-who"><span class="review-name">{esc(r["name"])}</span><span class="review-meta">{esc(r["country"])} <span aria-hidden="true">·</span> <time datetime="{r["date"]}">{int(d)} {MONTHS[int(m) - 1]} {y}</time></span></span>
+              </figcaption>
+            </figure>''')
+s = between(s, "reviews", "".join(reviews), 12)
 
 # FAQPage from the visible questions and answers.
 faq_html = re.search(r'<div class="faq[^"]*">(.*?)\n        </div>\n      </div>\n    </section>', s, re.S).group(1)
