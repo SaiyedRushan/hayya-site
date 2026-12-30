@@ -110,8 +110,8 @@ section on the home page shows them in a drawn TV, one per tab.
   "Use my exact location" asks the browser; the city search calls Open-Meteo's free
   geocoding API.
 - **The reviews** (`#rev-strip`) are two rows that glide opposite ways and loop: long reviews in the
-  first, the rest in the second. Both stop under the pointer, on keyboard focus, when tapped, and
-  with the Pause button; you can also drag a row. The cards come from `data/reviews.json`, newest
+  first, the rest in the second. The row under the pointer or with keyboard focus stops while the
+  other keeps going; a tap on a phone or the Pause button stops both. You can also drag a row. The cards come from `data/reviews.json`, newest
   first: add one there, run `tools/build-static.py`, and check the rating and the number of
   countries in the banner above. Those come from App Store Connect.
 - **The preview call** plays `audio/ringtone-phone.mp3`; the call styles on `features.html` play all

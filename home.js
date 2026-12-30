@@ -1018,7 +1018,7 @@ async function startHadith() {
   render();
 }
 
-/* ---------- Reviews: two rows that glide opposite ways, stop to be read, and never end ---------- */
+/* ---------- Reviews: two rows that glide opposite ways, each stopping to be read ---------- */
 
 // Makes one row loop. dir 1 glides to the left, -1 to the right.
 function loopRow(row, speed, dir) {
@@ -1097,38 +1097,43 @@ function startReviews() {
 
   const rows = $$('.rev-row', strip).map((row, i) => loopRow(row, i ? 34 : 42, i ? -1 : 1)); // pixels a second
 
-  // The rows move only while nothing asks them to stand still, and slow down rather than stopping dead.
-  const holds = new Set();
-  let rate = 1;
-  let raf = 0;
-  const settle = () => {
-    const want = holds.size ? 0 : 1;
-    rate = Math.abs(want - rate) < 0.04 ? want : rate + (want - rate) * 0.16;
-    for (const { anim } of rows) anim.playbackRate = rate;
-    raf = rate === want ? 0 : requestAnimationFrame(settle);
-  };
-  const hold = (why, on) => {
-    holds[on ? 'add' : 'delete'](why);
-    if (!raf) raf = requestAnimationFrame(settle);
-  };
+  // A row moves only while nothing asks it to stand still, and slows down rather than stopping dead.
+  for (const r of rows) {
+    const holds = new Set();
+    let rate = 1;
+    let raf = 0;
+    const settle = () => {
+      const want = holds.size ? 0 : 1;
+      rate = Math.abs(want - rate) < 0.04 ? want : rate + (want - rate) * 0.16;
+      r.anim.playbackRate = rate;
+      raf = rate === want ? 0 : requestAnimationFrame(settle);
+    };
+    r.hold = (why, on) => {
+      holds[on ? 'add' : 'delete'](why);
+      if (!raf) raf = requestAnimationFrame(settle);
+    };
+  }
+  const holdAll = (why, on) => rows.forEach((r) => r.hold(why, on));
 
   const pause = $('#rev-pause');
+  let paused = false;
   const setPaused = (on) => {
-    hold('button', on);
+    paused = on;
+    holdAll('button', on);
     pause.innerHTML = `<svg aria-hidden="true"><use href="#i-${on ? 'play' : 'pause'}"/></svg><span>${on ? 'Move the reviews again' : 'Pause the reviews'}</span>`;
   };
   pause.hidden = false;
-  pause.addEventListener('click', () => setPaused(!holds.has('button')));
+  pause.addEventListener('click', () => setPaused(!paused));
 
-  strip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('hover', true); });
-  strip.addEventListener('pointerleave', () => hold('hover', false));
-  strip.addEventListener('focusin', () => { if ($(':focus-visible', strip)) hold('focus', true); });
-  strip.addEventListener('focusout', () => hold('focus', false));
-  new IntersectionObserver(([e]) => hold('away', !e.isIntersecting)).observe(strip);
+  new IntersectionObserver(([e]) => holdAll('away', !e.isIntersecting)).observe(strip);
 
-  // Only the row you drag, scroll or press the arrow keys on moves by hand.
+  // Pointing at a row, dragging it or moving to it with the keyboard stops that row only.
   let drag = null;
   for (const r of rows) {
+    r.row.addEventListener('pointerover', (e) => { if (e.pointerType === 'mouse') r.hold('hover', !!e.target.closest('.rev-set')); });
+    r.row.addEventListener('pointerleave', () => r.hold('hover', false));
+    r.row.addEventListener('focusin', () => { if (r.row.matches(':focus-visible, :has(:focus-visible)')) r.hold('focus', true); });
+    r.row.addEventListener('focusout', () => r.hold('focus', false));
     r.row.addEventListener('keydown', (e) => {
       if (e.target !== r.row || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
       e.preventDefault();
@@ -1144,7 +1149,7 @@ function startReviews() {
       if (drag || e.button) return;
       r.stopGlide();
       drag = { r, id: e.pointerId, start: e.clientX, x: e.clientX, t: e.timeStamp, v: 0, on: false };
-      hold('drag', true);
+      r.hold('drag', true);
     });
     r.row.addEventListener('pointermove', (e) => {
       if (e.pointerId !== drag?.id || drag.r !== r) return;
@@ -1165,7 +1170,7 @@ function startReviews() {
     const { r, on, v, t } = drag;
     drag = null;
     r.row.classList.remove('is-dragging');
-    hold('drag', false);
+    r.hold('drag', false);
     if (e.type !== 'pointerup') return; // the finger was scrolling the page
     if (on && Math.abs(v) > 0.1 && e.timeStamp - t < 80) r.glide(v * 260, 600);
     // No hover on a phone: a tap or a swipe stops the rows until the button is pressed.

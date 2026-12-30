@@ -921,8 +921,8 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 
 /* ---------- Reviews ---------- */
 /* A dark banner with the score and one featured review, then two rows of cards
-   the full width of the page. home.js moves the rows opposite ways, stops them under the
-   pointer, and lets you drag one. Without JavaScript, or with Reduce Motion on, each row
+   the full width of the page. home.js moves the rows opposite ways, stops the one under
+   the pointer, and lets you drag it. Without JavaScript, or with Reduce Motion on, each row
    scrolls by hand. */
 #reviews h2 { text-wrap: balance; }
 .reviews-banner {
