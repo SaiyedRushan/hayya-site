@@ -343,8 +343,8 @@
   <link rel="preload" href="assets/fonts/amiri-400-latin.woff2" as="font" type="font/woff2" crossorigin />
   <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="home.css?v=20261230-reviews" />
-  <script type="module" src="home.js?v=20261230-reviews"></script>
+  <link rel="stylesheet" href="home.css?v=20261230-rows" />
+  <script type="module" src="home.js?v=20261230-rows"></script>
 </head>
 <body class="home">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -668,13 +668,13 @@
 
       </div>
 
-      <!-- The strip moves on its own (home.js) and stops under the pointer. Its cards come
-           from data/reviews.json: run tools/build-static.py after changing that file. -->
-      <div class="rev-strip reveal" id="rev-strip" tabindex="0" role="region" aria-label="App Store reviews">
-        <div class="rev-track">
-          <div class="rev-set">
-            <!-- reviews:start -->
-            <figure class="review review-long">
+      <!-- Two rows that glide opposite ways (home.js) and stop under the pointer. The cards
+           come from data/reviews.json: run tools/build-static.py after changing that file. -->
+      <div class="rev-strip reveal" id="rev-strip">
+        <!-- reviews:start -->
+        <div class="rev-row" tabindex="0" role="region" aria-label="App Store reviews, row 1 of 2">
+          <div class="rev-track"><div class="rev-set">
+            <figure class="review review-long" style="--w: 780px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3 lang="ar" dir="rtl">تقييم</h3>
               <blockquote lang="ar" dir="rtl"><p>تطبيق Haya من التطبيقات الجميلة والمفيدة جدًا، يساعد على المحافظة على الصلاة ومتابعة الأذكار، ويتميز بإمكانية تخصيص تنبيهات متعددة للتذكير، مما يعين على الالتزام بالعبادات وسط انشغالات الحياة اليومية. الله يكتب أجر القائمين عليه، ويبارك في جهودهم، ويجعل كل صلاة وذكر كان التطبيق سببًا في التذكير به في ميزان حسناتهم 🤍</p></blockquote>
@@ -685,64 +685,7 @@
                 <span class="review-who"><span class="review-name">Mun_1198</span><span class="review-meta">Saudi Arabia <span aria-hidden="true">·</span> <time datetime="2026-12-17">17 December 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>THE BEST APP</h3>
-              <blockquote><p>This has been the best app I’ve used to keep me in line,  and never miss a prayer. I absolutely love it. May God bless everyone who’s put an ounce of effort into making such a life-changing decision.</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-1" aria-hidden="true">U</span>
-                <span class="review-who"><span class="review-name">UsmonTJ</span><span class="review-meta">Tajikistan <span aria-hidden="true">·</span> <time datetime="2026-12-13">13 December 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3 lang="ar" dir="rtl">👍👍👍🙏🙏</h3>
-              <blockquote lang="ar" dir="rtl"><p>ربنا يجزيكم الخير برنامج جدا رائع</p></blockquote>
-              <p class="review-translation">From Arabic: “May our Lord reward you with good. A really wonderful app.”</p>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-2" aria-hidden="true">A</span>
-                <span class="review-who"><span class="review-name">Ahmad zayed19992</span><span class="review-meta">Jordan <span aria-hidden="true">·</span> <time datetime="2026-12-05">5 December 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3 lang="tr">Allah razı olsun</h3>
-              <blockquote lang="tr"><p>Yapanın emeğine sağlık harika bi uygulama</p></blockquote>
-              <p class="review-translation">From Turkish: “May Allah be pleased with you. Well done to whoever made it, a wonderful app.”</p>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-0" aria-hidden="true">A</span>
-                <span class="review-who"><span class="review-name">Allah yolunda biri</span><span class="review-meta">Türkiye <span aria-hidden="true">·</span> <time datetime="2026-12-02">2 December 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3 lang="de">Toll</h3>
-              <blockquote lang="tr"><p>Gerçekten bu bu güne kadar kullandığım en iyi ezan ve takip uygulaması. Çok iyi tasarlanmış ve bir düzen olusturmada çok faydalı</p></blockquote>
-              <p class="review-translation">From German and Turkish: “Great. This really is the best adhan and tracking app I have used so far. It is very well designed, and very useful for building a routine.”</p>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-1" aria-hidden="true">A</span>
-                <span class="review-who"><span class="review-name">Ayvaz sdt</span><span class="review-meta">Germany <span aria-hidden="true">·</span> <time datetime="2026-11-29">29 November 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>Very much helpful app</h3>
-              <blockquote><p>This good app I’ve never seeen in my entire life</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-2" aria-hidden="true">F</span>
-                <span class="review-who"><span class="review-name">Faysal_</span><span class="review-meta">India <span aria-hidden="true">·</span> <time datetime="2026-11-26">26 November 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>Fantastic app</h3>
-              <blockquote><p>Fantastic app. It is the best among the Athan apps I have used so far.</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-0" aria-hidden="true">S</span>
-                <span class="review-who"><span class="review-name">Subhan77</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-11-20">20 November 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-long">
+            <figure class="review review-long" style="--w: 560px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>Very useful app for daily adhkar</h3>
               <blockquote><p>I use Hayya every day and I really like it. The daily adhkar are very helpful, and the lock screen widgets remind me without opening the app. My favourite part is that I can play the adhkar and hear how the duas are recited, so I can learn to say them correctly. The app is very easy to use. I have sent some feature requests and bug reports, and the developer fixed them quickly. Highly recommended.</p></blockquote>
@@ -752,16 +695,7 @@
                 <span class="review-who"><span class="review-name">Sajidshah saiyed</span><span class="review-meta">Oman <span aria-hidden="true">·</span> <time datetime="2026-11-10">10 November 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>Better than the rest</h3>
-              <blockquote><p>This app has a unique blend of a visually appealing aesthetic, creative notification system to help you pray, and unseen reminders for supplications and prescribed prayers outside the daily five. So many features I still need to experiment with and explore. May Allah accept the goodness from us all and increase us in it 🤲</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-2" aria-hidden="true">A</span>
-                <span class="review-who"><span class="review-name">abrorakh</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-11-05">5 November 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-long">
+            <figure class="review review-long" style="--w: 560px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>Alhamdulillah for this app</h3>
               <blockquote><p>As a non-Arabic speaking person - this app is so well thought out to help everyone learn at all levels. The adhkar it reminds you to do, comes in arabic, phonetically sounded and in english translation aswell as it being narrated for you. What was difficult for me to learn is all in one place now and you can keep track of everything you’ve done throughout the day. Alhamdulillah 🤲🏻</p></blockquote>
@@ -771,25 +705,7 @@
                 <span class="review-who"><span class="review-name">Emiramiftari</span><span class="review-meta">United Kingdom <span aria-hidden="true">·</span> <time datetime="2026-10-27">27 October 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>Amazing</h3>
-              <blockquote><p>One of the best Islamic apps I saw so far</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-1" aria-hidden="true">W</span>
-                <span class="review-who"><span class="review-name">waboziad</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-10-26">26 October 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-short">
-              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-              <h3>One of the Best app</h3>
-              <blockquote><p>Very well compiled and a place for all the dhikr and azkar</p></blockquote>
-              <figcaption class="review-by">
-                <span class="review-avatar tone-2" aria-hidden="true">A</span>
-                <span class="review-who"><span class="review-name">Abdul Rawoof Farouqi</span><span class="review-meta">Bahrain <span aria-hidden="true">·</span> <time datetime="2026-10-18">18 October 2026</time></span></span>
-              </figcaption>
-            </figure>
-            <figure class="review review-long">
+            <figure class="review review-long" style="--w: 780px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>Download it nowww!!</h3>
               <blockquote><p>A comprehensive and encompassing application. From prayers (inclusive of the voluntary but virtuous) to adkhars of various times in the day (all backed by legitimate references) to a companion persona, Hayya has integrated several important aspects of a Muslim’s daily life into one unified platform. Hayya is a user friendly app that does not require sign ups or other bothersome features; it is interactive and intuitive to use. My favorite part of the app is how well it tracks and quantifies your progress in prayers and adhkar. This helps better reflection and subsequent improvement as a Muslim. May Allah bless the developer team of this app and bring it prosperity.</p></blockquote>
@@ -799,7 +715,7 @@
                 <span class="review-who"><span class="review-name">Saif@noi</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-09-23">23 September 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review review-long">
+            <figure class="review review-long" style="--w: 780px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>An encompassing and very beneficial app for a Muslim</h3>
               <blockquote><p>Subhanallah this app is really good! It is more than a prayer reminder app. It also has the daily Adhkar specific to the Salahs from the sunnah of the prophet pbuh with source links listed and appear specifically when the Salah time comes. It is designed in an intuitive manner, it displays the Salah times as widgets, easily allowing you to choose which Salah time system you follow, has a very helpful “call” feature to remind you pray that is accompanied with a beautiful reminder. And all of it designed in an intuitive and great manner It’s one app that replaces multiple other apps, improving the overall experience. Highly recommend to download Inshallah Ta’ala</p></blockquote>
@@ -809,7 +725,95 @@
                 <span class="review-who"><span class="review-name">Rayen!1567</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-09-19">19 September 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review review-short">
+          </div></div>
+        </div>
+        <div class="rev-row" tabindex="0" role="region" aria-label="App Store reviews, row 2 of 2">
+          <div class="rev-track"><div class="rev-set">
+            <figure class="review" style="--w: 400px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>THE BEST APP</h3>
+              <blockquote><p>This has been the best app I’ve used to keep me in line,  and never miss a prayer. I absolutely love it. May God bless everyone who’s put an ounce of effort into making such a life-changing decision.</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-1" aria-hidden="true">U</span>
+                <span class="review-who"><span class="review-name">UsmonTJ</span><span class="review-meta">Tajikistan <span aria-hidden="true">·</span> <time datetime="2026-12-13">13 December 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 360px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3 lang="ar" dir="rtl">👍👍👍🙏🙏</h3>
+              <blockquote lang="ar" dir="rtl"><p>ربنا يجزيكم الخير برنامج جدا رائع</p></blockquote>
+              <p class="review-translation">From Arabic: “May our Lord reward you with good. A really wonderful app.”</p>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-2" aria-hidden="true">A</span>
+                <span class="review-who"><span class="review-name">Ahmad zayed19992</span><span class="review-meta">Jordan <span aria-hidden="true">·</span> <time datetime="2026-12-05">5 December 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 360px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3 lang="tr">Allah razı olsun</h3>
+              <blockquote lang="tr"><p>Yapanın emeğine sağlık harika bi uygulama</p></blockquote>
+              <p class="review-translation">From Turkish: “May Allah be pleased with you. Well done to whoever made it, a wonderful app.”</p>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-0" aria-hidden="true">A</span>
+                <span class="review-who"><span class="review-name">Allah yolunda biri</span><span class="review-meta">Türkiye <span aria-hidden="true">·</span> <time datetime="2026-12-02">2 December 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review" style="--w: 520px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3 lang="de">Toll</h3>
+              <blockquote lang="tr"><p>Gerçekten bu bu güne kadar kullandığım en iyi ezan ve takip uygulaması. Çok iyi tasarlanmış ve bir düzen olusturmada çok faydalı</p></blockquote>
+              <p class="review-translation">From German and Turkish: “Great. This really is the best adhan and tracking app I have used so far. It is very well designed, and very useful for building a routine.”</p>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-1" aria-hidden="true">A</span>
+                <span class="review-who"><span class="review-name">Ayvaz sdt</span><span class="review-meta">Germany <span aria-hidden="true">·</span> <time datetime="2026-11-29">29 November 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 300px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>Very much helpful app</h3>
+              <blockquote><p>This good app I’ve never seeen in my entire life</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-2" aria-hidden="true">F</span>
+                <span class="review-who"><span class="review-name">Faysal_</span><span class="review-meta">India <span aria-hidden="true">·</span> <time datetime="2026-11-26">26 November 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 300px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>Fantastic app</h3>
+              <blockquote><p>Fantastic app. It is the best among the Athan apps I have used so far.</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-0" aria-hidden="true">S</span>
+                <span class="review-who"><span class="review-name">Subhan77</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-11-20">20 November 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review" style="--w: 520px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>Better than the rest</h3>
+              <blockquote><p>This app has a unique blend of a visually appealing aesthetic, creative notification system to help you pray, and unseen reminders for supplications and prescribed prayers outside the daily five. So many features I still need to experiment with and explore. May Allah accept the goodness from us all and increase us in it 🤲</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-2" aria-hidden="true">A</span>
+                <span class="review-who"><span class="review-name">abrorakh</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-11-05">5 November 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 300px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>Amazing</h3>
+              <blockquote><p>One of the best Islamic apps I saw so far</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-1" aria-hidden="true">W</span>
+                <span class="review-who"><span class="review-name">waboziad</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-10-26">26 October 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 300px">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <h3>One of the Best app</h3>
+              <blockquote><p>Very well compiled and a place for all the dhikr and azkar</p></blockquote>
+              <figcaption class="review-by">
+                <span class="review-avatar tone-2" aria-hidden="true">A</span>
+                <span class="review-who"><span class="review-name">Abdul Rawoof Farouqi</span><span class="review-meta">Bahrain <span aria-hidden="true">·</span> <time datetime="2026-10-18">18 October 2026</time></span></span>
+              </figcaption>
+            </figure>
+            <figure class="review review-short" style="--w: 300px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>Beautiful app MashaAllah</h3>
               <blockquote><p>Very helpful! Has tons of unique features</p></blockquote>
@@ -818,7 +822,7 @@
                 <span class="review-who"><span class="review-name">hasaannn222</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-09-11">11 September 2026</time></span></span>
               </figcaption>
             </figure>
-            <figure class="review">
+            <figure class="review" style="--w: 520px">
               <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
               <h3>Itqan</h3>
               <blockquote><p>The app does many things that other apps do but it combines them into one app and allows for a very smooth experience with no interruptions and ads! Offline access, qibla, widgets and so much more. Can’t talk enough about it. Jazak Allah khair!</p></blockquote>
@@ -827,9 +831,9 @@
                 <span class="review-who"><span class="review-name">Ahm@dS</span><span class="review-meta">Canada <span aria-hidden="true">·</span> <time datetime="2026-08-30">30 August 2026</time></span></span>
               </figcaption>
             </figure>
-            <!-- reviews:end -->
-          </div>
+          </div></div>
         </div>
+        <!-- reviews:end -->
       </div>
 
       <div class="wrap-wide">

@@ -109,10 +109,11 @@ section on the home page shows them in a drawn TV, one per tab.
   the browser's time zone via `data/zones.json`, so it needs no permission and no request.
   "Use my exact location" asks the browser; the city search calls Open-Meteo's free
   geocoding API.
-- **The reviews strip** (`#rev-strip`) moves on its own and loops. It stops under the pointer, on
-  keyboard focus, when tapped, and with its Pause button; you can also drag it. The cards come from
-  `data/reviews.json`, newest first: add one there, run `tools/build-static.py`, and check the
-  rating and the number of countries in the banner above it. Those come from App Store Connect.
+- **The reviews** (`#rev-strip`) are two rows that glide opposite ways and loop: long reviews in the
+  first, the rest in the second. Both stop under the pointer, on keyboard focus, when tapped, and
+  with the Pause button; you can also drag a row. The cards come from `data/reviews.json`, newest
+  first: add one there, run `tools/build-static.py`, and check the rating and the number of
+  countries in the banner above. Those come from App Store Connect.
 - **The preview call** plays `audio/ringtone-phone.mp3`; the call styles on `features.html` play all
   five. They're the app's own ringtones, encoded to MP3.
 - **Every duʿā** from `data/duas.json`.

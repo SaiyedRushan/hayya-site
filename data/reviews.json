@@ -1,5 +1,5 @@
 {
-  "note": "App Store reviews in the moving strip on the home page, newest first, in the reviewers' own words. tools/build-static.py writes them into index.html. haisamarshad's review is in the banner above the strip, by hand. Left out: two that are only one or two words (Eslgo, abdoh4839).",
+  "note": "App Store reviews in the two moving rows on the home page, newest first, in the reviewers' own words. tools/build-static.py writes them into index.html. haisamarshad's review is in the banner above the rows, by hand. Left out: two that are only one or two words (Eslgo, abdoh4839).",
   "reviews": [
     {
       "name": "Mun_1198",

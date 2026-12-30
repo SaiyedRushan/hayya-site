@@ -62,19 +62,21 @@ for d in data["duas"]:
           </details>''')
 s = between(s, "duas", "".join(cards), 10)
 
-# Reviews: the wider the card, the longer the review, so they all come out about as tall.
+# Reviews: long ones in the first row, the rest in the second, so the cards in a row are about as tall.
 STARS = '<span class="stars" role="img" aria-label="5 out of 5 stars">' + '<svg><use href="#i-star"/></svg>' * 5 + "</span>"
 MONTHS = "January February March April May June July August September October November December".split()
-reviews = []
+rows = {"long": [], "other": []}
 for i, r in enumerate(json.loads((root / "data" / "reviews.json").read_text())["reviews"]):
     size = len(r["text"]) + len(r.get("english", ""))
     kind = "review-short" if len(r["text"]) < 75 else "review-long" if size > 330 else ""
+    # A width that brings every card in its row to about the same height. Phones ignore it.
+    width = {"review-short": 360 if r.get("english") else 300, "review-long": 780 if size > 500 else 560}.get(kind, 520 if size > 210 else 400)
     attrs = lambda lang: f' lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "") if lang else ""
     y, m, d = r["date"].split("-")
     english = f'\n              <p class="review-translation">From {esc(r["language"])}: “{esc(r["english"])}”</p>' if r.get("english") else ""
     more = '\n              <button type="button" class="rev-more" aria-expanded="false">Read the whole review</button>' if kind == "review-long" else ""
-    reviews.append(f'''
-            <figure class="{f"review {kind}".strip()}">
+    rows["long" if kind == "review-long" else "other"].append(f'''
+            <figure class="{f"review {kind}".strip()}" style="--w: {width}px">
               {STARS}
               <h3{attrs(r.get("titleLang") or r.get("lang"))}>{esc(r["title"])}</h3>
               <blockquote{attrs(r.get("lang"))}><p>{esc(r["text"])}</p></blockquote>{english}{more}
@@ -83,7 +85,11 @@ for i, r in enumerate(json.loads((root / "data" / "reviews.json").read_text())["
                 <span class="review-who"><span class="review-name">{esc(r["name"])}</span><span class="review-meta">{esc(r["country"])} <span aria-hidden="true">·</span> <time datetime="{r["date"]}">{int(d)} {MONTHS[int(m) - 1]} {y}</time></span></span>
               </figcaption>
             </figure>''')
-s = between(s, "reviews", "".join(reviews), 12)
+s = between(s, "reviews", "".join(f'''
+        <div class="rev-row" tabindex="0" role="region" aria-label="App Store reviews, row {n} of 2">
+          <div class="rev-track"><div class="rev-set">{"".join(cards)}
+          </div></div>
+        </div>''' for n, cards in enumerate(rows.values(), 1)), 8)
 
 # FAQPage from the visible questions and answers.
 faq_html = re.search(r'<div class="faq[^"]*">(.*?)\n        </div>\n      </div>\n    </section>', s, re.S).group(1)

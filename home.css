@@ -920,12 +920,14 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .decks-card .decks a:hover::after { transform: translateX(3px); opacity: 1; }
 
 /* ---------- Reviews ---------- */
-/* A dark banner with the score and one featured review, then a strip of cards the
-   full width of the page. home.js moves the strip, stops it under the pointer, and
-   lets you drag it. Without JavaScript, or with Reduce Motion on, it scrolls by hand. */
+/* A dark banner with the score and one featured review, then two rows of cards
+   the full width of the page. home.js moves the rows opposite ways, stops them under the
+   pointer, and lets you drag one. Without JavaScript, or with Reduce Motion on, each row
+   scrolls by hand. */
 #reviews h2 { text-wrap: balance; }
 .reviews-banner {
-  position: relative; overflow: hidden; isolation: isolate;
+  /* clip, so "Find on page" can't scroll the inside of the banner or a moving row */
+  position: relative; overflow: hidden; overflow: clip; isolation: isolate;
   display: grid; grid-template-columns: minmax(220px, 300px) 1fr; align-items: center;
   gap: clamp(28px, 5vw, 64px); margin: 0 0 28px; padding: clamp(32px, 5vw, 56px);
   border-radius: 28px; color: var(--cream);
@@ -965,26 +967,26 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .review-featured .review-meta { color: rgba(233, 225, 207, .65); }
 
 .rev-strip {
-  overflow-x: auto; scrollbar-width: none; padding: 14px 0 44px;
+  display: grid; padding-bottom: 30px;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
-.rev-strip::-webkit-scrollbar { display: none; }
-.rev-strip:focus-visible { outline: 3px solid var(--gold); outline-offset: -6px; border-radius: 28px; }
-.rev-strip.is-moving { overflow: hidden; touch-action: pan-y; cursor: grab; }
-.rev-strip.is-dragging { cursor: grabbing; user-select: none; -webkit-user-select: none; }
+/* The padding leaves room for a lifted card and its shadow; the margin takes it back between rows. */
+.rev-row { min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 10px 0 34px; margin-bottom: -24px; }
+.rev-row::-webkit-scrollbar { display: none; }
+.rev-row:focus-visible { outline: 3px solid var(--gold); outline-offset: -4px; border-radius: 26px; }
+.rev-row.is-moving { overflow: hidden; overflow: clip; touch-action: pan-y; cursor: grab; }
+.rev-row.is-dragging { cursor: grabbing; user-select: none; -webkit-user-select: none; }
 .rev-track { display: flex; width: max-content; }
-.rev-strip.is-moving .rev-track { will-change: transform; }
+.rev-row.is-moving .rev-track { will-change: transform; }
 /* The gap after the last card is inside the set, so the copy that follows lines up. */
 .rev-set { display: flex; align-items: stretch; gap: 20px; padding-right: 20px; }
 .review {
-  position: relative; flex: none; width: 360px; margin: 0; display: flex; flex-direction: column;
-  background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px 22px;
+  position: relative; flex: none; width: var(--w, 400px); margin: 0; display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 22px 26px 18px;
   box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 12px 30px -18px rgba(12, 43, 33, .18);
   transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s;
 }
-.review-short { width: 300px; }
-.review-long { width: 660px; }
 @media (hover: hover) and (pointer: fine) {
   .review:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: 0 1px 2px rgba(12, 43, 33, .04), 0 26px 44px -20px rgba(12, 43, 33, .34); }
   .review:hover::before { opacity: .6; }
@@ -997,21 +999,21 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 }
 .review .stars { color: var(--gold); }
 .review .stars svg { width: 16px; height: 16px; }
-.review h3 { font-family: var(--serif); font-weight: 700; color: var(--green); font-size: 22px; line-height: 1.25; margin: 14px 0 10px; padding-right: 36px; }
+.review h3 { font-family: var(--serif); font-weight: 700; color: var(--green); font-size: 21px; line-height: 1.25; margin: 10px 0 6px; padding-right: 36px; }
 .review blockquote { margin: 0; }
-.review blockquote p { margin: 0; color: var(--ink); font-size: 15.5px; line-height: 1.7; overflow-wrap: anywhere; }
+.review blockquote p { margin: 0; color: var(--ink); font-size: 15.5px; line-height: 1.6; overflow-wrap: anywhere; }
 /* One-line reviews read as pull quotes, in the serif and larger. */
 .review-short { background: linear-gradient(180deg, #fffaf0, #fff); }
 .review-short blockquote p { font-family: var(--serif); font-size: 21px; line-height: 1.45; color: var(--green); }
 .review [lang="ar"] { font-family: var(--serif); }
 .review h3[dir="rtl"] { padding: 0; }
-.review blockquote[dir="rtl"] p { font-size: 18px; line-height: 1.8; }
+.review blockquote[dir="rtl"] p { font-size: 18px; line-height: 1.7; }
 .review-short blockquote[dir="rtl"] p { font-size: 22px; }
 .review-translation { margin: 10px 0 0; font-size: 14px; font-style: italic; color: var(--muted); }
 
 .rev-more { display: none; }
 .review-by { display: flex; align-items: center; gap: 12px; margin-top: 22px; }
-.review .review-by { margin-top: auto; padding-top: 16px; border-top: 1px dashed var(--line); }
+.review .review-by { margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--line); }
 .review-avatar {
   flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
   font-family: var(--serif); font-weight: 700; font-size: 19px; line-height: 1; padding-top: 3px;
@@ -1025,10 +1027,10 @@ a.app-card:hover { text-decoration: none; transform: translateY(-4px); border-co
 .review-meta { font-size: 13px; color: var(--muted); }
 .review-meta span { margin: 0 4px; }
 
-.review > :nth-last-child(2), .review-long > :nth-last-child(3) { margin-bottom: 20px; }
+.review > :nth-last-child(2), .review-long > :nth-last-child(3) { margin-bottom: 16px; }
 #rev-pause[hidden] { display: none; }
 .rev-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 24px; }
-.reviews-more { text-align: center; margin: 0; color: var(--muted); }
+.reviews-more { text-align: center; text-wrap: balance; margin: 0; color: var(--muted); }
 .reviews-more a { color: var(--green); font-weight: 700; }
 
 @media (max-width: 760px) {

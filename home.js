@@ -1018,46 +1018,27 @@ async function startHadith() {
   render();
 }
 
-/* ---------- Reviews: a strip that moves, stops to be read, and never ends ---------- */
+/* ---------- Reviews: two rows that glide opposite ways, stop to be read, and never end ---------- */
 
-function startReviews() {
-  const strip = $('#rev-strip');
-  if (!strip) return;
-
-  strip.addEventListener('click', (e) => {
-    const btn = e.target.closest('.rev-more');
-    if (!btn) return;
-    // The same review in the copy opens too, so the two halves stay the same.
-    const set = btn.closest('.rev-set');
-    const i = [...set.children].indexOf(btn.closest('.review'));
-    const open = btn.getAttribute('aria-expanded') !== 'true';
-    $$('.rev-set', strip).forEach((half) => {
-      const card = half.children[i];
-      card.classList.toggle('is-open', open);
-      const b = $('.rev-more', card);
-      b.setAttribute('aria-expanded', String(open));
-      b.textContent = open ? 'Show less' : 'Read the whole review';
-      half.classList.toggle('has-open', !!$('.is-open', half));
-    });
-  });
-
-  // Reduce Motion: a row to scroll by hand, as it is without JavaScript.
-  if (reduceMotion || !strip.animate) return;
-
-  const SPEED = 42; // pixels a second
-  const track = $('.rev-track', strip);
+// Makes one row loop. dir 1 glides to the left, -1 to the right.
+function loopRow(row, speed, dir) {
+  const track = $('.rev-track', row);
   const first = $('.rev-set', track);
-  const copy = first.cloneNode(true);
-  copy.setAttribute('aria-hidden', 'true');
-  $$('button', copy).forEach((b) => { b.tabIndex = -1; });
-  track.append(copy);
-  strip.scrollLeft = 0;
-  strip.classList.add('is-moving');
+  // Enough copies that the widest screen never sees the end of the last one.
+  const copies = Math.ceil(Math.max(screen.width, innerWidth) / first.offsetWidth);
+  for (let i = 0; i < copies; i++) {
+    const copy = first.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    $$('button', copy).forEach((b) => { b.tabIndex = -1; });
+    track.append(copy);
+  }
+  row.scrollLeft = 0;
+  row.classList.add('is-moving');
 
-  // Half the track is one full set, so the end of the loop looks like its start.
-  const length = () => (first.offsetWidth / SPEED) * 1000;
+  const ends = [{ transform: 'translateX(0)' }, { transform: `translateX(${-100 / (copies + 1)}%)` }];
+  const length = () => (first.offsetWidth / speed) * 1000;
   let ms = length();
-  const anim = track.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: ms, iterations: Infinity });
+  const anim = track.animate(dir > 0 ? ends : ends.reverse(), { duration: ms, iterations: Infinity });
   new ResizeObserver(() => {
     const next = length();
     if (!next || Math.abs(next - ms) < 1) return;
@@ -1068,19 +1049,63 @@ function startReviews() {
   }).observe(first);
 
   const move = (px) => {
-    const t = (anim.currentTime - (px / SPEED) * 1000) % ms;
+    const t = (anim.currentTime - (dir * px / speed) * 1000) % ms;
     anim.currentTime = t < 0 ? t + ms : t;
   };
 
-  // It moves only while nothing asks it to stand still, and slows down rather than stopping dead.
+  // Slides by a distance, easing out: after a flick, or for the arrow keys.
+  let slide = 0;
+  const stopGlide = () => cancelAnimationFrame(slide);
+  const glide = (px, time) => {
+    stopGlide();
+    const from = performance.now();
+    let done = 0;
+    const step = (now) => {
+      const p = Math.min(1, Math.max(0, now - from) / time);
+      const at = px * (1 - (1 - p) ** 3);
+      move(at - done);
+      done = at;
+      if (p < 1) slide = requestAnimationFrame(step);
+    };
+    slide = requestAnimationFrame(step);
+  };
+  return { row, anim, move, glide, stopGlide };
+}
+
+function startReviews() {
+  const strip = $('#rev-strip');
+  if (!strip) return;
+
+  strip.addEventListener('click', (e) => {
+    const btn = e.target.closest('.rev-more');
+    if (!btn) return;
+    // The same review opens in every copy too, so the loop still lines up.
+    const i = [...btn.closest('.rev-set').children].indexOf(btn.closest('.review'));
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    $$('.rev-set', btn.closest('.rev-row')).forEach((set) => {
+      const card = set.children[i];
+      card.classList.toggle('is-open', open);
+      const b = $('.rev-more', card);
+      b.setAttribute('aria-expanded', String(open));
+      b.textContent = open ? 'Show less' : 'Read the whole review';
+      set.classList.toggle('has-open', !!$('.is-open', set));
+    });
+  });
+
+  // Reduce Motion: two rows to scroll by hand, as they are without JavaScript.
+  if (reduceMotion || !strip.animate) return;
+
+  const rows = $$('.rev-row', strip).map((row, i) => loopRow(row, i ? 34 : 42, i ? -1 : 1)); // pixels a second
+
+  // The rows move only while nothing asks them to stand still, and slow down rather than stopping dead.
   const holds = new Set();
+  let rate = 1;
   let raf = 0;
   const settle = () => {
     const want = holds.size ? 0 : 1;
-    const now = anim.playbackRate;
-    const next = Math.abs(want - now) < 0.04 ? want : now + (want - now) * 0.16;
-    anim.playbackRate = next;
-    raf = next === want ? 0 : requestAnimationFrame(settle);
+    rate = Math.abs(want - rate) < 0.04 ? want : rate + (want - rate) * 0.16;
+    for (const { anim } of rows) anim.playbackRate = rate;
+    raf = rate === want ? 0 : requestAnimationFrame(settle);
   };
   const hold = (why, on) => {
     holds[on ? 'add' : 'delete'](why);
@@ -1097,67 +1122,53 @@ function startReviews() {
 
   strip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('hover', true); });
   strip.addEventListener('pointerleave', () => hold('hover', false));
-  strip.addEventListener('focusin', () => { if (strip.matches(':focus-visible, :has(:focus-visible)')) hold('focus', true); });
+  strip.addEventListener('focusin', () => { if ($(':focus-visible', strip)) hold('focus', true); });
   strip.addEventListener('focusout', () => hold('focus', false));
   new IntersectionObserver(([e]) => hold('away', !e.isIntersecting)).observe(strip);
 
-  // Slides by a distance, easing out: after a flick, or for the arrow keys.
-  let slide = 0;
-  const glide = (px, time) => {
-    cancelAnimationFrame(slide);
-    const from = performance.now();
-    let done = 0;
-    const step = (now) => {
-      const p = Math.min(1, (now - from) / time);
-      const at = px * (1 - (1 - p) ** 3);
-      move(at - done);
-      done = at;
-      if (p < 1) slide = requestAnimationFrame(step);
-    };
-    slide = requestAnimationFrame(step);
-  };
-
-  strip.addEventListener('keydown', (e) => {
-    if (e.target !== strip || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
-    e.preventDefault();
-    glide(e.key === 'ArrowLeft' ? 400 : -400, 250);
-  });
-  strip.addEventListener('wheel', (e) => {
-    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
-    e.preventDefault();
-    cancelAnimationFrame(slide);
-    move(-e.deltaX);
-  }, { passive: false });
-
+  // Only the row you drag, scroll or press the arrow keys on moves by hand.
   let drag = null;
-  strip.addEventListener('pointerdown', (e) => {
-    if (drag || e.button) return;
-    cancelAnimationFrame(slide);
-    drag = { id: e.pointerId, start: e.clientX, x: e.clientX, t: e.timeStamp, v: 0, on: false };
-    hold('drag', true);
-  });
-  strip.addEventListener('pointermove', (e) => {
-    if (e.pointerId !== drag?.id) return;
-    if (!drag.on) {
-      if (Math.abs(e.clientX - drag.start) < 6) return;
-      drag.on = true;
-      strip.setPointerCapture(e.pointerId);
-      strip.classList.add('is-dragging');
-    }
-    const dx = e.clientX - drag.x;
-    drag.v = dx / Math.max(1, e.timeStamp - drag.t);
-    drag.x = e.clientX; drag.t = e.timeStamp;
-    move(dx);
-  });
+  for (const r of rows) {
+    r.row.addEventListener('keydown', (e) => {
+      if (e.target !== r.row || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+      e.preventDefault();
+      r.glide(e.key === 'ArrowLeft' ? 400 : -400, 250);
+    });
+    r.row.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      e.preventDefault();
+      r.stopGlide();
+      r.move(-e.deltaX);
+    }, { passive: false });
+    r.row.addEventListener('pointerdown', (e) => {
+      if (drag || e.button) return;
+      r.stopGlide();
+      drag = { r, id: e.pointerId, start: e.clientX, x: e.clientX, t: e.timeStamp, v: 0, on: false };
+      hold('drag', true);
+    });
+    r.row.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== drag?.id || drag.r !== r) return;
+      if (!drag.on) {
+        if (Math.abs(e.clientX - drag.start) < 6) return;
+        drag.on = true;
+        r.row.setPointerCapture(e.pointerId);
+        r.row.classList.add('is-dragging');
+      }
+      const dx = e.clientX - drag.x;
+      drag.v = dx / Math.max(1, e.timeStamp - drag.t);
+      drag.x = e.clientX; drag.t = e.timeStamp;
+      r.move(dx);
+    });
+  }
   const drop = (e) => {
     if (e.pointerId !== drag?.id) return;
-    const { on, v, t } = drag;
+    const { r, on, v, t } = drag;
     drag = null;
-    strip.classList.remove('is-dragging');
+    r.row.classList.remove('is-dragging');
     hold('drag', false);
     if (e.type !== 'pointerup') return; // the finger was scrolling the page
-    if (on && Math.abs(v) > 0.1 && e.timeStamp - t < 80) glide(v * 260, 600);
-    // No hover on a phone: a tap or a swipe stops the strip until its button is pressed.
+    if (on && Math.abs(v) > 0.1 && e.timeStamp - t < 80) r.glide(v * 260, 600);
+    // No hover on a phone: a tap or a swipe stops the rows until the button is pressed.
     if (e.pointerType !== 'mouse') setPaused(true);
   };
   for (const type of ['pointerup', 'pointercancel']) addEventListener(type, drop);
