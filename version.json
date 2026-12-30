@@ -3,6 +3,38 @@
   "version": "1.4.3",
   "required": false,
   "ios": {
+    "features": [
+      {
+        "icon": "book-outline",
+        "title": "Your adhkar on the reminder",
+        "line": "When the doomscroll reminder comes up, it tells you which adhkar you haven’t said yet and opens them in Hayya."
+      },
+      {
+        "icon": "swap-horizontal-outline",
+        "title": "Smoother swipes and time wheels",
+        "line": "Swiping between surahs and cards no longer turns into scrolling, and times are set on your phone’s own wheels."
+      },
+      {
+        "icon": "sunny-outline",
+        "title": "Sunrise in the ring widget",
+        "line": "The ring widget now shows sunrise, and the Apple Watch corner fits the whole prayer time."
+      },
+      {
+        "icon": "color-palette-outline",
+        "title": "Choose a background",
+        "line": "Pick a star pattern, deep green, or a sky that changes with the prayer times."
+      },
+      {
+        "icon": "create-outline",
+        "title": "Edit your adhkar lists",
+        "line": "With 57 new duas, the duas of the prayer and durood on the Prophet ﷺ."
+      },
+      {
+        "icon": "school-outline",
+        "title": "Qur’an grammar",
+        "line": "Short lessons on how the words of the Qur’an change, with flashcards and questions, on the Learn tab."
+      }
+    ],
     "notes": [
       "The doomscroll reminder now tells you which adhkar you haven’t said yet.",
       "Smoother swipes and your phone’s own time wheels.",
@@ -13,14 +45,46 @@
     ]
   },
   "android": {
-    "version": "1.4.4",
+    "version": "2.0.0",
+    "features": [
+      {
+        "icon": "mic-outline",
+        "title": "Recite, and the page follows you",
+        "line": "Press Recite while reading the Qur’an. Hayya lights the word you are on, and marks the ones you missed."
+      },
+      {
+        "icon": "person-circle-outline",
+        "title": "Sign in to save your progress",
+        "line": "Make a free account to have your prayers and settings on your next phone. You don’t need one to use Hayya."
+      },
+      {
+        "icon": "boat-outline",
+        "title": "Learn the prophets’ stories",
+        "line": "A course of 10 short lessons, from Adam to Muhammad ﷺ, with pictures and its own badge."
+      },
+      {
+        "icon": "pie-chart-outline",
+        "title": "See where your time goes",
+        "line": "Minutes spent reading, listening, on adhkar and learning, with your prayers on time."
+      },
+      {
+        "icon": "create-outline",
+        "title": "Edit your past prayers",
+        "line": "Set any prayer to on time, late or missed, up to six months back."
+      },
+      {
+        "icon": "ellipsis-horizontal-circle-outline",
+        "title": "Six designs for the bottom bar",
+        "line": "Pick one in Settings. The bar also stays there on more pages now."
+      }
+    ],
     "notes": [
-      "Count your dhikr on a tasbih, with 6 kinds of beads you can feel and hear.",
-      "Use the sound of a video from your photos as your ringtone (Android 10 and newer).",
-      "Take a course on telling people about Islam: 8 short lessons and a badge.",
-      "Pull Home down to find any page, surah or setting.",
-      "Pick from 5 button sounds.",
-      "41 Qur’an reciters and 12 adhans to choose from."
+      "Recite the Qur’an and the page follows you. See the words you missed.",
+      "Make a free account to have your prayers and settings on your next phone. You don’t need one to use Hayya.",
+      "A course on the prophets and their stories: 10 short lessons.",
+      "See where your time goes, in Stats.",
+      "Change any prayer on a past day.",
+      "The bottom bar comes in six designs."
     ]
   }
 }
