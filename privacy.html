@@ -136,10 +136,12 @@
         <li>Your invite codes. A code stops working once somebody uses it, or after 7 days.</li>
         <li>If you get reminders: an address that lets us send a notification to your phone, and the language the app is set to.</li>
         <li>Which reminders were sent, by whom and for which list. This is there so that nobody can send too many. Older ones are deleted the next time a friend reminds you.</li>
+        <li>If you report a friend: that you reported them, when, and the name they had.</li>
       </ul>
       <p><strong>Reminders:</strong> a reminder always says the same thing: your friend's name, and which adhkar list it is for. Nobody can write their own message. To reach your phone it goes through Expo, and then Apple or Google. You can turn reminders off for everybody or for one friend on the Friends page.</p>
+      <p><strong>Reports:</strong> if you report a friend, we get an email with your name and theirs on Friends, so we can look at it. They are taken off your list and blocked, and we don't tell them.</p>
       <p><strong>The invite page on this website:</strong> the code is in the part of the link after the #, which your browser doesn't send to any server.</p>
-      <p><strong>Deleting it:</strong> press "Stop using Friends" on the Friends page. That takes you off your friends' lists and deletes all of this straight away, except the list of people you blocked, which stays so they remain blocked. Unblock them first, or delete your account, to remove that too.</p>
+      <p><strong>Deleting it:</strong> press "Stop using Friends" on the Friends page. That takes you off your friends' lists and deletes all of this straight away, except the list of people you blocked, which stays so they remain blocked, and any report you made. Unblock people first to clear that list, or delete your account to remove both. A report about you is deleted from our database when you stop using Friends, but we may still have the email about it.</p>
 
       <h3 id="delete-account">Deleting your account</h3>
       <p>In the app, open Settings, then Your account, then "Delete my account". That deletes your account and everything saved in it, Friends included, from our database straight away. What is on your phone stays there until you uninstall Hayya. If you can't open the app, see <a href="delete-account.html">how to delete your account</a>.</p>
@@ -165,7 +167,7 @@
         <li><strong>Your device's operating system</strong> (Apple or Google) provides the location and geocoding that turn a city name or GPS reading into coordinates. Their handling of that request is governed by your device maker's privacy policy.</li>
         <li><strong>Expo</strong> (Expo, Inc.) provides the over-the-air update service described in the next section, and passes on reminders from friends (<a href="#friends">section 3</a>), acting as a processor on our behalf.</li>
         <li><strong>Supabase</strong> (Supabase, Inc.) hosts the database for accounts (<a href="#account">section 3</a>), for the ideas board (<a href="#board">section 8</a>) and for crash reports you send (<a href="#crash">section 2</a>), as a processor on our behalf.</li>
-        <li><strong>Resend</strong> (Resend, Inc.) sends the emails with your sign-in codes, and emails us each new post or report on the ideas board so we can review it. It is a processor on our behalf too.</li>
+        <li><strong>Resend</strong> (Resend, Inc.) sends the emails with your sign-in codes, and emails us each new post or report on the ideas board, and each report about a friend, so we can review it. It is a processor on our behalf too.</li>
         <li><strong>Google and Apple</strong> confirm who you are, only if you choose to sign in with them. They learn that you use Hayya, and nothing you do in it.</li>
         <li><strong>Apple and Google</strong> also deliver reminders from friends to your phone, only if you use Friends. A reminder holds your friend's name and which adhkar list it is for.</li>
         <li><strong>Services the app downloads from,</strong> only when you open what they provide: Qur'an text, page fonts and recitations from alquran.cloud, quran.com, everyayah.com and jsDelivr. They see your IP address and which file was asked for, and nothing else about you.</li>
