@@ -17,6 +17,7 @@ in the app (share, support, and the `version.json` update check) keep working.
 | Support | `support.html` | Support / contact URL |
 | Terms of Use | `terms.html` | Optional |
 | Friend invite | `friend.html`, `friend.css`, `friend.js` | None |
+| Duʿās | `duas.html`, its duʿās and topics written by `tools/build-static.py` | None |
 | Courses | `courses/index.html` and a page per course, written by `tools/build-courses.py` | None |
 | Blog | `blog/index.html` and a page per post, written by `tools/build-blog.py` | None |
 
@@ -116,8 +117,8 @@ section on the home page shows them in a drawn TV, one per tab.
   countries in the banner above. Those come from App Store Connect.
 - **The preview call** plays `audio/ringtone-phone.mp3`; the call styles on `features.html` play all
   five. They're the app's own ringtones, encoded to MP3.
-- **Every duʿā** from `data/duas.json`.
-- **The Wear OS face picker** loads one of `watch/faces/*.webp` per choice.
+- **The Wear OS face picker** loads one of `watch/faces/*.webp` per choice. It moves to the next
+  style every 3 seconds until a style is picked or the button under the watch is pressed.
 - **The TV section** (`#tv`) swaps `tv/*.webp` in the drawn TV and the line under it from
   each tab's `data-src` and `data-cap`. The same tab code drives the watch screens.
 
@@ -126,6 +127,9 @@ Four sections moved off the home page on 2026-12-30 to make it shorter: What's n
 pages use `home.css` and `sections.js` (scroll reveals, ringtone player, timeline, picture rail),
 which `home.js` imports too. Old links such as `/#new` are sent on by `MOVED` in `home.js`, and the
 links under "A closer look" keep the pages one click from home for people and search engines.
+
+The duʿās and the before-sleep checklist moved to `duas.html` on 2027-01-01, with their code in
+`duas.js`. `confetti.js` is shared by both pages.
 
 Fonts are the app's own, Amiri and Figtree, served from `assets/fonts/` (`assets/fonts.css`).
 
@@ -143,10 +147,10 @@ The address holds a searched city, so the page can be shared; someone's own loca
 
 ### Search engines and AI assistants
 
-- `tools/build-static.py` writes the 39 duʿā cards and the reviews into `index.html`, and the FAQ's
-  structured data (schema.org `FAQPage`) from the visible FAQ. Run it after
-  `tools/sync-duas.sh` and after editing the FAQ. AI crawlers mostly don't run JavaScript, so
-  without this they'd see an empty duʿā section.
+- `tools/build-static.py` writes the duʿās into `duas.html`, the reviews and the FAQ's structured
+  data (schema.org `FAQPage`, from the visible FAQ) into `index.html`, and the number of duʿās
+  wherever it is written. Run it after `tools/sync-duas.sh` and after editing the FAQ. AI crawlers
+  mostly don't run JavaScript, so without this they'd see an empty duʿās page.
 - The app's own structured data (`MobileApplication`, `WebSite`, `VideoObject`) is hand-written
   in the `<head>` of `index.html`. Update its feature list when a big feature ships. Never add
   ratings or reviews to it that aren't real.
@@ -229,7 +233,12 @@ tools/sync-duas.sh [path-to-hayya-repo]
 
 Writes `data/duas.json` from the app's `duaLibrary()`, run through the app repo's own
 TypeScript, so the page lists exactly the duʿās the app holds. Run it whenever one is added
-or corrected in the app.
+or corrected in the app, then `tools/build-static.py`. The topics on `duas.html`, and the order of
+the duʿās in each, are set in `tools/export-duas.ts` from the app's own lists. It stops with an
+error if a duʿā is in no topic.
+
+`duas.html` takes links: `duas.html?for=sad` opens a topic, `duas.html?q=rain` a search, and
+`duas.html#dua-sneezing` one duʿā, opened. The topic names are the `id`s in `data/duas.json`.
 
 ### Time zones
 

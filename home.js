@@ -7,6 +7,7 @@
  * so the phone on this page shows what Hayya would show.
  */
 import { audio } from './sections.js?v=20261230';
+import { cannons, confetti } from './confetti.js?v=20270101';
 import { CalculationMethod, Coordinates, Madhab, PrayerTimes, Qibla, SunnahTimes } from './assets/vendor/adhan.esm.min.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -19,6 +20,7 @@ const setLive = (key, text) => live(key).forEach((el) => { if (el.textContent !=
 
 const MOVED = { '#new': 'whats-new.html', '#quran-and-focus': 'features.html#quran-and-focus', '#ringtones': 'features.html#ringtones', '#lantern': 'features.html#lantern' };
 if (Object.hasOwn(MOVED, location.hash)) location.replace(MOVED[location.hash]);
+else if (location.hash.startsWith('#dua-')) location.replace(`duas.html${location.hash}`); // one duʿā
 
 /* ---------- Nav colour over the hero ---------- */
 
@@ -591,249 +593,93 @@ for (const group of $$('[data-tabs]')) {
 
 /* ---------- Wear OS face picker ---------- */
 
-const FACE_STYLES = [['digital', 'Digital'], ['analog', 'Analog'], ['arabic', 'Arabic numerals'], ['classic', 'Classic'], ['star', 'Eight-pointed star']];
+const FACE_STYLES = [['classic', 'Classic'], ['analog', 'Analog'], ['arabic', 'Arabic numerals'], ['star', 'Eight-pointed star'], ['digital', 'Digital']];
+const FACE_EVERY = 3000; // how long each style stays before the next one shows by itself
 const FACE_COLOURS = [
   ['green', 'Hayya green', '#123A2C'], ['emerald', 'Emerald', '#2F8A57'], ['amoled', 'AMOLED black', '#000000'],
   ['charcoal', 'Charcoal', '#2A2C2E'], ['navy', 'Navy', '#24446F'], ['slate', 'Slate', '#4C5C6B'],
   ['teal', 'Teal', '#1F7275'], ['burgundy', 'Burgundy', '#6E2236'], ['plum', 'Plum', '#5C2B67'],
   ['mocha', 'Mocha', '#6D4B33'], ['cream', 'Cream', '#F6F1E6'], ['silver', 'Silver', '#F0F0F0'],
 ];
-const face = { style: 'digital', colour: 'green', aod: false };
+const face = { style: 'classic', colour: 'green', aod: false };
 const faceImg = $('#face-img');
 if (faceImg) {
   const stylesEl = $('#face-styles');
   const coloursEl = $('#face-colours');
   stylesEl.innerHTML = FACE_STYLES.map(([id, name]) => `<button type="button" data-style="${id}" aria-pressed="${id === face.style}">${name}</button>`).join('');
   coloursEl.innerHTML = FACE_COLOURS.map(([id, name, hex]) => `<button type="button" data-colour="${id}" aria-pressed="${id === face.colour}" aria-label="${name}" title="${name}" style="background:${hex}"></button>`).join('');
-  const updateFace = () => {
+  const fileFor = (style) => `watch/faces/${style}-${face.aod ? 'always-on' : face.colour}.webp`;
+
+  // The new face shows under the old one while the old one fades, so the dial never blinks.
+  let asked = 0;
+  const showFace = async (src, alt, ms) => {
+    const mine = ++asked;
+    const next = new Image();
+    next.src = src;
+    await next.decode().catch(() => {});
+    if (mine !== asked) return; // another one was picked while this loaded
+    const old = faceImg.cloneNode();
+    old.removeAttribute('id');
+    old.alt = '';
+    faceImg.after(old);
+    faceImg.src = src;
+    faceImg.alt = alt;
+    old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms, easing: 'ease', fill: 'forwards' }).finished.then(() => old.remove(), () => old.remove());
+  };
+  const updateFace = (ms = 220) => {
     const styleName = FACE_STYLES.find(([id]) => id === face.style)[1];
     const colourName = FACE_COLOURS.find(([id]) => id === face.colour)[1];
     $$('button', stylesEl).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.style === face.style)));
     $$('button', coloursEl).forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.colour === face.colour)); b.disabled = face.aod; });
     $('#face-colour-name').textContent = face.aod ? 'not used on the always-on screen' : colourName;
-    const file = face.aod ? `${face.style}-always-on` : `${face.style}-${face.colour}`;
-    const alt = face.aod
+    return showFace(fileFor(face.style), face.aod
       ? `The Hayya watch face, ${styleName} style, on the dimmed always-on screen`
-      : `The Hayya watch face, ${styleName} style in ${colourName}`;
-    swapImage(faceImg, `watch/faces/${file}.webp`, alt);
+      : `The Hayya watch face, ${styleName} style in ${colourName}`, ms);
   };
-  stylesEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { face.style = b.dataset.style; updateFace(); } });
-  coloursEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && !b.disabled) { face.colour = b.dataset.colour; updateFace(); } });
-  $('#face-aod').addEventListener('change', (e) => { face.aod = e.target.checked; updateFace(); });
-}
 
-/* ---------- Every dua ---------- */
+  // The styles change by themselves until one is picked or the button is pressed.
+  // They wait while the watch is off screen, the tab is hidden, or the pointer or
+  // the keyboard is on the controls. With Reduce Motion on they wait for the button.
+  const playBtn = $('#face-play');
+  const holds = new Set(['away']);
+  let playing = !reduceMotion;
+  let timer = 0;
+  const nextStyle = () => FACE_STYLES[(FACE_STYLES.findIndex(([id]) => id === face.style) + 1) % FACE_STYLES.length][0];
+  const schedule = () => {
+    clearTimeout(timer);
+    if (!playing || holds.size) return;
+    new Image().src = fileFor(nextStyle());
+    timer = setTimeout(async () => {
+      face.style = nextStyle();
+      await updateFace(600);
+      schedule();
+    }, FACE_EVERY);
+  };
+  const hold = (why, on) => { if (on === holds.has(why)) return; if (on) holds.add(why); else holds.delete(why); schedule(); };
+  const setPlaying = (on) => {
+    playing = on;
+    playBtn.innerHTML = `<svg aria-hidden="true"><use href="#i-${on ? 'pause' : 'play'}"/></svg><span>${on ? 'Stop changing the style' : 'Show each style in turn'}</span>`;
+    schedule();
+  };
+  setPlaying(playing);
+  playBtn.hidden = false;
+  playBtn.addEventListener('click', () => setPlaying(!playing));
+  new IntersectionObserver(([e]) => hold('away', !e.isIntersecting), { threshold: 0.5 }).observe(faceImg);
+  document.addEventListener('visibilitychange', () => hold('hidden', document.hidden));
+  const controls = $('.face-controls');
+  controls.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hold('pointer', true); });
+  controls.addEventListener('pointerleave', () => hold('pointer', false));
+  controls.addEventListener('focusin', () => { if (controls.matches(':has(:focus-visible)')) hold('focus', true); });
+  controls.addEventListener('focusout', () => hold('focus', false));
 
-const FILTERS = [
-  { id: 'all', label: 'All' },
-  { id: 'morning', label: 'Morning', places: ['morning'] },
-  { id: 'evening', label: 'Evening', places: ['evening'] },
-  { id: 'night', label: 'Before sleep', places: ['night'] },
-  { id: 'after', label: 'After prayer', places: ['afterPrayer', 'afterFajrMaghrib', 'afterFajr'] },
-  { id: 'journey', label: 'Setting off', places: ['journey'] },
-  { id: 'alarm', label: 'To stop the alarm', places: ['alarm'] },
-  { id: 'adhan', label: 'After the adhan', places: ['adhan'] },
-];
-
-// The app's search rules (lib/duaLibrary foldForSearch): case, Latin accents,
-// Arabic vowel marks and letter variants all ignored.
-const ARABIC_FOLD = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ى': 'ي', 'ئ': 'ي', 'ؤ': 'و', 'ة': 'ه' };
-function fold(text) {
-  let out = String(text).toLowerCase();
-  try { out = out.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch { /* no Unicode data */ }
-  out = out.replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '').replace(/[ʿʾʼ’‘'`ʻ]/g, '');
-  out = out.replace(/[ء-ي]/g, (c) => ARABIC_FOLD[c] ?? c);
-  return out.replace(/[^\p{L}\p{N}\s]+/gu, '').replace(/\s+/g, ' ').trim();
+  stylesEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { face.style = b.dataset.style; setPlaying(false); updateFace(); } });
+  coloursEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && !b.disabled) { face.colour = b.dataset.colour; updateFace(); schedule(); } });
+  $('#face-aod').addEventListener('change', (e) => { face.aod = e.target.checked; updateFace(); schedule(); });
 }
 
 const escapeHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-async function startDuas() {
-  const host = $('#duas-list');
-  if (!host) return;
-  let duas;
-  try {
-    const data = await (await fetch('data/duas.json')).json();
-    duas = data.duas;
-    startChecklist(duas, data.lists.night);
-  } catch {
-    host.innerHTML = '<p class="duas-empty">The duʿās couldn\'t be loaded. Reload the page to try again.</p>';
-    return;
-  }
-  for (const d of duas) {
-    d.placeIds = d.places.map((p) => p.id);
-    d.hay = fold([d.title, d.transliteration, d.english, d.arabic, d.source, d.remark, ...d.keywords, ...d.places.map((p) => p.label)].join(' '));
-  }
-  $$('[data-dua-total]').forEach((el) => { el.textContent = String(duas.length); });
-
-  let filter = 'all';
-  let query = '';
-  const chips = $('#dua-chips');
-  const countIn = (f) => (f.places ? duas.filter((d) => d.placeIds.some((p) => f.places.includes(p))).length : duas.length);
-  chips.innerHTML = FILTERS.map((f) => `<button type="button" data-filter="${f.id}" aria-pressed="${f.id === filter}">${f.label} <small>${countIn(f)}</small></button>`).join('');
-
-  const card = (d) => `
-    <details class="dua enter" id="dua-${d.id}">
-      <summary>
-        <span class="dua-head">
-          <span class="dua-name"><span class="dua-title">${escapeHtml(d.title)}</span><span class="dua-places">${d.places.map((p) => escapeHtml(p.label)).join(' · ')}</span></span>
-          ${d.repeat > 1 ? `<span class="dua-rep">${d.repeat} times</span>` : ''}
-        </span>
-        <span class="dua-peek" lang="ar">${escapeHtml(d.arabic.split('\n')[0])}</span>
-        <span class="dua-more">Read the full duʿā</span>
-      </summary>
-      <div class="dua-body">
-        <p class="dua-ar" lang="ar" dir="rtl">${escapeHtml(d.arabic)}</p>
-        <p class="dua-tr">${escapeHtml(d.transliteration)}</p>
-        <p class="dua-en">${escapeHtml(d.english)}</p>
-        <p class="dua-src"><span>${escapeHtml(d.source)}</span>${d.remark ? `<span>${escapeHtml(d.remark)}</span>` : ''}</p>
-      </div>
-    </details>`;
-
-  const render = () => {
-    const f = FILTERS.find((x) => x.id === filter);
-    const words = fold(query).split(' ').filter(Boolean);
-    const shown = duas.filter((d) => (!f.places || d.placeIds.some((p) => f.places.includes(p))) && words.every((w) => d.hay.includes(w)));
-    host.innerHTML = shown.length
-      ? shown.map(card).join('')
-      : `<p class="duas-empty">No duʿā matches “${escapeHtml(query)}”${f.places ? ` in ${f.label}` : ''}. Try another word, or choose All.</p>`;
-    $$('.dua', host).forEach((el, i) => { el.style.animationDelay = `${Math.min(i, 12) * 30}ms`; });
-    $('#dua-count').textContent = shown.length === duas.length ? `Showing all ${duas.length}` : `Showing ${shown.length} of ${duas.length}`;
-  };
-
-  chips.addEventListener('click', (e) => {
-    const b = e.target.closest('button');
-    if (!b) return;
-    filter = b.dataset.filter;
-    $$('button', chips).forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    render();
-  });
-  let typing = 0;
-  $('#dua-q').addEventListener('input', (e) => {
-    clearTimeout(typing);
-    typing = setTimeout(() => { query = e.target.value; render(); }, 120);
-  });
-  const section = $('#duas');
-  $('#show-translit').addEventListener('change', (e) => section.classList.toggle('no-translit', !e.target.checked));
-  $('#show-meaning').addEventListener('change', (e) => section.classList.toggle('no-meaning', !e.target.checked));
-  render();
-}
-
-/* ---------- Confetti, as the app throws it (lib/celebration, components/Confetti) ---------- */
-
-const CONFETTI_COLOURS = ['#c8a352', '#e3c983', '#30a46c', '#0c2b21', '#dcc98f'];
-
-function confetti() {
-  if (reduceMotion) return; // The app drops nothing while Reduce Motion is on, either.
-  const count = 88;
-  const width = innerWidth;
-  const height = innerHeight;
-  const between = (lo, hi) => lo + (hi - lo) * Math.random();
-  // One piece per band across the screen, in a shuffled order, so the shower
-  // covers the width instead of clumping.
-  const bands = [...Array(count).keys()].sort(() => Math.random() - 0.5);
-  const layer = document.createElement('div');
-  layer.className = 'confetti';
-  layer.setAttribute('aria-hidden', 'true');
-  let longest = 0;
-  for (let i = 0; i < count; i++) {
-    const round = Math.random() < 0.25;
-    const size = between(6, 13);
-    const tall = round ? size : between(12, 24);
-    const drift = between(22, 60) * (Math.random() < 0.5 ? -1 : 1);
-    const spin = between(360, 1080) * (Math.random() < 0.5 ? -1 : 1);
-    const flips = Math.round(between(2, 6)) * 360;
-    const delay = between(0, 900);
-    const duration = between(1900, 3200);
-    longest = Math.max(longest, delay + duration);
-    const el = document.createElement('i');
-    Object.assign(el.style, {
-      left: `${Math.min(width, bands[i] * (width / count) + between(0, width / count))}px`,
-      top: `${-tall - 4}px`, width: `${size}px`, height: `${tall}px`,
-      borderRadius: round ? '50%' : '1.5px', background: CONFETTI_COLOURS[i % CONFETTI_COLOURS.length], opacity: '0',
-    });
-    layer.append(el);
-    const fall = height + tall + 8;
-    const at = (f, sway) => `translate(${sway}px, ${fall * f}px) rotateZ(${spin * f}deg) rotateX(${flips * f}deg)`;
-    const timing = { duration, delay, fill: 'both', easing: 'linear' };
-    el.animate([
-      { transform: at(0, 0) }, { transform: at(0.25, drift) }, { transform: at(0.5, 0) },
-      { transform: at(0.75, -drift) }, { transform: at(1, 0) },
-    ], timing);
-    el.animate([{ opacity: 0 }, { opacity: 1, offset: 0.05 }, { opacity: 1, offset: 0.8 }, { opacity: 0 }], timing);
-  }
-  document.body.append(layer);
-  setTimeout(() => layer.remove(), longest + 100);
-}
-
-/* Two cannons in the bottom corners, fired once when you reach the end of the
-   page. Each piece is simulated: a fast burst up and inwards, air drag that
-   slows it within a fraction of a second, then a slow fluttering fall, the way
-   paper confetti moves. */
-
-function cannons() {
-  if (reduceMotion) return;
-  const W = innerWidth;
-  const H = innerHeight;
-  const G = 2.6 * H; // gravity, px/s²
-  const DRAG = 7; // per second; falling speed settles at G / DRAG, about a third of the screen a second
-  const between = (lo, hi) => lo + (hi - lo) * Math.random();
-  const layer = document.createElement('div');
-  layer.className = 'confetti';
-  layer.setAttribute('aria-hidden', 'true');
-  let longest = 0;
-  for (const side of [-1, 1]) {
-    const originX = side < 0 ? 0 : W;
-    for (let i = 0; i < 75; i++) {
-      const round = Math.random() < 0.25;
-      const size = between(6, 12);
-      const tall = round ? size : between(10, 20);
-      const angle = (between(48, 82) * Math.PI) / 180; // above the ground, aimed inwards
-      const speed = between(5, 8.8) * H;
-      const duration = between(3.2, 4.4);
-      const delay = between(0, 180);
-      const spin = between(540, 1440) * (Math.random() < 0.5 ? -1 : 1);
-      const flips = Math.round(between(2, 6)) * 360;
-      const sway = between(12, 34);
-      const phase = between(0, Math.PI * 2);
-      longest = Math.max(longest, delay + duration * 1000);
-
-      // Step the flight at 120 Hz and keep 24 points of it as keyframes.
-      let x = 0; let y = 0;
-      let vx = Math.cos(angle) * speed * -side;
-      let vy = -Math.sin(angle) * speed;
-      const dt = 1 / 120;
-      const steps = Math.round(duration / dt);
-      const frames = [];
-      for (let n = 0; n <= steps; n++) {
-        if (n % Math.round(steps / 24) === 0 || n === steps) {
-          const f = n / steps;
-          const t = n * dt;
-          // The flutter only shows once it's drifting down.
-          const flutter = Math.sin(t * 6 + phase) * sway * Math.min(1, t / 0.8);
-          frames.push({
-            transform: `translate(${(x + flutter).toFixed(1)}px, ${y.toFixed(1)}px) rotateZ(${(spin * f).toFixed(0)}deg) rotateX(${(flips * f).toFixed(0)}deg)`,
-            opacity: f < 0.03 ? f / 0.03 : f > 0.75 ? Math.max(0, (1 - f) / 0.25) : 1,
-            offset: f,
-          });
-        }
-        vx += -DRAG * vx * dt;
-        vy += (G - DRAG * vy) * dt;
-        x += vx * dt;
-        y += vy * dt;
-      }
-      const el = document.createElement('i');
-      Object.assign(el.style, {
-        left: `${originX - size / 2}px`, top: `${H}px`, width: `${size}px`, height: `${tall}px`,
-        borderRadius: round ? '50%' : '1.5px', background: CONFETTI_COLOURS[i % CONFETTI_COLOURS.length], opacity: '0',
-      });
-      layer.append(el);
-      el.animate(frames, { duration: duration * 1000, delay, fill: 'both', easing: 'linear' });
-    }
-  }
-  document.body.append(layer);
-  setTimeout(() => layer.remove(), longest + 100);
-}
+/* ---------- Confetti from the corners at the end of the page ---------- */
 
 const pageEnd = $('.site-foot');
 if (pageEnd) {
@@ -844,75 +690,6 @@ if (pageEnd) {
   }, { threshold: 0.9 });
   // Only once the visitor has scrolled, so a short window can't fire it on load.
   addEventListener('scroll', () => endObs.observe(pageEnd), { once: true, passive: true });
-}
-
-/* ---------- The before-sleep checklist, one tick from finished ---------- */
-
-function startChecklist(duas, ids) {
-  const listEl = $('#cl-list');
-  if (!listEl || !ids?.length) return;
-  const byId = Object.fromEntries(duas.map((d) => [d.id, d]));
-  const items = ids.map((id) => byId[id]).filter(Boolean);
-  const counts = {};
-  const oneLeft = () => items.forEach((d, i) => { counts[d.id] = i === items.length - 1 ? 0 : d.repeat; });
-  oneLeft();
-
-  const doneCount = () => items.filter((d) => counts[d.id] >= d.repeat).length;
-  const tick = '<svg aria-hidden="true"><use href="#i-check"/></svg>';
-
-  const render = (popId) => {
-    const done = doneCount();
-    const complete = done === items.length;
-    const left = items.length - done;
-    $('#cl-sub').textContent = complete ? `All ${items.length} said` : `${done} of ${items.length} · ${left} left`;
-    $('#cl-all').textContent = complete ? 'Clear all' : 'Mark all as done';
-    listEl.innerHTML = items.map((d) => {
-      const n = counts[d.id];
-      const isDone = n >= d.repeat;
-      const started = n > 0 && !isDone;
-      const face = isDone ? tick : started ? `${n}/${d.repeat}` : d.repeat > 1 ? `×${d.repeat}` : '';
-      return `
-        <button type="button" role="checkbox" aria-checked="${isDone}" data-id="${d.id}"
-          class="cl-card${isDone ? ' done' : ''}${started ? ' started' : ''}${popId === d.id ? ' pop' : ''}"
-          aria-label="${escapeHtml(d.title)}, said ${n} of ${d.repeat} ${d.repeat === 1 ? 'time' : 'times'}">
-          <span class="cl-tick">${face}</span>
-          <span class="cl-name">${escapeHtml(d.title)}</span>
-          <span class="cl-hint">${isDone ? '' : d.repeat > 1 ? 'Tap to count' : 'Tap when said'}</span>
-          <span class="cl-ar" lang="ar">${escapeHtml(d.arabic.split('\n')[0])}</span>
-        </button>`;
-    }).join('') + (complete ? `<div class="cl-finish${popId ? ' enter' : ''}"><span lang="ar">تقبل الله</span><small>May Allah accept it from you</small></div>` : '');
-  };
-
-  // Show the list scrolled to its end, where the one still to say is.
-  const toEnd = () => { listEl.scrollTop = listEl.scrollHeight; };
-
-  listEl.addEventListener('click', (e) => {
-    const card = e.target.closest('.cl-card');
-    if (!card) return;
-    const d = byId[card.dataset.id];
-    const wasComplete = doneCount() === items.length;
-    // A tap counts one more; a tap on a finished card starts it again.
-    counts[d.id] = counts[d.id] >= d.repeat ? 0 : counts[d.id] + 1;
-    render(d.id);
-    listEl.querySelector(`[data-id="${d.id}"]`)?.focus({ preventScroll: true });
-    if (!wasComplete && doneCount() === items.length) {
-      toEnd();
-      confetti();
-      navigator.vibrate?.(40);
-    }
-  });
-
-  $('#cl-all').addEventListener('click', () => {
-    const complete = doneCount() === items.length;
-    items.forEach((d) => { counts[d.id] = complete ? 0 : d.repeat; });
-    render(complete ? null : 'all');
-    if (!complete) { toEnd(); confetti(); navigator.vibrate?.(40); }
-  });
-
-  $('#cl-reset').addEventListener('click', () => { oneLeft(); render(); toEnd(); });
-
-  render();
-  toEnd();
 }
 
 /* ---------- Hadith: the shelf, and one book's card ---------- */
@@ -1181,5 +958,4 @@ function startReviews() {
 
 startLiveTimes();
 startReviews();
-startDuas();
 startHadith();

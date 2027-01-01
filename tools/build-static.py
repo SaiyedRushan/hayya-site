@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
 """
-Writes the parts of index.html that are generated, so they are in the HTML
-itself rather than only built by home.js in the browser:
+Writes the parts of the pages that are generated, so they are in the HTML
+itself rather than only built in the browser. Search engines and AI crawlers
+that don't run JavaScript (ChatGPT's, Claude's and Perplexity's among them)
+read these.
 
-- the 39 duʿā cards, from data/duas.json, between <!-- duas:start/end -->.
-  Search engines and AI crawlers that don't run JavaScript (ChatGPT's, Claude's
-  and Perplexity's among them) read these; home.js replaces them with the same
-  markup when it adds search and filters, so keep the two templates alike.
+duas.html, from data/duas.json:
+- every duʿā, between <!-- duas:start/end -->. duas.js searches, filters and
+  orders these same elements, so this is the only template for a duʿā.
+- the topics down the side and in the phone's menu, and the data duas.js needs.
+
+index.html:
 - the FAQ's structured data (schema.org FAQPage), between <!-- faq-ld:start/end -->,
   copied from the visible FAQ so the two can't disagree.
-
 - the review cards, from data/reviews.json, between <!-- reviews:start/end -->.
 - the Hadith section's shelf of books and the first book's card, from
   data/hadith-books.json (tools/export-hadith-books.mjs), between
   <!-- hadith-shelf:start/end --> and <!-- hadith-card:start/end -->. home.js
   redraws the card when a book is picked, so keep hadith_card() here and card()
   in startHadith() alike.
+
+And the number of duʿās wherever it is written: both pages and llms.txt.
 
 Run after tools/sync-duas.sh, after tools/export-hadith-books.mjs, and after
 editing the FAQ or data/reviews.json:
@@ -33,34 +38,67 @@ esc = lambda t: html.escape(str(t), quote=True)
 def between(text, name, body, indent):
     pattern = re.compile(rf"(<!-- {name}:start -->)(.*?)(\n[ ]*<!-- {name}:end -->)", re.S)
     if not pattern.search(text):
-        raise SystemExit(f"index.html has no <!-- {name}:start --> marker")
+        raise SystemExit(f"no <!-- {name}:start --> marker")
     return pattern.sub(lambda m: m.group(1) + body + m.group(3), text)
 
-# Dua cards: the same markup as card() in home.js.
+# The duʿās page.
 data = json.loads((root / "data" / "duas.json").read_text())
+duas, groups = data["duas"], data["groups"]
+topics = [t for g in groups for t in g["topics"]]
+ids_in = lambda t: list(dict.fromkeys(i for p in t["parts"] for i in p["ids"]))
+
+def source(d):
+    parts = "".join(
+        f'<a href="{esc(p["url"])}" target="_blank" rel="noopener">{esc(p["text"])}</a>' if p.get("url") else esc(p["text"])
+        for p in d["sourceParts"]
+    )
+    return f'<span>{parts}</span>' + (f'<span>{esc(d["remark"])}</span>' if d.get("remark") else "")
+
 cards = []
-for d in data["duas"]:
-    places = " · ".join(esc(p["label"]) for p in d["places"])
+for d in duas:
+    where = " · ".join(esc(t["label"]) for t in topics if d["id"] in ids_in(t))
+    times = f' data-times="{d["repeat"]}"' if d["repeat"] > 1 else ""
     rep = f'<span class="dua-rep">{d["repeat"]} times</span>' if d["repeat"] > 1 else ""
-    remark = f'<span>{esc(d["remark"])}</span>' if d.get("remark") else ""
+    words = f' data-k="{esc("|".join(d["keywords"]))}"' if d["keywords"] else ""
     cards.append(f'''
-          <details class="dua" id="dua-{d["id"]}">
-            <summary>
-              <span class="dua-head">
-                <span class="dua-name"><span class="dua-title">{esc(d["title"])}</span><span class="dua-places">{places}</span></span>
-                {rep}
-              </span>
-              <span class="dua-peek" lang="ar">{esc(d["arabic"].split(chr(10))[0])}</span>
-              <span class="dua-more">Read the full duʿā</span>
-            </summary>
-            <div class="dua-body">
-              <p class="dua-ar" lang="ar" dir="rtl">{esc(d["arabic"])}</p>
-              <p class="dua-tr">{esc(d["transliteration"])}</p>
-              <p class="dua-en">{esc(d["english"])}</p>
-              <p class="dua-src"><span>{esc(d["source"])}</span>{remark}</p>
-            </div>
-          </details>''')
-s = between(s, "duas", "".join(cards), 10)
+            <details class="dua" id="dua-{d["id"]}"{times}{words}>
+              <summary>
+                <span class="dua-name"><span class="dua-title">{esc(d["title"])}</span>{rep}<span class="dua-places">{where}</span></span>
+                <span class="dua-peek" lang="ar" dir="rtl">{esc(d["arabic"].split(chr(10))[0])}</span>
+              </summary>
+              <div class="dua-body">
+                <p class="dua-ar" lang="ar" dir="rtl">{esc(d["arabic"])}</p>
+                <p class="dua-tr">{esc(d["transliteration"])}</p>
+                <p class="dua-en">{esc(d["english"])}</p>
+                <p class="dua-src">{source(d)}</p>
+              </div>
+            </details>''')
+
+link = lambda i, label, n: f'<a href="duas.html{f"?for={i}" if i else ""}" data-topic="{i}"><span>{esc(label)}</span> <small>{n}</small></a>'
+side = f'''
+          {link("", "All duʿās", len(duas))}''' + "".join(f'''
+          <h2>{esc(g["title"])}</h2>
+          <ul>{"".join(f"<li>{link(t['id'], t['label'], len(ids_in(t)))}</li>" for t in g["topics"])}</ul>''' for g in groups)
+menu = f'''
+              <option value="">All duʿās ({len(duas)})</option>''' + "".join(f'''
+              <optgroup label="{esc(g["title"])}">{"".join(f'<option value="{t["id"]}">{esc(t["label"])} ({len(ids_in(t))})</option>' for t in g["topics"])}</optgroup>''' for g in groups)
+page_data = json.dumps({"topics": topics, "checklist": data["lists"]["night"]}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+def numbered(text):
+    """The number of duʿās, in its own span or in a sentence ("166 duʿās with Arabic")."""
+    text = re.sub(r"(<span data-dua-total>)\d+", rf"\g<1>{len(duas)}", text)
+    return re.sub(r"\b\d+ (duas|duʿās)(?= with\b)", rf"{len(duas)} \1", text)
+
+duas_page = root / "duas.html"
+h = duas_page.read_text()
+h = between(h, "dua-topics", side, 10)
+h = between(h, "dua-select", menu, 14)
+h = between(h, "duas", "".join(cards), 12)
+h = between(h, "dua-data", f'\n      <script type="application/json" id="dua-data">{page_data}</script>', 6)
+duas_page.write_text(numbered(h))
+s = numbered(s)
+llms = root / "llms.txt"
+llms.write_text(numbered(llms.read_text()))
 
 # Reviews: long ones in the first row, the rest in the second, so the cards in a row are about as tall.
 STARS = '<span class="stars" role="img" aria-label="5 out of 5 stars">' + '<svg><use href="#i-star"/></svg>' * 5 + "</span>"
@@ -162,4 +200,4 @@ shelf = "".join(
 s = between(s, "hadith-shelf", shelf, 10)
 s = between(s, "hadith-card", hadith_card(hb[0]), 12)
 page.write_text(s)
-print(f"{len(cards)} dua cards, {len(items)} FAQ answers -> {page.name}")
+print(f"{len(duas)} duas -> duas.html, {len(items)} FAQ answers -> index.html")

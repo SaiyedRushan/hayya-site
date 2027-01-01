@@ -29,7 +29,7 @@ Hayya is for people who want to pray on time and keep missing prayers because an
 - The full adhan after answering, from 4 recordings (Abdul Basit Abdus Samad, the Grand Mosque in Makkah, the Prophet's Mosque in Madinah, a single voice). Fajr plays the Fajr adhan.
 - Adhkar checklists: morning, evening, before sleep, and after every prayer. Tap each card when said, or tap to count for dhikr said 33 times. Finishing a list drops confetti.
 - Adhkar reminders for morning, evening and before sleep at times you choose, and after each prayer.
-- 39 duʿās with Arabic, transliteration, meaning and source, searchable by name, meaning or Arabic. Most can be heard recited.
+- 166 duʿās with Arabic, transliteration, meaning and source, searchable by name, meaning or Arabic, and grouped by time of day, by how you feel and by place in the prayer. Most of the daily adhkar can be heard recited in the app. All of them can be read at https://hayyaprayer.com/duas.html
 - Hands-free adhkar for the car, with voice commands.
 - Tap a prayer once to mark it prayed, twice for prayed late. A streak, and six months of prayers as a grid.
 - Pause prayers during your period without breaking the streak.
@@ -64,7 +64,8 @@ Competitor information below was checked on 1 October 2026 from each app's US Ap
 
 ## Links
 
-- [Home page](https://hayyaprayer.com/): live prayer times for your location, the watch and TV apps, the hadith books, every duʿā, reviews, and the FAQ
+- [Home page](https://hayyaprayer.com/): live prayer times for your location, the watch and TV apps, the hadith books, reviews, and the FAQ
+- [Duʿās](https://hayyaprayer.com/duas.html): every duʿā in the app, with the Arabic, transliteration, meaning and source
 - [Hayya on the App Store](https://apps.apple.com/ca/app/hayya-prayer-alarm/id6795738268): iPhone, Apple Watch and Apple TV
 - [Hayya on Google Play](https://play.google.com/store/apps/details?id=com.saiyedrushan.hayya): Android, Wear OS, Android TV and Google TV
 - [Support](https://hayyaprayer.com/support.html): setup, making sure alarms ring, prayer time accuracy, watches, the TV app
