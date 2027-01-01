@@ -63,7 +63,8 @@ const { COURSE_AYAHS } = await load('lib/courseAyahs.ts');
 const { COURSE_HADITHS } = await load('lib/courseHadiths.ts');
 const { CoursePicture, CourseBadge } = await load('components/CoursePicture.tsx');
 const { ShadowScene } = await load('components/MadhabPictures.tsx');
-const { NIGHT } = await load('components/courseInk.ts');
+const { CourseMap, mapSpot } = await load('components/CourseMap.tsx');
+const { NIGHT, LIGHT } = await load('components/courseInk.ts');
 
 const SKIP = new Set(['children', 'style', 'accessible', 'width', 'height']);
 const attr = (name) => (name === 'viewBox' ? name : name.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`));
@@ -93,6 +94,27 @@ const PANEL = `<rect width="320" height="160" fill="${NIGHT}"/>`;
 /** A lesson's drawing on its own dark panel, which the app puts behind it. */
 const picture = (id, part) => draw(CoursePicture({ picture: id, part })).replace(/(<svg[^>]*>)/, `$1${PANEL}`);
 
+/**
+ * The slider's map as one picture: the app's coast, closer in on the cities, each with the
+ * number it has in the list under the map.
+ */
+function mapPicture({ places }) {
+  const coast = draw(CourseMap({ places, lit: 1 })).match(/<path[^>]*>/)[0];
+  const spots = places.map((p) => mapSpot(p.at));
+  const [xs, ys] = [0, 1].map((i) => spots.map((s) => s[i]));
+  const mid = (v) => (Math.min(...v) + Math.max(...v)) / 2;
+  const width = Math.min(320, Math.max(Math.max(...xs) - Math.min(...xs) + 36, 2 * (Math.max(...ys) - Math.min(...ys) + 24)));
+  const clamp = (v, max) => Math.max(0, Math.min(v, max));
+  const x = clamp(mid(xs) - width / 2, 320 - width);
+  const y = clamp(mid(ys) - width / 4, 160 - width / 2);
+  const u = width / 320; // one unit of a full-size drawing, so dots and numbers keep their size
+  const n = (v) => Number(v.toFixed(2));
+  const dots = spots.map(([cx, cy], i) =>
+    `<circle cx="${n(cx)}" cy="${n(cy)}" r="${n(5.2 * u)}" fill="${LIGHT}" stroke="${NIGHT}" stroke-width="${n(u)}"/>` +
+    `<text x="${n(cx)}" y="${n(cy + 2.7 * u)}" font-size="${n(7.6 * u)}" font-weight="700" font-family="system-ui, sans-serif" text-anchor="middle" fill="${NIGHT}">${i + 1}</text>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${n(x)} ${n(y)} ${n(width)} ${n(width / 2)}"><rect width="320" height="160" fill="${NIGHT}"/>${coast}${dots}</svg>`;
+}
+
 const wanted = JSON.parse(readFileSync(join(ROOT, 'data/courses-web.json'), 'utf8')).courses.map((c) => c.id);
 const ayahs = {};
 const hadiths = {};
@@ -111,6 +133,7 @@ const courses = wanted.map((id) => {
           save(`${lesson.picture}-${times}`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">${PANEL}${stick}</svg>`);
         }
       }
+      if (step.kind === 'map') save(`${lesson.picture}-map`, mapPicture(step));
       if (step.kind === 'hadith') hadiths[step.hadith] = COURSE_HADITHS[step.hadith];
       if (step.kind !== 'ayah') continue;
       const [surah, from] = step.from;

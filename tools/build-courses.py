@@ -31,11 +31,12 @@ DATA = json.loads((ROOT / 'data/courses.json').read_text())
 COURSES = {c['id']: c for c in DATA['courses']}
 
 SURAHS = {
-    2: 'Al-Baqarah', 3: 'Ali ʿImran', 4: 'An-Nisa', 5: 'Al-Ma’idah', 6: 'Al-Anʿam', 7: 'Al-Aʿraf', 9: 'At-Tawbah',
+    1: 'Al-Fatihah', 2: 'Al-Baqarah', 3: 'Ali ʿImran', 4: 'An-Nisa', 5: 'Al-Ma’idah', 6: 'Al-Anʿam', 7: 'Al-Aʿraf', 9: 'At-Tawbah',
     11: 'Hud', 12: 'Yusuf', 14: 'Ibrahim', 16: 'An-Nahl', 17: 'Al-Isra', 19: 'Maryam', 20: 'Taha', 21: 'Al-Anbya',
     25: 'Al-Furqan', 26: 'Ash-Shuʿara', 27: 'An-Naml', 28: 'Al-Qasas', 29: 'Al-ʿAnkabut', 33: 'Al-Ahzab',
     37: 'As-Saffat', 38: 'Sad', 41: 'Fussilat', 54: 'Al-Qamar', 71: 'Nuh', 88: 'Al-Ghashiyah', 93: 'Ad-Duha',
     110: 'An-Nasr', 112: 'Al-Ikhlas',
+    31: 'Luqman', 48: 'Al-Fath', 49: 'Al-Hujurat', 52: 'At-Tur', 60: 'Al-Mumtahanah', 90: 'Al-Balad', 106: 'Quraysh',
 }
 # "(Al-Baqarah 2:37)" in a sentence: a capitalised name, one or two words, then the numbers.
 REF = re.compile(r'((?:Ali ʿ)?[A-Z][\w’ʿ-]*) (\d{1,3}):(\d{1,3}(?:-\d{1,3})?)(?![^<]*</a>)')
@@ -137,6 +138,11 @@ def step_html(p, lesson, step, key):
             alt = f'A stick, and a shadow that has grown by {"the length" if m["times"] == 1 else "twice the length"} of the stick'
             rows.append(f'<li>{img(f"{lesson["picture"]}-{m["times"]}", alt)}\n<p><strong>{e(m["who"])}.</strong> {t(stop(m["wait"]))}</p></li>')
         return p.ask(key) + '\n<ul class="c-story">\n' + '\n'.join(rows) + f'\n</ul>\n<p>{t(step["note"])}</p>'
+    if kind == 'map':
+        names = ', '.join(x['name'] for x in step['places'])
+        rows = '\n'.join(f'<li><strong>{e(x["name"])}, {x["year"]}.</strong> {t(x["line"])}</li>' for x in step['places'])
+        picture = f'<div class="lesson-pic">{img(lesson["picture"] + "-map", f"A map with a number on each city: {names}")}</div>'
+        return p.ask(key) + f'\n{picture}\n<ol class="c-list c-map">\n{rows}\n</ol>\n<p>{t(step["note"])}</p>'
     if kind == 'sort':
         rows = '\n'.join(
             f'<li><p class="c-said">{t(c["text"])}</p><span class="chip {"req" if c["bin"] == 0 else "sun"}">{e(step["bins"][c["bin"]])}</span><p class="c-why">{t(c["why"])}</p></li>'
@@ -168,6 +174,15 @@ def step_html(p, lesson, step, key):
     raise SystemExit(f'No way to write out a "{kind}" step yet: add it to step_html()')
 
 
+def videos(lesson):
+    """Other people answering the lesson's questions. Named by the question, as in the app: the
+    videos' own titles often don't say."""
+    rows = '\n'.join(
+        f'<li><a href="{e(v["url"])}" target="_blank" rel="noopener">{blog.inline(v["about"])}</a> '
+        f'<span>{blog.inline(v["speaker"])}, {v["minutes"]} min</span></li>' for v in lesson['videos'])
+    return f'<h3>Videos about these questions</h3>\n<p>These open on YouTube.</p>\n<ul class="c-videos">\n{rows}\n</ul>'
+
+
 def lesson_words(web, i, lesson):
     """A lesson's title and line, with the web's own where it has them."""
     own = web['lessons'].get(str(i), {})
@@ -187,6 +202,8 @@ def lesson_html(p, i, lesson):
             p.used.add(key)
         name = p.web['titles'].get(key) or step.get('title') or step['ask']
         out.append(f'<h3>{p.text(name)}</h3>\n{step_html(p, lesson, step, key)}')
+    if lesson.get('videos'):
+        out.append(videos(lesson))
     out.append('</section>')
     return '\n'.join(out)
 
@@ -238,8 +255,10 @@ def lesson_list(web, base=''):
 
 
 def sources(web):
-    rows = ''.join(f'\n<li>{blog.inline(what)}: <a href="{e(url)}" target="_blank" rel="noopener">{blog.inline(name)}</a></li>'
-                   for what, name, url in web.get('sources', []))
+    groups = {}  # one line for everything that was read for the same thing
+    for what, name, url in web.get('sources', []):
+        groups.setdefault(what, []).append(f'<a href="{e(url)}" target="_blank" rel="noopener">{blog.inline(name)}</a>')
+    rows = ''.join(f'\n<li>{blog.inline(what)}: {"; ".join(links)}</li>' for what, links in groups.items())
     rest = f'\n<ul>{rows}\n</ul>' if rows else ''
     hadith = ', and each hadith from sunnah.com' if any(s['kind'] == 'hadith' for l in COURSES[web['id']]['lessons'] for s in l['steps']) else ''
     return (f'<section class="refs" aria-labelledby="sources">\n<h2 id="sources">Where this comes from</h2>\n'
@@ -301,7 +320,7 @@ def course_page(web):
 
 def index_page():
     url = f'{SITE}/courses/'
-    description = 'Free courses on Islam in short lessons: how to tell people about Islam, the stories of the prophets, and the four madhabs, with ayahs and hadiths.'
+    description = 'Free courses on Islam in short lessons: answering people’s questions, a guide for new Muslims, the prophets, the madhabs and Islamic history.'
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'ItemList', 'name': 'Courses from Hayya', 'itemListElement': [
             {'@type': 'ListItem', 'position': n, 'item': course_ld(w)} for n, w in enumerate(WEB['courses'], 1)]},

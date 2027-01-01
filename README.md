@@ -199,10 +199,12 @@ changes in the app.
   title, introduction, picture descriptions, and new words for lines like "tap a card". The build
   stops if one of those lines no longer matches the app, or if an app-only word is left on a page.
 - **To add a course:** add it there, run both scripts, then add it to `sitemap.xml` and `llms.txt`.
-  The history course uses a `map` step, which `step_html()` can't write yet.
+  A `map` step becomes one picture with a number on each city, and a list under it. A lesson's `videos`
+  become links at its end.
 - **When a course comes out in the app, change its `app` line.** An over-the-air update counts, so
-  check what the last deploy from the app's `main` held, not only the store version. On 2026-12-28
-  daʿwah and the prophets were on Android only, and the madhabs course wasn't out anywhere. Seeing
+  check what the last deploy from the app's `main` held, not only the store version. On 2027-01-01
+  daʿwah, the prophets, the madhabs and history were on Android only, and the questions course and the
+  guide for new Muslims weren't out anywhere. Seeing
   both Asr times was on Android only too (two lines in the madhabs `edits`).
 - `courses/img/share-<slug>.png` (1200x630) is the picture in link previews, made by hand from the
   course's cover.

@@ -75,6 +75,12 @@
 .doc .c-list li { margin: 0 0 10px; padding-left: 6px; }
 .c-list li::marker { color: var(--gold-ink); font-weight: 700; }
 
+/* Videos of other people answering a lesson's questions. */
+.doc .c-videos { list-style: none; margin: 10px 0 16px; padding: 0; border-top: 1px solid var(--line); }
+.doc .c-videos li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 18px; margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.55; }
+.c-videos a { font-weight: 600; }
+.c-videos span { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
 /* A word or a name, and what goes with it. */
 .c-pairs { margin: 10px 0 16px; border-top: 1px solid var(--line); }
 .c-pairs > div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }

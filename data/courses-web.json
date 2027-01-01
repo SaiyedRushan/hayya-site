@@ -1,6 +1,6 @@
 {
   "_comment": "What the course pages need that the app's courses don't have. 'intro' answers the page's question in a few sentences. 'asks' is the line under an activity's title: in the app it says what to tap, so every one is written again here, or left empty when the title is enough. 'titles' and 'edits' replace words that only make sense in the app. Steps are named lesson.step, counted from 1. 'app' says where the course can be taken: change it when a release changes that.",
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "courses": [
     {
       "id": "dawah",
@@ -22,7 +22,11 @@
         "teapot": "A teapot taken off the flame to cool",
         "tea": "Two glasses of tea on one table"
       },
-      "lessons": { "8": { "line": "Everything from the first seven lessons, in one talk" } },
+      "lessons": {
+        "8": {
+          "line": "Everything from the first seven lessons, in one talk"
+        }
+      },
       "titles": {
         "4.2": "The answer, in four sentences",
         "5.4": "A conversation with Maria",
@@ -58,14 +62,30 @@
         "path": "A path at night with lamps along it"
       },
       "lessons": {
-        "3": { "title": "Nuh (Noah) and the ship" },
-        "4": { "title": "Ibrahim (Abraham) and the fire" },
-        "5": { "title": "Yusuf (Joseph) and his brothers" },
-        "6": { "title": "Musa (Moses) and the sea" },
-        "7": { "title": "Yunus (Jonah) and Ayyub (Job)" },
-        "8": { "title": "Dawud (David) and Sulayman (Solomon)" },
-        "9": { "title": "Maryam (Mary) and ʿIsa (Jesus)" },
-        "10": { "line": "His story, and how all the stories fit together" }
+        "3": {
+          "title": "Nuh (Noah) and the ship"
+        },
+        "4": {
+          "title": "Ibrahim (Abraham) and the fire"
+        },
+        "5": {
+          "title": "Yusuf (Joseph) and his brothers"
+        },
+        "6": {
+          "title": "Musa (Moses) and the sea"
+        },
+        "7": {
+          "title": "Yunus (Jonah) and Ayyub (Job)"
+        },
+        "8": {
+          "title": "Dawud (David) and Sulayman (Solomon)"
+        },
+        "9": {
+          "title": "Maryam (Mary) and ʿIsa (Jesus)"
+        },
+        "10": {
+          "line": "His story, and how all the stories fit together"
+        }
       },
       "titles": {
         "5.4": "His life in order"
@@ -98,7 +118,7 @@
       "summary": "Who the four imams were, and why Muslims pray a little differently.",
       "intro": "A madhab is a way of working out what Islam says to do, from the Qur’an and from what the Prophet ﷺ taught. The four that are followed today are Hanafi, Maliki, Shafiʿi and Hanbali. They agree on the big things, such as five prayers a day, and differ mostly in the details.",
       "cover": "streams",
-      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "app": "This course is in the Hayya app on Android too, where you answer the questions yourself and earn a badge at the end. It isn’t in the iPhone app yet.",
       "alts": {
         "streams": "Four streams from one spring, all watering the same field",
         "stand": "Four steps leading up to an open Qur’an on a stand",
@@ -106,8 +126,12 @@
         "mats": "Four prayer mats side by side in one row"
       },
       "lessons": {
-        "8": { "line": "How a shadow tells you the time" },
-        "9": { "line": "What to do about differences" }
+        "8": {
+          "line": "How a shadow tells you the time"
+        },
+        "9": {
+          "line": "What to do about differences"
+        }
       },
       "titles": {
         "5.4": "A conversation with Bilal",
@@ -136,24 +160,734 @@
         "You just used qiyas: the same reason, so the same rule.": "This is qiyas: the same reason, so the same rule."
       },
       "related": [
-        ["How to make wudu, and what each madhab requires", "../blog/how-to-make-wudu"],
-        ["How to do ghusl, and what each madhab requires", "../blog/how-to-do-ghusl"]
+        [
+          "How to make wudu, and what each madhab requires",
+          "../blog/how-to-make-wudu"
+        ],
+        [
+          "How to do ghusl, and what each madhab requires",
+          "../blog/how-to-do-ghusl"
+        ]
       ],
       "sources": [
-        ["What a madhab is, and how the four agree and differ", "Yaqeen Institute, What is a Madhhab?", "https://yaqeeninstitute.org/read/paper/what-is-a-madhhab-exploring-the-role-of-islamic-schools-of-law"],
-        ["Where each madhab is followed", "Wikipedia, Madhhab", "https://en.wikipedia.org/wiki/Madhhab"],
-        ["Abu Hanifa’s life", "Wikipedia, Abu Hanifa", "https://en.wikipedia.org/wiki/Abu_Hanifa"],
-        ["How Abu Hanifa taught", "SeekersGuidance, The Method of Abu Hanifa", "https://seekersguidance.org/articles/featured-articles/hanafi-way-method-abu-hanifa/"],
-        ["Malik’s life", "Wikipedia, Malik ibn Anas", "https://en.wikipedia.org/wiki/Malik_ibn_Anas"],
-        ["Malik saying he didn’t know", "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 2/838", "https://www.abuaminaelias.com/dailyhadithonline/2021/08/06/malik-i-do-not-know/"],
-        ["Malik asking the ruler not to force his book on people", "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 870", "https://www.abuaminaelias.com/dailyhadithonline/2012/12/10/malik-fiqh-force-caliph/"],
-        ["Al-Shafiʿi’s life", "Wikipedia, Al-Shafiʿi", "https://en.wikipedia.org/wiki/Al-Shafi%27i"],
-        ["Al-Shafiʿi saying to follow the hadith over him", "Al-Nawawi, al-Majmuʿ 1/104", "https://www.abuaminaelias.com/dailyhadithonline/2017/10/22/shafii-leave-opinion-for-sunnah/"],
-        ["Ahmad’s life", "Wikipedia, Ahmad ibn Hanbal", "https://en.wikipedia.org/wiki/Ahmad_ibn_Hanbal"],
-        ["When Asr starts", "Wikipedia, Asr prayer", "https://en.wikipedia.org/wiki/Asr_prayer"],
-        ["How much of the head is wiped", "Islamweb 449212", "https://www.islamweb.net/en/fatwa/449212/"],
-        ["Whether you have to follow one madhab", "SeekersGuidance", "https://seekersguidance.org/answers/hanafi-fiqh/is-following-one-madhab-obligatory/"],
-        ["Praying behind an imam of another madhab", "Islamweb 84271", "https://www.islamweb.net/en/fatwa/84271/"]
+        [
+          "What a madhab is, and how the four agree and differ",
+          "Yaqeen Institute, What is a Madhhab?",
+          "https://yaqeeninstitute.org/read/paper/what-is-a-madhhab-exploring-the-role-of-islamic-schools-of-law"
+        ],
+        [
+          "Where each madhab is followed",
+          "Wikipedia, Madhhab",
+          "https://en.wikipedia.org/wiki/Madhhab"
+        ],
+        [
+          "Abu Hanifa’s life",
+          "Wikipedia, Abu Hanifa",
+          "https://en.wikipedia.org/wiki/Abu_Hanifa"
+        ],
+        [
+          "How Abu Hanifa taught",
+          "SeekersGuidance, The Method of Abu Hanifa",
+          "https://seekersguidance.org/articles/featured-articles/hanafi-way-method-abu-hanifa/"
+        ],
+        [
+          "Malik’s life",
+          "Wikipedia, Malik ibn Anas",
+          "https://en.wikipedia.org/wiki/Malik_ibn_Anas"
+        ],
+        [
+          "Malik saying he didn’t know",
+          "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 2/838",
+          "https://www.abuaminaelias.com/dailyhadithonline/2021/08/06/malik-i-do-not-know/"
+        ],
+        [
+          "Malik asking the ruler not to force his book on people",
+          "Ibn ʿAbd al-Barr, Jamiʿ Bayan al-ʿIlm 870",
+          "https://www.abuaminaelias.com/dailyhadithonline/2012/12/10/malik-fiqh-force-caliph/"
+        ],
+        [
+          "Al-Shafiʿi’s life",
+          "Wikipedia, Al-Shafiʿi",
+          "https://en.wikipedia.org/wiki/Al-Shafi%27i"
+        ],
+        [
+          "Al-Shafiʿi saying to follow the hadith over him",
+          "Al-Nawawi, al-Majmuʿ 1/104",
+          "https://www.abuaminaelias.com/dailyhadithonline/2017/10/22/shafii-leave-opinion-for-sunnah/"
+        ],
+        [
+          "Ahmad’s life",
+          "Wikipedia, Ahmad ibn Hanbal",
+          "https://en.wikipedia.org/wiki/Ahmad_ibn_Hanbal"
+        ],
+        [
+          "When Asr starts",
+          "Wikipedia, Asr prayer",
+          "https://en.wikipedia.org/wiki/Asr_prayer"
+        ],
+        [
+          "How much of the head is wiped",
+          "Islamweb 449212",
+          "https://www.islamweb.net/en/fatwa/449212/"
+        ],
+        [
+          "Whether you have to follow one madhab",
+          "SeekersGuidance",
+          "https://seekersguidance.org/answers/hanafi-fiqh/is-following-one-madhab-obligatory/"
+        ],
+        [
+          "Praying behind an imam of another madhab",
+          "Islamweb 84271",
+          "https://www.islamweb.net/en/fatwa/84271/"
+        ]
+      ]
+    },
+    {
+      "id": "questions",
+      "slug": "questions-about-islam",
+      "name": "Answering questions about Islam",
+      "headTitle": "How to answer questions about Islam, in 10 lessons | Hayya",
+      "description": "What to say when people ask about God, the Qur’an, hijab, jihad, shariah and more. Each answer comes with its ayah or hadith, and a video.",
+      "summary": "What to say when people ask about God, hijab, jihad, shariah and more.",
+      "intro": "People who aren’t Muslim often ask the same questions, and some of them are hard. This course gives you a short, honest answer to each one and shows you where it comes from. Each lesson ends with videos of other people answering the same questions.",
+      "cover": "openday",
+      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "alts": {
+        "telescope": "A telescope pointing at a bright star",
+        "parchment": "An old page of writing under a magnifying glass",
+        "frame": "An empty picture frame on a wall, with a plant on each side",
+        "kaaba": "The Kaʿbah at night, with a row of prayer mats facing it",
+        "plate": "A plate of food with dates on it, and a glass of water",
+        "scarf": "Three scarves hanging beside a window",
+        "sheath": "A sword in its sheath, with an olive branch around it",
+        "spring": "A path through the desert to a pool of water under palm trees",
+        "street": "A synagogue, a masjid, a church and a house on one street",
+        "openday": "A cake and two cups on a table, under a row of small flags"
+      },
+      "lessons": {
+        "10": {
+          "line": "A day when the neighbours visit and ask about everything"
+        }
+      },
+      "titles": {
+        "1.7": "A conversation with Chris",
+        "2.6": "A conversation with Priya",
+        "3.5": "A conversation with Leo",
+        "4.6": "A conversation with Hannah",
+        "5.6": "A conversation with Tom",
+        "6.7": "A conversation with Grace",
+        "7.7": "A conversation with Ben",
+        "8.6": "A conversation with Nina",
+        "9.6": "A conversation with Kate",
+        "10.2": "What Rosa asked",
+        "10.3": "What her son Luca asked"
+      },
+      "asks": {
+        "1.3": "Some things in your life are your choice, and some aren’t.",
+        "2.3": "The Qur’an does these three things. Would a man making up his own book put them in?",
+        "2.4": "This is how it reached us, in order.",
+        "2.5": "Some answers sound strong but aren’t true.",
+        "3.3": "Three of his wives had very different stories.",
+        "3.6": "",
+        "4.4": "",
+        "4.5": "It’s a day in Ramadan. This is who fasts, and who doesn’t have to.",
+        "5.3": "",
+        "6.3": "",
+        "6.4": "Someone has died and left money behind. This is who gets more.",
+        "7.5": "Part of this is true.",
+        "7.6": "Someone shows you “kill them wherever you find them” on their phone. This is what you could say, in order.",
+        "8.2": "",
+        "9.5": "These countries all have mostly Muslim people.",
+        "10.4": "If someone asks “Where does it say that?”, you’ll need these."
+      },
+      "edits": {},
+      "sources": [
+        [
+          "Lesson 1",
+          "Wikipedia, Ahl al-Fatrah",
+          "https://en.wikipedia.org/wiki/Ahl_al-Fatrah"
+        ],
+        [
+          "Lesson 2",
+          "University of Birmingham",
+          "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Birmingham Quran manuscript",
+          "https://en.wikipedia.org/wiki/Birmingham_Quran_manuscript"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Sanaa manuscript",
+          "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Islamic views on evolution",
+          "https://en.wikipedia.org/wiki/Islamic_views_on_evolution"
+        ],
+        [
+          "Lesson 3",
+          "Yaqeen Institute, Understanding Aisha’s Age",
+          "https://yaqeeninstitute.org/read/paper/understanding-aishas-age-an-interdisciplinary-approach"
+        ],
+        [
+          "Lesson 3",
+          "Wikipedia, Aisha",
+          "https://en.wikipedia.org/wiki/Aisha"
+        ],
+        [
+          "Lesson 3",
+          "Yaqeen, The Age of Aisha",
+          "https://yaqeeninstitute.org/read/paper/the-age-of-aisha-ra-rejecting-historical-revisionism-and-modernist-presumptions"
+        ],
+        [
+          "Lesson 3",
+          "Wikipedia, Sawda bint Zam’a",
+          "https://en.wikipedia.org/wiki/Sawda_bint_Zam%27a"
+        ],
+        [
+          "Lesson 3",
+          "Wikipedia, Depictions of Muhammad",
+          "https://en.wikipedia.org/wiki/Depictions_of_Muhammad"
+        ],
+        [
+          "Lesson 5",
+          "Wikipedia, Dhabihah",
+          "https://en.wikipedia.org/wiki/Dhabihah"
+        ],
+        [
+          "Lesson 5",
+          "Dar al-Ifta, Egypt",
+          "https://dar-alifta.org/en/fatwa/details/9383/shaking-hands-between-males-and-females"
+        ],
+        [
+          "Lesson 5",
+          "Wikipedia, Islamic banking and finance",
+          "https://en.wikipedia.org/wiki/Islamic_banking_and_finance"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Hijab",
+          "https://en.wikipedia.org/wiki/Hijab"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Honor killing",
+          "https://en.wikipedia.org/wiki/Honor_killing"
+        ],
+        [
+          "Lesson 6",
+          "Yaqeen, Women in Islamic Law",
+          "https://yaqeeninstitute.org/read/paper/women-in-islamic-law-examining-five-prevalent-myths"
+        ],
+        [
+          "Lesson 6",
+          "SeekersGuidance",
+          "https://seekersguidance.org/answers/shafii-fiqh/why-does-a-female-inherit-less-than-a-male/"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Jihad",
+          "https://en.wikipedia.org/wiki/Jihad"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Spread of Islam",
+          "https://en.wikipedia.org/wiki/Spread_of_Islam"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Islam in Indonesia",
+          "https://en.wikipedia.org/wiki/Islam_in_Indonesia"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Almohad Caliphate",
+          "https://en.wikipedia.org/wiki/Almohad_Caliphate"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Letter to Baghdadi",
+          "https://en.wikipedia.org/wiki/Letter_to_Baghdadi"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Sharia",
+          "https://en.wikipedia.org/wiki/Sharia"
+        ],
+        [
+          "Lesson 8",
+          "Yaqeen, Stoning and Hand Cutting",
+          "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+        ],
+        [
+          "Lesson 8",
+          "Musannaf ʿAbd al-Razzaq, at Daily Hadith Online",
+          "https://abuaminaelias.com/dailyhadithonline/2012/09/18/umar-hudud-suspended-famine/"
+        ],
+        [
+          "Lesson 8",
+          "Yaqeen, The Issue of Apostasy in Islam",
+          "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam"
+        ],
+        [
+          "Lesson 8",
+          "Pew, 2013",
+          "https://www.pewresearch.org/religion/2013/04/30/the-worlds-muslims-religion-politics-society-beliefs-about-sharia/"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Islamic views on slavery",
+          "https://en.wikipedia.org/wiki/Islamic_views_on_slavery"
+        ],
+        [
+          "Lesson 9",
+          "MuslimMatters",
+          "https://muslimmatters.org/2023/05/26/over-130-muslim-religious-leaders-release-statement-clarifying-lgbtq-position-in-islam/"
+        ],
+        [
+          "Lesson 9",
+          "Pew, 2025",
+          "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
+        ]
+      ]
+    },
+    {
+      "id": "reverts",
+      "slug": "new-muslims",
+      "name": "A guide for new Muslims",
+      "headTitle": "New to Islam? What to do first, in 10 short lessons | Hayya",
+      "description": "You’ve just become Muslim, or you’re thinking about it. Your first prayers, telling your family, food, work, and your first time at a masjid.",
+      "summary": "New to Islam? What to do first, and what can wait.",
+      "intro": "This is for you if you’ve just become Muslim, or if you’re thinking about it. It explains each new word as it comes up, and tells you what to do first and what can wait.",
+      "cover": "sunrise",
+      "app": "This course isn’t in the Hayya app yet. When it is, you’ll answer the questions yourself and earn a badge at the end.",
+      "alts": {
+        "sunrise": "The sun coming up at the end of a path, with young plants on both sides",
+        "bath": "A jug pouring water into a bowl, beside folded towels",
+        "stones": "Stepping stones across a river, leading to a small house",
+        "card": "Two prayer mats with a card of written words between them",
+        "headphones": "An open book inside a pair of headphones",
+        "homes": "Two houses joined by a path, with a lantern in the middle",
+        "basket": "A basket of food, and a label under a magnifying glass",
+        "desk": "A desk with a laptop, a cup of tea and a rolled prayer mat, and a masjid outside the window",
+        "shoes": "A shelf of shoes beside an open door"
+      },
+      "lessons": {},
+      "titles": {
+        "2.5": "A conversation with Yusuf, a new friend",
+        "3.6": "A conversation with Sami, from the masjid",
+        "5.4": "Al-Fatihah in five short lines",
+        "6.5": "A conversation with your mum",
+        "8.2": "A conversation with Dana, your manager",
+        "9.4": "A conversation with somebody in your row",
+        "10.6": "What to remember from this course"
+      },
+      "asks": {
+        "1.2": "You become Muslim by saying two sentences and believing them. They’re called the shahada.",
+        "1.3": "This is what you need to become Muslim, and what you don’t.",
+        "2.2": "When Qays came to become Muslim, the Prophet ﷺ told him to have a bath. This is how the Prophet ﷺ did a ghusl himself, in order.",
+        "2.4": "Some things are for the first days. The rest can wait.",
+        "3.2": "The Prophet ﷺ sent Muʿadh to teach the people of Yemen about Islam, and told him what order to do it in.",
+        "3.3": "These are the five biggest duties in Islam, and how often you do each one.",
+        "4.2": "The Qur’an names four parts (Al-Ma’idah 5:6), in this order.",
+        "4.4": "",
+        "4.5": "It’s time for a prayer, and this is how things are.",
+        "5.4": "These are short versions of the lines you just read.",
+        "5.5": "",
+        "5.6": "Muslims everywhere say these.",
+        "6.4": "Some of these you can say yes to, and some you can’t.",
+        "7.2": "This is what you can eat, and what you can’t.",
+        "7.3": "Many people in Arabia drank wine. Allah took them away from it in steps.",
+        "8.4": "",
+        "9.2": "You’ve done wudu at home, and you’re at the door. This is what to do, in order.",
+        "9.5": "Somebody wants to teach you about Islam. Some signs are good, and some aren’t.",
+        "10.5": "Some things help, and some make it harder.",
+        "10.6": ""
+      },
+      "edits": {
+        "Read from a card": "Read from a piece of paper",
+        "Read it once more, because you’ll need it on the next screen.": "Read it once more, slowly."
+      },
+      "sources": [
+        [
+          "Lesson 1",
+          "Islam Q&A 49715",
+          "https://islamqa.info/en/answers/49715/do-you-need-witnesses-to-take-shahadah"
+        ],
+        [
+          "Lesson 1",
+          "Dar al-Ifta, Egypt",
+          "https://www.dar-alifta.org/en/article/details/92/i-am-a-new-convert-to-islam-should-i-change-my-name-to-a-new-one"
+        ],
+        [
+          "Lesson 2",
+          "IslamWeb 11140",
+          "https://islamweb.net/en/fatwa/11140/ruling-on-ghusl-for-those-embracing-islam"
+        ],
+        [
+          "Lesson 2",
+          "Alukah",
+          "https://en.alukah.net/shariah/1/674/"
+        ],
+        [
+          "Lesson 4",
+          "Dar al-Ifta 8030",
+          "https://www.dar-alifta.org/en/fatwa/details/8030/i-am-a-new-muslim-and-unable-to-recite-fatiha-chapter-during-prayers-what-should"
+        ],
+        [
+          "Lesson 4",
+          "Islam Q&A 5410",
+          "https://islamqa.info/en/answers/5410/what-to-do-if-you-cannot-read-al-fatihah-in-prayer"
+        ],
+        [
+          "Lesson 4",
+          "Dar al-Ifta 7899",
+          "https://www.dar-alifta.org/en/fatwa/details/7899/what-is-the-ruling-on-reading-from-the-mus-haf-during-prayer"
+        ],
+        [
+          "Lesson 7",
+          "Yale chaplain’s office",
+          "https://chaplain.yale.edu/muslim-dietary-restrictions"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Khamr",
+          "https://en.wikipedia.org/wiki/Khamr"
+        ],
+        [
+          "Lesson 7",
+          "NHS",
+          "https://www.nhs.uk/conditions/alcohol-misuse/treatment/"
+        ],
+        [
+          "Lesson 8",
+          "Dar al-Ifta 5921",
+          "https://dar-alifta.org/en/fatwa/details/5921/can-i-spend-christmas-time-with-my-non-muslim-mother"
+        ],
+        [
+          "Lesson 8",
+          "IslamOnline",
+          "https://fiqh.islamonline.net/en/attending-christmas-with-non-muslim-relatives"
+        ],
+        [
+          "Lesson 9",
+          "Patheos, Mostly Muslim",
+          "https://www.patheos.com/blogs/mostlymuslim/?p=1813"
+        ],
+        [
+          "Lessons 9 and 10",
+          "NPR",
+          "https://www.npr.org/2019/06/01/728878818/im-converting-my-first-ramadan"
+        ],
+        [
+          "Lesson 10",
+          "Hadith Unlocked",
+          "https://hadithunlocked.com/ahmad:23737"
+        ],
+        [
+          "Lesson 10",
+          "Hadith Answers",
+          "https://hadithanswers.com/the-incident-regarding-salmans-al-farisi-radiyallahu-anhu-acceptance-of-islam/"
+        ]
+      ]
+    },
+    {
+      "id": "history",
+      "slug": "islamic-history",
+      "name": "Islamic history",
+      "headTitle": "Islamic history in 10 short lessons, 622 to today | Hayya",
+      "description": "From the move to Madinah to today: the first caliphs, Damascus, Córdoba and Baghdad, Salah al-Din, Mansa Musa and Istanbul, with two maps.",
+      "summary": "From one small city to two billion people, in 1,400 years.",
+      "intro": "Islamic history starts with a small group of people who had to leave their homes in Makkah. In 1,400 years it reached Spain, Mali and Indonesia. This course goes through it in order, with the good and the bad.",
+      "cover": "gold",
+      "app": "This course is in the Hayya app on Android too, where you answer the questions yourself and earn a badge at the end. It isn’t in the iPhone app yet.",
+      "alts": {
+        "moons": "The moon growing and shrinking over a path from the Kaʿbah to a house beside a palm tree",
+        "copies": "One open Qur’an, with lines going out to five copies of it",
+        "round": "A round city seen from above, beside a river"
+      },
+      "lessons": {
+        "10": {
+          "line": "Istanbul, and then today"
+        }
+      },
+      "titles": {
+        "2.5": "Madinah in order",
+        "5.6": "A conversation with Zaynab",
+        "8.6": "What happened, in order"
+      },
+      "asks": {
+        "1.5": "What people say about the Muslim calendar.",
+        "2.5": "",
+        "3.5": "",
+        "4.3": "",
+        "5.2": "",
+        "6.2": "These are six cities, by the year Muslims started to rule or build each one.",
+        "6.6": "All of these were first built between about 690 and 790.",
+        "7.3": "",
+        "8.3": "Jerusalem was taken twice. This is when each of these happened.",
+        "8.6": "",
+        "9.5": "",
+        "10.4": "Seven cities from this course, by year.",
+        "10.5": ""
+      },
+      "edits": {
+        "It’s near the top of Home in Hayya.": "It’s near the top of Home in the Hayya app."
+      },
+      "sources": [
+        [
+          "Lesson 1",
+          "Wikipedia, Hijri era",
+          "https://en.wikipedia.org/wiki/Hijri_era"
+        ],
+        [
+          "Lesson 1",
+          "Wikipedia, Islamic calendar",
+          "https://en.wikipedia.org/wiki/Islamic_calendar"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Battle of Badr",
+          "https://en.wikipedia.org/wiki/Battle_of_Badr"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Treaty of al-Hudaybiya",
+          "https://en.wikipedia.org/wiki/Treaty_of_al-Hudaybiya"
+        ],
+        [
+          "Lesson 2",
+          "Wikipedia, Conquest of Mecca",
+          "https://en.wikipedia.org/wiki/Conquest_of_Mecca"
+        ],
+        [
+          "Lesson 3",
+          "Wikipedia, Abu Bakr",
+          "https://en.wikipedia.org/wiki/Abu_Bakr"
+        ],
+        [
+          "Lesson 4",
+          "Wikipedia, Umar",
+          "https://en.wikipedia.org/wiki/Umar"
+        ],
+        [
+          "Lesson 4",
+          "Wikipedia, Siege of Jerusalem",
+          "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(636%E2%80%93637)"
+        ],
+        [
+          "Lesson 4",
+          "Wikipedia, Church of the Holy Sepulchre",
+          "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+        ],
+        [
+          "Lesson 5",
+          "Wikipedia, Uthman",
+          "https://en.wikipedia.org/wiki/Uthman"
+        ],
+        [
+          "Lesson 5",
+          "Wikipedia, Ali",
+          "https://en.wikipedia.org/wiki/Ali"
+        ],
+        [
+          "Lesson 5",
+          "Wikipedia, First Fitna",
+          "https://en.wikipedia.org/wiki/First_Fitna"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Mu’awiya I",
+          "https://en.wikipedia.org/wiki/Mu%27awiya_I"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Damascus, 634",
+          "https://en.wikipedia.org/wiki/Siege_of_Damascus_(634)"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Fustat",
+          "https://en.wikipedia.org/wiki/Fustat"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Kairouan",
+          "https://en.wikipedia.org/wiki/Kairouan"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Spain, 711",
+          "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Iberian_Peninsula"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Spread of Islam",
+          "https://en.wikipedia.org/wiki/Spread_of_Islam"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Abbasid Revolution",
+          "https://en.wikipedia.org/wiki/Abbasid_Revolution"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Battle of Karbala",
+          "https://en.wikipedia.org/wiki/Battle_of_Karbala"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Al-Saffah",
+          "https://en.wikipedia.org/wiki/Al-Saffah"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Umar II",
+          "https://en.wikipedia.org/wiki/Umar_II"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Abd al-Rahman I",
+          "https://en.wikipedia.org/wiki/Abd_al-Rahman_I"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Córdoba",
+          "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Dome of the Rock",
+          "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+        ],
+        [
+          "Lesson 6",
+          "Wikipedia, Umayyad Mosque",
+          "https://en.wikipedia.org/wiki/Umayyad_Mosque"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Round city of Baghdad",
+          "https://en.wikipedia.org/wiki/Round_city_of_Baghdad"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, House of Wisdom",
+          "https://en.wikipedia.org/wiki/House_of_Wisdom"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, al-Khwarizmi",
+          "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Ibn al-Haytham",
+          "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, al-Zahrawi",
+          "https://en.wikipedia.org/wiki/Al-Zahrawi"
+        ],
+        [
+          "Lesson 7",
+          "Wikipedia, Fatima al-Fihri’s masjid",
+          "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Jerusalem, 1099",
+          "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Jerusalem, 1187",
+          "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Saladin",
+          "https://en.wikipedia.org/wiki/Saladin"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Baghdad, 1258",
+          "https://en.wikipedia.org/wiki/Siege_of_Baghdad"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Ain Jalut",
+          "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Berke",
+          "https://en.wikipedia.org/wiki/Berke"
+        ],
+        [
+          "Lesson 8",
+          "Wikipedia, Ghazan",
+          "https://en.wikipedia.org/wiki/Ghazan"
+        ],
+        [
+          "Lesson 9",
+          "Wikipedia, Islam in Indonesia",
+          "https://en.wikipedia.org/wiki/Islam_in_Indonesia"
+        ],
+        [
+          "Lesson 9",
+          "Wikipedia, Malik ul Salih",
+          "https://en.wikipedia.org/wiki/Malik_ul_Salih"
+        ],
+        [
+          "Lesson 9",
+          "Wikipedia, Samudera Pasai",
+          "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate"
+        ],
+        [
+          "Lesson 9",
+          "Wikipedia, Mansa Musa",
+          "https://en.wikipedia.org/wiki/Mansa_Musa"
+        ],
+        [
+          "Lesson 9",
+          "Wikipedia, the masjid in Timbuktu",
+          "https://en.wikipedia.org/wiki/Djinguereber_Mosque"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, Fall of Constantinople",
+          "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, Mehmed II",
+          "https://en.wikipedia.org/wiki/Mehmed_II"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, Süleymaniye",
+          "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, Ottoman Empire",
+          "https://en.wikipedia.org/wiki/Ottoman_Empire"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, the end of the caliphate, 1924",
+          "https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate"
+        ],
+        [
+          "Lesson 10",
+          "Wikipedia, 2 billion Muslims",
+          "https://en.wikipedia.org/wiki/Islam_by_country"
+        ]
       ]
     }
   ]

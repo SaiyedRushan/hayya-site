@@ -2893,6 +2893,4178 @@
      ]
     }
    ]
+  },
+  {
+   "id": "questions",
+   "title": "Answering questions about Islam",
+   "line": "What to say when people ask about God, hijab, jihad, shariah and more.",
+   "badge": {
+    "title": "Answers",
+    "line": "You finished all 10 lessons of “Answering questions about Islam”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "Questions about God",
+     "line": "Is He real, and why do people suffer?",
+     "picture": "telescope",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "What this course is for",
+       "lines": [
+        "The Daʿwah course is about how to talk to people. This one is about what to answer when they ask you something hard.",
+        "You don’t have to remember every word. For each question, try to keep one honest sentence and know where it comes from."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        52,
+        35
+       ],
+       "to": 36,
+       "title": "“How do you know God exists?”",
+       "note": "The ayah answers with questions. Did everything come from nothing? Did it make itself? If neither makes sense to you, then something made it that nobody had to make. You can ask a friend the same questions."
+      },
+      {
+       "kind": "sort",
+       "title": "“Am I free to choose?”",
+       "ask": "Is this something you choose, or something you don’t?",
+       "bins": [
+        "I choose it",
+        "I don’t choose it"
+       ],
+       "cards": [
+        {
+         "text": "The family I was born into",
+         "bin": 1,
+         "why": "Nobody will be asked why they were born where they were."
+        },
+        {
+         "text": "Telling the truth when it’s hard",
+         "bin": 0,
+         "why": "You could lie, so this is really yours."
+        },
+        {
+         "text": "The day I will die",
+         "bin": 1,
+         "why": "Only Allah knows it and decides it."
+        },
+        {
+         "text": "Whether I believe",
+         "bin": 0,
+         "why": "“Whoever wills - let him believe” (Al-Kahf 18:29)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "“If God already knows what I’ll do, then I have no choice.” What could you say?",
+       "choices": [
+        "“Knowing what you’ll do isn’t the same as making you do it.”",
+        "“God doesn’t know what you’ll choose. He only finds out once you’ve done it.”",
+        "“You’re right, so nothing is anybody’s fault.”"
+       ],
+       "notes": [
+        "Muslims believe that Allah knows everything, and that includes what hasn’t happened yet.",
+        "The Qur’an says that we choose, and that we’ll be asked about it."
+       ],
+       "why": "A teacher may know who won’t study. That isn’t why the student fails. The Qur’an says both things together: we choose, and nothing happens unless Allah wills it (At-Takwir 81:28-29). Nobody can explain all of how that works, and you can say so."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:2999",
+       "title": "“Why does God let people suffer?”",
+       "note": "Muslims believe that this life is a test and that it isn’t the end (Al-Mulk 67:2). So something good can come from pain, here or after we die, even when we can’t see it. That doesn’t make it hurt less."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        17,
+        15
+       ],
+       "title": "“Do all non-Muslims go to hell?”",
+       "note": "Read the last sentence again. The Qur’an and hadiths do warn people who hear the message and turn it down (Ali ʿImran 3:85, Sahih Muslim 153). But someone who never heard it is different. Al-Ghazali, a famous scholar, said that people who only heard lies about Islam are excused too. Others said that Allah will test them on the last day."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Chris",
+       "turns": [
+        {
+         "them": "My little cousin has cancer. If there is a God, why would He let that happen?",
+         "replies": [
+          {
+           "text": "I’m so sorry. We believe this life is a test and not the end, but I know that doesn’t take the pain away. How is your cousin?",
+           "good": true,
+           "note": "You gave a real answer in one sentence, and then you asked about the child."
+          },
+          {
+           "text": "I think things like this can be a punishment for something the family did, so maybe they should look at how they have been living.",
+           "note": "You can’t know that. The Prophet ﷺ cried when his own little son Ibrahim died (Sahih al-Bukhari 1303)."
+          },
+          {
+           "text": "Other children have it much worse, so try to be thankful.",
+           "note": "Someone else’s pain doesn’t make this one smaller."
+          }
+         ]
+        },
+        {
+         "them": "Thanks. Do you think I’m going to hell because I’m not Muslim?",
+         "replies": [
+          {
+           "text": "I can’t say that about anybody. I believe Islam is true and I’d love you to look at it. God will judge each of us fairly.",
+           "good": true,
+           "note": "It’s honest about what you believe, and it leaves the judging to Allah. “Allāh does not do injustice” (An-Nisa 4:40)."
+          },
+          {
+           "text": "Yes. Everybody who isn’t Muslim is going there.",
+           "note": "You don’t know what has really reached Chris, or how anybody’s life will end. Al-Isra 17:15 is more careful than this."
+          },
+          {
+           "text": "No, please don’t worry about it. I think every religion leads to the same place in the end, so it doesn’t really matter which one you follow.",
+           "note": "It sounds kind, but the Qur’an doesn’t say that (Ali ʿImran 3:85)."
+          }
+         ]
+        }
+       ],
+       "end": "I can live with that answer. My cousin starts treatment on Monday. I’ll say you asked."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“How do you know God exists?”",
+       "url": "https://www.youtube.com/watch?v=9Ur8MY3fRR4",
+       "title": "Hey, Does God Exist?",
+       "speaker": "Hamza Tzortzis",
+       "minutes": 5
+      },
+      {
+       "about": "“If God already knows what I’ll do, am I free to choose?”",
+       "url": "https://www.youtube.com/watch?v=RWfhyOHzfto",
+       "title": "If God Knows Everything, Do We Have Free Will?",
+       "speaker": "The Rational Muslim",
+       "minutes": 5
+      },
+      {
+       "about": "“Why does God let people suffer?”",
+       "url": "https://www.youtube.com/watch?v=NwyXsinRrF8",
+       "title": "English Lady Asks Muslim Why God Allows Human Suffering!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 12
+      },
+      {
+       "about": "“Do all non-Muslims go to hell?”",
+       "url": "https://www.youtube.com/watch?v=ZPQm3Yj29Ss",
+       "title": "Will Good Non Muslim Go To Hell? (Explained)",
+       "speaker": "Ask Visual Deen",
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Questions about the Qur’an",
+     "line": "Who wrote it, and has it been changed?",
+     "picture": "parchment",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Where does it come from?",
+       "lines": [
+        "Muslims believe that the Qur’an is the word of Allah. The angel Jibril brought it to the Prophet Muhammad ﷺ a little at a time, over about 23 years.",
+        "A person who doesn’t believe that will ask how you know. That’s a fair question."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        29,
+        48
+       ],
+       "title": "“Did Muhammad write it himself?”",
+       "note": "He couldn’t read or write, and the people around him knew it. The ayah says that if he could, they would have had a reason to doubt."
+      },
+      {
+       "kind": "flip",
+       "title": "Would you write this about yourself?",
+       "ask": "Here are three things the Qur’an does. Tap each one, and think about whether a man making up his own book would put it in.",
+       "cards": [
+        {
+         "front": "It corrects him",
+         "back": "He turned away from a blind man who had come to learn. The Qur’an told him that he was wrong to (ʿAbasa 80:1-10)."
+        },
+        {
+         "front": "It says what he can’t do",
+         "back": "He is told to say that he doesn’t know the unseen and isn’t an angel (Al-Anʿam 6:50)."
+        },
+        {
+         "front": "It hardly names him",
+         "back": "The name Muhammad comes 4 times. The name of Jesus, ʿIsa, comes 25 times."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "“How do you know it hasn’t changed?”",
+       "ask": "Tap what happened first, then what came next.",
+       "parts": [
+        {
+         "text": "The Companions learned it by heart and wrote it down",
+         "why": "They did this while the Prophet ﷺ was alive."
+        },
+        {
+         "text": "Abu Bakr had it collected in one place",
+         "why": "Many people who knew it by heart had been killed in a battle (Sahih al-Bukhari 4986)."
+        },
+        {
+         "text": "ʿUthman sent copies to the Muslim lands",
+         "why": "So that everybody would read the same text. He had the other copies burned (Sahih al-Bukhari 4987)."
+        },
+        {
+         "text": "People today still learn all of it by heart",
+         "why": "If a printed copy has a mistake in it, somebody notices."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Could you say this?",
+       "ask": "Some answers sound strong but aren’t true. Which of these would you say?",
+       "bins": [
+        "I can say this",
+        "Better not"
+       ],
+       "cards": [
+        {
+         "text": "“One of the oldest pages we have may be from the Prophet’s own lifetime.”",
+         "bin": 0,
+         "why": "It’s in Birmingham, in England. The skin it’s written on was dated to between 568 and 645. The test can’t date the ink, so “may be” is right."
+        },
+        {
+         "text": "“The Qur’an is a science book.”",
+         "bin": 1,
+         "why": "It calls itself “a guidance for those conscious of Allāh” (Al-Baqarah 2:2). It asks us to look at the sky and the earth and think, and that’s different."
+        },
+        {
+         "text": "“There’s nothing in science that Muslims argue about.”",
+         "bin": 1,
+         "why": "We do argue about evolution. Most scholars say that Allah created Adam directly, and Muslims have different views on the rest."
+        },
+        {
+         "text": "“It shares stories with the Bible because God sent books before it.”",
+         "bin": 0,
+         "why": "The Qur’an says that it confirms what came before it, and corrects it (Al-Ma’idah 5:48)."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Priya",
+       "turns": [
+        {
+         "them": "Half of it is in the Bible already. Didn’t he just copy it?",
+         "replies": [
+          {
+           "text": "We think they share stories because God sent both. He couldn’t read, and the Qur’an tells many of those stories differently.",
+           "good": true,
+           "note": "You explained the overlap instead of pretending there isn’t one."
+          },
+          {
+           "text": "He can’t have copied it. He lived in the desert and never met a Christian or a Jew in his life, so he couldn’t have heard any of those stories.",
+           "note": "There were Jews and Christians in Arabia. People in Makkah even said that a man was teaching him, and the Qur’an answers that (An-Nahl 16:103)."
+          },
+          {
+           "text": "Why would he copy a book that’s full of mistakes?",
+           "note": "That’s an insult, and it doesn’t answer her."
+          }
+         ]
+        },
+        {
+         "them": "OK. But how can you be sure nobody changed it later?",
+         "replies": [
+          {
+           "text": "Lots of people knew it by heart from the start, so a change would be noticed. And very old pages are very close to what we read today.",
+           "good": true,
+           "note": "Two reasons, and both can be checked."
+          },
+          {
+           "text": "Every old copy that anyone has ever found, anywhere in the world, matches ours in every single letter. Scientists have checked all of them.",
+           "note": "Some don’t. Under the writing on one very old copy from Sanaʿa is an older text, rubbed out, with some different words. Muslim scholars have always written about other readings. If you claim too much, she’ll stop trusting the rest."
+          },
+          {
+           "text": "Because the Qur’an says that it’s protected.",
+           "note": "It does say that (Al-Hijr 15:9). But she’s asking whether she can trust the book, so she needs something from outside it too."
+          }
+         ]
+        }
+       ],
+       "end": "I didn’t know people learned the whole thing. I’d like to hear somebody do it."
+      },
+      {
+       "kind": "ask",
+       "ask": "Priya still isn’t sure about the Qur’an. What could you offer her?",
+       "choices": [
+        "A translation, so that she can read it herself",
+        "A list of science facts that prove it",
+        "Nothing, until she believes in it"
+       ],
+       "notes": [
+        "If one of them turns out to be wrong, she’ll throw the rest away with it.",
+        "The Qur’an asks people to think about it before they believe."
+       ],
+       "why": "“Do they not reflect upon the Qur’ān?” (An-Nisa 4:82). It invites people to look for themselves."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“How do you know Muhammad was a prophet?”",
+       "url": "https://www.youtube.com/watch?v=JOwaMQoXaBQ",
+       "title": "Muslim Surprises Truth Seeker With Evidences Of Prophethood!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 24
+      },
+      {
+       "about": "“Did Muhammad write it himself?”",
+       "url": "https://www.youtube.com/watch?v=eXQKmKWHznE",
+       "title": "Did Muhammad Author The Quran?",
+       "speaker": "Dr. Shabir Ally",
+       "minutes": 12
+      },
+      {
+       "about": "“Was it copied from the Bible?”",
+       "url": "https://www.youtube.com/watch?v=5H5fG1hX9Ww",
+       "title": "Was the Qur’an copied from the Bible? A short and concise answer.",
+       "speaker": "Blogging Theology",
+       "minutes": 3
+      },
+      {
+       "about": "“How do you know it hasn’t changed?”",
+       "url": "https://www.youtube.com/watch?v=n281Zyywyn4",
+       "title": "How To Prove The Quran Has Been Preserved Accurately",
+       "speaker": "OnePath Network",
+       "minutes": 8
+      },
+      {
+       "about": "“Is the Qur’an a science book?”",
+       "url": "https://www.youtube.com/watch?v=d4u0MVqZgiU",
+       "title": "Does the Quran Encourage Science? A Universe Worth Looking At",
+       "speaker": "Pax Animi",
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Questions about the Prophet ﷺ",
+     "line": "His marriages, ʿAʾishah, and pictures",
+     "picture": "frame",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "These can hurt to hear",
+       "lines": [
+        "Muslims love the Prophet Muhammad ﷺ, so it’s hard to stay calm when someone says something bad about him.",
+        "Most people who ask have only read one side. Give them the other one, and don’t hide the parts that are difficult."
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:3445",
+       "title": "“Do Muslims worship Muhammad?”",
+       "note": "No, and he is the one who told us not to. “I am only a man like you” is what Allah told him to say (Al-Kahf 18:110)."
+      },
+      {
+       "kind": "match",
+       "title": "“Why did he marry more than once?”",
+       "ask": "Three of his wives had very different stories. You may have to guess. Tap a name, then what goes with it.",
+       "pairs": [
+        {
+         "a": "Khadijah",
+         "b": "His only wife for about 25 years",
+         "why": "He married the others after she died, when he was about 50."
+        },
+        {
+         "a": "Sawdah",
+         "b": "A widow",
+         "why": "Her husband had been one of the first Muslims."
+        },
+        {
+         "a": "Juwayriyah",
+         "b": "A hundred families were set free",
+         "why": "She was a prisoner of war. When he married her, people freed all of her relatives they were holding (Sunan Abi Dawud 3931)."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "“How old was ʿAʾishah?”",
+       "lines": [
+        "She says it herself: she was six when he married her, and nine when they began living as husband and wife (Sahih al-Bukhari 5133). Almost all scholars accept this. A few modern writers work out from other dates that she was in her late teens.",
+        "That is very young to us. In many places at that time, a girl was seen as a woman once she reached puberty, and early Muslim writers didn’t find the marriage strange.",
+        "She became one of the greatest teachers of Islam. More than 2,000 hadiths come from her."
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Leo",
+       "turns": [
+        {
+         "them": "Is it true that Muhammad married a child?",
+         "replies": [
+          {
+           "text": "The hadiths say ʿAʾishah was nine when they began living together. I know that’s hard to hear. People married much younger then.",
+           "good": true,
+           "note": "You told him what the source says before you explained it. Now he knows you won’t hide things."
+          },
+          {
+           "text": "No, that’s a lie. It was made up by people who hate Islam, and you won’t find it in any Muslim book. Don’t believe what you read online.",
+           "note": "It’s in Sahih al-Bukhari, in her own words. He can find it in a minute."
+          },
+          {
+           "text": "You can’t ask me that.",
+           "note": "He’ll think that nobody has an answer. If you aren’t ready, say you’ll come back to it."
+          }
+         ]
+        },
+        {
+         "them": "So would you be fine with that today?",
+         "replies": [
+          {
+           "text": "No. Life is very different now, and nine-year-olds today are children.",
+           "good": true,
+           "note": "You can say this and still love the Prophet ﷺ. Living in another time isn’t the same as doing wrong."
+          },
+          {
+           "text": "If it was fine then, it’s fine now.",
+           "note": "Growing up means something very different now. This answer could also put a child in danger."
+          },
+          {
+           "text": "Other people in history did much worse.",
+           "note": "That may be so, but he asked what you think."
+          }
+         ]
+        },
+        {
+         "them": "Fair enough. And why can’t anybody draw him?",
+         "replies": [
+          {
+           "text": "Mostly so that nobody ends up worshipping a picture of him. We don’t draw Jesus or Moses either.",
+           "good": true,
+           "note": "That’s the main reason scholars give. There are hadiths that warn against making pictures (Sahih al-Bukhari 427 and 5951)."
+          },
+          {
+           "text": "Because the Qur’an says it isn’t allowed.",
+           "note": "The Qur’an doesn’t mention it. The rule comes from hadiths about pictures."
+          },
+          {
+           "text": "No Muslim has ever drawn him.",
+           "note": "A few did, mostly in old Persian books. Most scholars say that it isn’t allowed."
+          }
+         ]
+        }
+       ],
+       "end": "Thanks for giving me a straight answer. Most people just get angry."
+      },
+      {
+       "kind": "sort",
+       "title": "True or not?",
+       "ask": "Choose an answer for each one.",
+       "bins": [
+        "True",
+        "Not true"
+       ],
+       "cards": [
+        {
+         "text": "Muslims pray to Muhammad ﷺ",
+         "bin": 1,
+         "why": "We pray to Allah alone."
+        },
+        {
+         "text": "Muslims don’t draw Jesus or Moses either",
+         "bin": 0,
+         "why": "They are prophets too, so the same rule goes for them."
+        },
+        {
+         "text": "He had several wives at once when he was young",
+         "bin": 1,
+         "why": "Khadijah was his only wife until she died, and he was about 50 by then."
+        },
+        {
+         "text": "ʿAʾishah taught hadiths to other people",
+         "bin": 0,
+         "why": "Men and women learned from her for many years after the Prophet ﷺ died."
+        }
+       ]
+      }
+     ],
+     "videos": [
+      {
+       "about": "“Do Muslims worship Muhammad?”",
+       "url": "https://www.youtube.com/watch?v=37gpDssb-sI",
+       "title": "Do Muslims Worship Muhammad?",
+       "speaker": "Dr. Shabir Ally",
+       "minutes": 3
+      },
+      {
+       "about": "“Why did he marry more than once?”",
+       "url": "https://www.youtube.com/watch?v=GRsFIN7yYVY",
+       "title": "Every Wife of Prophet Muhammad ﷺ Explained in 7 Minutes",
+       "speaker": "Brother Seium",
+       "minutes": 7
+      },
+      {
+       "about": "“How could he marry ʿAʾishah?”",
+       "url": "https://www.youtube.com/watch?v=9I8L0K0ckYw",
+       "title": "Are you troubled by Aisha’s (R) marriage?",
+       "speaker": "Yaqeen Institute",
+       "minutes": 4
+      },
+      {
+       "about": "“Why can’t anybody draw him?”",
+       "url": "https://www.youtube.com/watch?v=UdBsr4xMW5Q",
+       "title": "Why do Muslims freak out when people draw Muhammad",
+       "speaker": "Saad Tasleem",
+       "minutes": 2
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Questions about worship",
+     "line": "The Kaʿbah, five prayers, and no water",
+     "picture": "kaaba",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "What it looks like from outside",
+       "lines": [
+        "Think of someone who has never seen a Muslim pray. They see people bowing towards a black building, praying in a language they may not speak, and not even drinking water all day in Ramadan.",
+        "Of course they have questions. Most of the answers are short."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        106,
+        3
+       ],
+       "to": 4,
+       "title": "“Do Muslims worship the Kaʿbah?”",
+       "note": "The House is the Kaʿbah. We worship its Lord and not the building. We face it because Allah told us to (Al-Baqarah 2:144). Before that, the first Muslims in Madinah faced Jerusalem for over a year (Sahih al-Bukhari 40)."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:1597",
+       "title": "“And the Black Stone?”",
+       "note": "ʿUmar was one of the closest Companions, and he said this out loud next to the stone. We kiss it because the Prophet ﷺ did. Nobody asks it for anything."
+      },
+      {
+       "kind": "match",
+       "title": "Four short answers",
+       "ask": "Tap a question, then the answer that fits it.",
+       "pairs": [
+        {
+         "a": "Why pray five times a day?",
+         "b": "So that we keep remembering Allah",
+         "why": "“Establish prayer for My remembrance” (Ta-Ha 20:14). The Prophet ﷺ said it’s like washing in a river five times a day (Sahih al-Bukhari 528)."
+        },
+        {
+         "a": "Why pray in Arabic?",
+         "b": "So that we say the Qur’an’s own words",
+         "why": "You can stand next to someone from any country and pray together. When you make duʿā, outside the prayer for example, you can use your own language."
+        },
+        {
+         "a": "Why fast?",
+         "b": "To become more careful of Allah",
+         "why": "“That you may become righteous” (Al-Baqarah 2:183)."
+        },
+        {
+         "a": "Why face the Kaʿbah?",
+         "b": "So that everybody faces one place",
+         "why": "“Turn your faces [i.e., yourselves] toward it” (Al-Baqarah 2:144)."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "“Does everybody have to fast?”",
+       "ask": "It’s a day in Ramadan. Who fasts today, and who doesn’t have to?",
+       "bins": [
+        "Fasts today",
+        "Doesn’t have to"
+       ],
+       "cards": [
+        {
+         "text": "Someone who is ill",
+         "bin": 1,
+         "why": "They make up the day later, when they’re better (Al-Baqarah 2:185)."
+        },
+        {
+         "text": "A healthy adult at home",
+         "bin": 0,
+         "why": "From dawn until sunset."
+        },
+        {
+         "text": "Someone on a long journey",
+         "bin": 1,
+         "why": "They can make it up later too (Al-Baqarah 2:185)."
+        },
+        {
+         "text": "A healthy university student with a lot to do",
+         "bin": 0,
+         "why": "Being busy isn’t one of the reasons in the ayah."
+        },
+        {
+         "text": "Someone very old and weak",
+         "bin": 1,
+         "why": "They can feed a poor person for each day instead. That’s how scholars read Al-Baqarah 2:184."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Hannah",
+       "turns": [
+        {
+         "them": "Not even water? Isn’t that dangerous?",
+         "replies": [
+          {
+           "text": "Not from dawn until sunset. Then we eat and drink. If you’re ill, you don’t fast.",
+           "good": true,
+           "note": "She was worried about people’s health, and you answered that. “Allāh intends for you ease” (Al-Baqarah 2:185)."
+          },
+          {
+           "text": "No, science has proved that it’s good for everyone.",
+           "note": "It isn’t good for everyone. That’s why the Qur’an excuses people who are ill."
+          },
+          {
+           "text": "You get used to it after a few days.",
+           "note": "Maybe, but she asked if it’s safe."
+          }
+         ]
+        },
+        {
+         "them": "But what’s the point of being hungry?",
+         "replies": [
+          {
+           "text": "It’s for God. It teaches me to say no to myself. If I fast and still lie to people, I’ve missed the point.",
+           "good": true,
+           "note": "The Prophet ﷺ said that Allah doesn’t need someone to leave his food if he won’t leave lying (Sahih al-Bukhari 1903)."
+          },
+          {
+           "text": "It’s so that we know how poor people feel when they have nothing to eat. That’s the only reason we do it, and it makes us give more to charity.",
+           "note": "It can do that. But the reason the Qur’an gives is to become righteous, and poor people fast too."
+          },
+          {
+           "text": "There isn’t one. We just have to.",
+           "note": "We do have to, and the Qur’an also says why (Al-Baqarah 2:183)."
+          }
+         ]
+        }
+       ],
+       "end": "Can I come over when you eat at sunset? I want to see it."
+      },
+      {
+       "kind": "ask",
+       "ask": "“Surely God doesn’t need you to pray to Him.” What could you say?",
+       "choices": [
+        "“True. I’m the one who needs it.”",
+        "“He does, or He wouldn’t have asked us to.”",
+        "“I’ve never thought about it.”"
+       ],
+       "notes": [
+        "Allah doesn’t need anything from us.",
+        "You can say that. But this one has a short answer, and now you know it."
+       ],
+       "why": "“You are those in need of Allāh, while Allāh is the Free of need” (Fatir 35:15)."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“Do Muslims worship the Kaʿbah or the Black Stone?”",
+       "url": "https://www.youtube.com/watch?v=0L6bTixTAd4",
+       "title": "Does Islam Contain Pagan Teachings?",
+       "speaker": "The Muslim Lantern",
+       "minutes": 12
+      },
+      {
+       "about": "“Why do you pray five times a day?”",
+       "url": "https://www.youtube.com/watch?v=78zLKIByn70",
+       "title": "Why Do We Pray 5 Times A Day?",
+       "speaker": "AlMaghrib",
+       "minutes": 11
+      },
+      {
+       "about": "“Why do you pray in Arabic?”",
+       "url": "https://www.youtube.com/watch?v=ewpEzL-sJ0A",
+       "title": "Why Do Muslims Pray in Arabic? (The Answer Will Surprise You)",
+       "speaker": "The Whys In Islam",
+       "minutes": 1
+      },
+      {
+       "about": "“Why do you fast?”",
+       "url": "https://www.youtube.com/watch?v=Z9K-vPFJVTE",
+       "title": "Why Do Muslims Fast?",
+       "speaker": "Abdullah Oduro, Yaqeen Institute",
+       "minutes": 5
+      },
+      {
+       "about": "“Is it safe to fast? Does everybody have to?”",
+       "url": "https://www.youtube.com/watch?v=lM002dvT8xY",
+       "title": "Healthy Fasting During Ramadan: Who’s Not Suitable to Fast?",
+       "speaker": "A doctor at Raffles Hospital",
+       "minutes": 4
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "Questions about everyday life",
+     "line": "Pork, alcohol, halal meat, interest, handshakes",
+     "picture": "plate",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Lunch, work and the bank",
+       "lines": [
+        "These questions come up on normal days, often while someone is offering you something.",
+        "Sometimes the Qur’an gives the reason for a rule. Sometimes it only gives the rule. Tell people which one it is."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        5,
+        90
+       ],
+       "to": 91,
+       "title": "“Why don’t you drink?”",
+       "note": "Two reasons are here: it makes people hate each other, and it keeps them from remembering Allah. Another ayah says that wine has some benefit, and that the harm is greater (Al-Baqarah 2:219)."
+      },
+      {
+       "kind": "match",
+       "title": "Where does each rule come from?",
+       "ask": "Tap a rule, then the reason or the source that goes with it.",
+       "pairs": [
+        {
+         "a": "No pork",
+         "b": "The Qur’an calls it impure",
+         "why": "“For indeed, it is impure” (Al-Anʿam 6:145). It doesn’t say more than that."
+        },
+        {
+         "a": "No interest on loans",
+         "b": "So that nobody is wronged",
+         "why": "“You do no wrong, nor are you wronged” (Al-Baqarah 2:279)."
+        },
+        {
+         "a": "A sharp knife for slaughter",
+         "b": "So that the animal suffers less",
+         "why": "You’ll read this hadith next."
+        },
+        {
+         "a": "Not shaking hands with the other sex",
+         "b": "The Prophet ﷺ didn’t",
+         "why": "When women made him a promise, he took it in words and never touched their hands (Sahih Muslim 1866a)."
+        }
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:1955a",
+       "title": "“Is halal slaughter cruel?”",
+       "note": "The rule is to cause as little pain as you can. Some people say that an animal should be stunned first so that it feels nothing. Muslims disagree about that, and some halal meat is stunned. Not every slaughterhouse does what this hadith asks, and you can say that too."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        2,
+        280
+       ],
+       "title": "“What’s wrong with interest?”",
+       "note": "Interest makes a person who can’t pay owe even more. The Qur’an says to do the opposite: give them more time, or let them keep the money."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Tom",
+       "turns": [
+        {
+         "them": "Go on, have one bite of bacon. God won’t mind.",
+         "replies": [
+          {
+           "text": "No thanks! The Qur’an tells us not to eat pork, so I don’t. You enjoy it.",
+           "good": true,
+           "note": "It’s short and true, and he can go on eating his lunch."
+          },
+          {
+           "text": "Pigs are filthy. I don’t know how you can eat that.",
+           "note": "He didn’t ask what you think of his lunch."
+          },
+          {
+           "text": "I can’t, I’m allergic.",
+           "note": "It isn’t true. If he finds out, he’ll wonder why you hid it."
+          }
+         ]
+        },
+        {
+         "them": "How do you buy a house, then, if you can’t pay interest?",
+         "replies": [
+          {
+           "text": "It’s hard. Some people use an Islamic bank, which buys the house and sells or rents it to them. Some rent or save for years.",
+           "good": true,
+           "note": "You admitted that it’s hard, and told him what people really do."
+          },
+          {
+           "text": "It’s easy. No Muslim ever takes a normal mortgage. We all save up until we can pay for the whole house at once, however long it takes.",
+           "note": "Many do. Say what Islam teaches, and don’t speak for every Muslim."
+          },
+          {
+           "text": "All banks are run by thieves.",
+           "note": "Tom might work with some of them. And he still doesn’t know how you’d buy a house."
+          }
+         ]
+        },
+        {
+         "them": "One more. A friend of mine held out a hand to you, and you didn’t shake it.",
+         "replies": [
+          {
+           "text": "I’m sorry, I should have explained. Outside my family, I don’t shake hands with the other sex. It wasn’t about your friend.",
+           "good": true,
+           "note": "The embarrassing part was not knowing why. A hand on your heart and a smile helps next time."
+          },
+          {
+           "text": "People should know by now that Muslims don’t do that.",
+           "note": "Most people have never been told."
+          },
+          {
+           "text": "No Muslim is ever allowed to do that. All the scholars agree about it, and any Muslim who shakes hands is doing something wrong.",
+           "note": "Most scholars say not to. Some allow it in some cases, such as with an elderly person, and many Muslims do shake hands."
+          }
+         ]
+        }
+       ],
+       "end": "I’ll pass that on. Do you want some crisps? They’re only salted."
+      },
+      {
+       "kind": "ask",
+       "ask": "Someone asks why Islam has a rule, and you don’t know the reason. What’s the best thing to say?",
+       "choices": [
+        "“I don’t know why. I do it because I trust God.”",
+        "“It must be bad for your health.”",
+        "“There isn’t a reason for that one. It’s just a rule.”"
+       ],
+       "notes": [
+        "That’s a guess. If a doctor says it’s fine, your answer is gone.",
+        "You only know that you haven’t heard one."
+       ],
+       "why": "You can trust Allah without knowing every reason. Then look it up, because you’ll be asked again."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“Why don’t you eat pork?”",
+       "url": "https://www.youtube.com/watch?v=A4DvfPkUWfw",
+       "title": "Why Jews and Muslims Don’t Eat Pork (But Christians Do)",
+       "speaker": "Faiths Decoded",
+       "minutes": 6
+      },
+      {
+       "about": "“Why don’t you drink?”",
+       "url": "https://www.youtube.com/watch?v=47X7xQG1WPI",
+       "title": "Why don’t Muslims drink?",
+       "speaker": "Ustadh Rhyad",
+       "minutes": 7
+      },
+      {
+       "about": "“Is it cruel to kill animals for food?”",
+       "url": "https://www.youtube.com/watch?v=eR81CSQZ6GA",
+       "title": "Vegan Activist Questions A Muslim On Animal Cruelty In Islam!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 23
+      },
+      {
+       "about": "“What’s wrong with interest?”",
+       "url": "https://www.youtube.com/watch?v=g52EaMuQYTo",
+       "title": "Why Riba (Interest) Is Haram?",
+       "speaker": "Hamza Yusuf",
+       "minutes": 4
+      },
+      {
+       "about": "“How do you buy a house without interest?”",
+       "url": "https://www.youtube.com/watch?v=cC1GnV4Kytk",
+       "title": "How Do Islamic Banks Make Money Without Charging Interest?",
+       "speaker": "Project IUoC",
+       "minutes": 12
+      },
+      {
+       "about": "“Why don’t you shake hands?”",
+       "url": "https://www.youtube.com/watch?v=J8raiuxWPiU",
+       "title": "Why Don’t Muslims Shake Hands with Opposite Gender?",
+       "speaker": "HAQ Network",
+       "minutes": 4
+      },
+      {
+       "about": "“What do I say when somebody holds out their hand?”",
+       "url": "https://www.youtube.com/watch?v=wZRMF1lqg58",
+       "title": "How to Avoid Shaking Hands w/ Woman",
+       "speaker": "Student of Knowledge Program",
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "Questions about women",
+     "line": "Hijab, marriage, inheritance, and one hard ayah",
+     "picture": "scarf",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You want the same thing",
+       "lines": [
+        "People who ask these questions usually want women to be treated fairly. So do you, and you can begin by saying that.",
+        "Some Muslims do treat women badly, and some say that Islam told them to. You don’t have to defend them."
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:5138",
+       "title": "“Are forced marriages part of Islam?”",
+       "note": "“Matron” means that she had been married before. She said no, and the Prophet ﷺ cancelled it. He also said that a woman who has never been married has to be asked (Sahih al-Bukhari 5136). Some scholars in the past still let a father decide for her, and others said he can’t."
+      },
+      {
+       "kind": "flip",
+       "title": "Four short answers",
+       "ask": "Try to answer each question yourself, then tap it.",
+       "cards": [
+        {
+         "front": "Why hijab?",
+         "back": "Allah asks for it (An-Nur 24:31). The ayah before it tells men to lower their eyes and be modest (24:30). The four madhabs all say that a woman covers her hair."
+        },
+        {
+         "front": "Is it forced?",
+         "back": "Some families force it, and so do a few governments, such as Iran’s. Others ban it. It’s meant to be worship, and that has to come from her."
+        },
+        {
+         "front": "Are honour killings allowed?",
+         "back": "No. They are murder (Al-Isra 17:33). They happen among people of other religions too."
+        },
+        {
+         "front": "Why can a man have four wives?",
+         "back": "The Qur’an set a limit of four, and only for a man who treats them equally. If he’s afraid he can’t, then one (An-Nisa 4:3)."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "“Why does a woman inherit half?”",
+       "ask": "Someone has died and left money behind. Who gets more?",
+       "bins": [
+        "The man gets more",
+        "Both get the same"
+       ],
+       "cards": [
+        {
+         "text": "Their son and their daughter",
+         "bin": 0,
+         "why": "He gets twice as much (An-Nisa 4:11). Scholars explain that he has to pay for his wife and children, and that her money is hers to keep."
+        },
+        {
+         "text": "Their mother and father, when they also left a son",
+         "bin": 1,
+         "why": "“To each one of them is a sixth” (An-Nisa 4:11)."
+        },
+        {
+         "text": "A husband, compared with a wife",
+         "bin": 0,
+         "why": "With children, a husband gets a quarter and a wife gets an eighth (An-Nisa 4:12)."
+        },
+        {
+         "text": "One brother and one sister from the same mother only",
+         "bin": 1,
+         "why": "“For each one of them is a sixth” (An-Nisa 4:12), if there are no parents or children. So it’s often less for a woman, but not always."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        4,
+        34
+       ],
+       "title": "“Does the Qur’an say to hit women?”",
+       "note": "The word is there, so don’t say that it isn’t. Scholars who allow it say that it comes last, that it must not hurt or leave a mark, and that it’s better not to. ʿAta’, one of the earliest scholars of Makkah, said that a man doesn’t hit his wife. The old scholars all spoke against beating that injures her, and judges punished it."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:2328a",
+       "title": "What did the Prophet ﷺ do?",
+       "note": "He never hit a woman. When wives came to complain about husbands who hit them, he said that those men are “not the best among you” (Sunan Abi Dawud 2146). If you or someone you know is being hurt at home, that isn’t a question to debate. Tell someone you trust, and get to a safe place."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Grace",
+       "turns": [
+        {
+         "them": "Do Muslim women have to wear a headscarf?",
+         "replies": [
+          {
+           "text": "We believe that God asks for it, yes. She does it for Him, so nobody should force her.",
+           "good": true,
+           "note": "Both parts are true, and Grace needs to hear both."
+          },
+          {
+           "text": "No, that’s only culture. Some countries have that tradition, but it isn’t in the Qur’an and it has nothing to do with Islam.",
+           "note": "It is in the Qur’an (An-Nur 24:31), and nearly all scholars say that it’s required. She may have read that already."
+          },
+          {
+           "text": "Yes, or her family will be ashamed of her.",
+           "note": "That happens in some families. It isn’t the reason in the Qur’an."
+          }
+         ]
+        },
+        {
+         "them": "And I read that Islam lets a man beat his wife.",
+         "replies": [
+          {
+           "text": "There’s an ayah that some men use like that. But the Prophet ﷺ never hit a woman, and he spoke against men who did. Abuse is wrong.",
+           "good": true,
+           "note": "You didn’t hide the ayah, and you showed her how he lived."
+          },
+          {
+           "text": "That isn’t in the Qur’an at all.",
+           "note": "She can look up An-Nisa 4:34 on her phone."
+          },
+          {
+           "text": "It’s only allowed lightly, and only after he has tried talking to her first. So when you see the whole rule, it isn’t really a problem at all.",
+           "note": "All she hears is that hitting is fine. A woman who is being hurt may hear it too."
+          }
+         ]
+        }
+       ],
+       "end": "I didn’t know that about him. Thank you for not getting defensive."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“Is hijab really in the Qur’an?”",
+       "url": "https://www.youtube.com/watch?v=BzefH8uharg",
+       "title": "Non-Hijabi Woman Confronts Muslim On The Hijab Not Being In The Quran!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 17
+      },
+      {
+       "about": "“Does somebody make you wear hijab?”",
+       "url": "https://www.youtube.com/watch?v=1rPu-PuocVU",
+       "title": "Are Muslim Women Forced to Wear Hijab?",
+       "speaker": "Muslim women in Texas, on Context Corner",
+       "minutes": 6
+      },
+      {
+       "about": "“Are forced marriages part of Islam?”",
+       "url": "https://www.youtube.com/watch?v=jxCNoCSOe6k",
+       "title": "Never Force Someone into a Marriage",
+       "speaker": "Mufti Menk",
+       "minutes": 1
+      },
+      {
+       "about": "“Are honour killings allowed?”",
+       "url": "https://www.youtube.com/watch?v=Jn5ke6TUzHE",
+       "title": "Are Honor Killings an Islamic Phenomenon?",
+       "speaker": "Yaqeen Institute",
+       "minutes": 4
+      },
+      {
+       "about": "“Why can a man have four wives?”",
+       "url": "https://www.youtube.com/watch?v=W43s5l4eKag",
+       "title": "Atheist Questions A Muslim On The Number Of Wives Allowed In Islam!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 22
+      },
+      {
+       "about": "“Why does a woman inherit half?”",
+       "url": "https://www.youtube.com/watch?v=ELJqWE0MYdA",
+       "title": "A Muslim Woman Inherits Half of a Muslim Man: Is This Unjust?",
+       "speaker": "Ayden Zayn",
+       "minutes": 2
+      },
+      {
+       "about": "“Does the Qur’an say to hit women?”",
+       "url": "https://www.youtube.com/watch?v=LwoMhQ0EKIo",
+       "title": "Does Islam Permit a Man to Hit His Wife? Quran 4:34 Explained",
+       "speaker": "Dr. Tesneem Alkiek, Yaqeen Institute",
+       "minutes": 56
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "Questions about war and violence",
+     "line": "Jihad, one famous ayah, and terrorism",
+     "picture": "sheath",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "When it’s on the news",
+       "lines": [
+        "When someone attacks people and says it was for Islam, your friends may ask you about it. You didn’t do it, and you don’t have to apologise for it.",
+        "But you can tell them clearly what Islam teaches."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        25,
+        52
+       ],
+       "title": "“What does jihad mean?”",
+       "note": "Jihad means to try as hard as you can. In this ayah the “great striving” is done with the Qur’an, not with a weapon. The word is also used for fighting in a war, and that has rules. Don’t tell people that it never means war."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        2,
+        190
+       ],
+       "to": 193,
+       "title": "“Kill them wherever you find them”",
+       "note": "People usually quote one line from the middle of this. Look at the lines around it. Who is being fought? People who are fighting you. When does it stop? When they stop."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:3015",
+       "title": "“What does Islam say about terrorism?”",
+       "note": "Even in a real war, women and children can’t be killed. A person who bombs a street or a train is doing what the Prophet ﷺ forbade."
+      },
+      {
+       "kind": "sort",
+       "title": "“Did Islam spread by the sword?”",
+       "ask": "Part of this is true. Choose an answer for each one.",
+       "bins": [
+        "True",
+        "Not true"
+       ],
+       "cards": [
+        {
+         "text": "Muslim armies conquered many lands",
+         "bin": 0,
+         "why": "They did, as other empires did. You can say so."
+        },
+        {
+         "text": "Everybody there became Muslim straight away",
+         "bin": 1,
+         "why": "It took centuries. In Egypt, Muslims may not have been most of the people until around the 1300s."
+        },
+        {
+         "text": "Indonesia became Muslim because an army conquered it",
+         "bin": 1,
+         "why": "Islam came there mostly with traders and teachers. It now has more Muslims than any other country."
+        },
+        {
+         "text": "The Qur’an says that faith can’t be forced",
+         "bin": 0,
+         "why": "“There shall be no compulsion in [acceptance of] the religion” (Al-Baqarah 2:256)."
+        },
+        {
+         "text": "No Muslim ruler ever forced people to convert",
+         "bin": 1,
+         "why": "Some did, such as the first Almohad ruler in Morocco. It went against that ayah."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Answer it in four steps",
+       "ask": "Someone shows you “kill them wherever you find them” on their phone. Tap what you would say first, then next.",
+       "parts": [
+        {
+         "text": "“Yes, those words are in the Qur’an.”",
+         "why": "You start by agreeing about what is there (Al-Baqarah 2:191)."
+        },
+        {
+         "text": "“Read the line before it.”",
+         "why": "“Fight in the way of Allāh those who fight against you but do not transgress” (Al-Baqarah 2:190)."
+        },
+        {
+         "text": "“Now read the line after it.”",
+         "why": "“And if they cease, then indeed, Allāh is Forgiving and Merciful” (Al-Baqarah 2:192)."
+        },
+        {
+         "text": "“What do you think it’s saying now?”",
+         "why": "They’ve read it for themselves, so let them answer."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Ben",
+       "turns": [
+        {
+         "them": "There was another attack on the news. Is that what your religion teaches?",
+         "replies": [
+          {
+           "text": "No. The Qur’an says that killing one innocent person is like killing everybody. It makes me sick too.",
+           "good": true,
+           "note": "It’s clear, and it has a source: “it is as if he had slain mankind entirely” (Al-Ma’idah 5:32)."
+          },
+          {
+           "text": "The people who did it can’t be Muslims. A real Muslim would never do that, so it has nothing to do with us at all.",
+           "note": "They say that they are, so Ben won’t find that convincing. It’s stronger to say that Islam forbids what they did."
+          },
+          {
+           "text": "What about all the wars your country started?",
+           "note": "It may be a fair question on another day. Right now it sounds as if you don’t want to answer."
+          }
+         ]
+        },
+        {
+         "them": "But they say that they’re doing jihad.",
+         "replies": [
+          {
+           "text": "They do use that word. But Muslim scholars from all over the world wrote to ISIS to say that what they do is forbidden.",
+           "good": true,
+           "note": "More than 120 scholars signed that open letter in 2014. It says that killing innocent people is forbidden in Islam."
+          },
+          {
+           "text": "They’ve got the word wrong. Jihad only means trying to be a better person, and it has never had anything to do with war or fighting.",
+           "note": "It does mean that, but it can mean war too. If he looks it up, he’ll think you tried to trick him."
+          },
+          {
+           "text": "I don’t follow the news.",
+           "note": "He’s asking what your religion says, and you know that part."
+          }
+         ]
+        }
+       ],
+       "end": "OK. I wish they’d put that letter on the news."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“What does jihad mean?”",
+       "url": "https://www.youtube.com/watch?v=xIbcdyCO87s",
+       "title": "What is Jihad? Answering The Misconceptions",
+       "speaker": "Imam Tom Facchine",
+       "minutes": 2
+      },
+      {
+       "about": "“Kill them wherever you find them”",
+       "url": "https://www.youtube.com/watch?v=WTkSoRk52JM",
+       "title": "Is Islam a Religion of Violence?",
+       "speaker": "Yaqeen Institute",
+       "minutes": 7
+      },
+      {
+       "about": "“Did Islam spread by the sword?”",
+       "url": "https://www.youtube.com/watch?v=iwofRK0QSUA",
+       "title": "Did Islam Spread by the Sword?",
+       "speaker": "Yaqeen Institute",
+       "minutes": 4
+      },
+      {
+       "about": "“What does Islam say about terrorism?”",
+       "url": "https://www.youtube.com/watch?v=ahDsRMrRDxQ",
+       "title": "Jake @rattlesnaketv Questions Muslim On Terrorism!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 11
+      },
+      {
+       "about": "“Why don’t Muslims speak out against terrorism?”",
+       "url": "https://www.youtube.com/watch?v=6q6tSq_YdQI",
+       "title": "Why Don’t Muslims Condemn Terrorism?",
+       "speaker": "William Vendley, a Catholic scholar",
+       "minutes": 8
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Questions about Islamic law",
+     "line": "Shariah, punishments, leaving Islam, slavery",
+     "picture": "spring",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "“What is shariah?”",
+       "lines": [
+        "The word comes from a path that leads to water. For Muslims it’s the way of living that Allah has shown us.",
+        "Most of it is about things like prayer, food, charity, marriage and honest business. In a typical book of Islamic law, less than 2 percent is about the harsh punishments that people ask you about."
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Is it part of shariah?",
+       "ask": "Choose an answer for each one.",
+       "bins": [
+        "Part of it",
+        "Not part of it"
+       ],
+       "cards": [
+        {
+         "text": "Praying Fajr",
+         "bin": 0,
+         "why": "If you prayed this morning, you were following shariah."
+        },
+        {
+         "text": "Making your neighbour become Muslim",
+         "bin": 1,
+         "why": "“There shall be no compulsion in [acceptance of] the religion” (Al-Baqarah 2:256)."
+        },
+        {
+         "text": "Paying a worker what you owe them",
+         "bin": 0,
+         "why": "Allah says that He will be against anyone who doesn’t (Sahih al-Bukhari 2227)."
+        },
+        {
+         "text": "Punishing a thief yourself",
+         "bin": 1,
+         "why": "Punishments were for a court to decide, never for people in the street."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        5,
+        38
+       ],
+       "to": 39,
+       "title": "“Don’t you cut off people’s hands?”",
+       "note": "It’s in the Qur’an and it’s severe, so don’t deny it. A court had to prove it, the thing stolen had to be worth enough (Sahih al-Bukhari 6789), and any real doubt stopped it. ʿUmar said that it isn’t done in a year of famine. Historians say that it was very rare. A few countries still do it today, and most Muslim countries don’t."
+      },
+      {
+       "kind": "say",
+       "title": "“What about people who leave Islam?”",
+       "lines": [
+        "For most of history, scholars said that it was a crime, and most of them said that the punishment was death. They used a hadith for this (Sahih al-Bukhari 6922).",
+        "Others point out that the Qur’an speaks about leaving Islam and doesn’t tell anyone to punish it (An-Nisa 4:137), and that a man who asked the Prophet ﷺ to cancel his promise of Islam left Madinah and wasn’t punished (Sahih al-Bukhari 7209). Some modern scholars, such as Mahmud Shaltut of al-Azhar, say that the old rule was there to protect the state, and that Islam doesn’t punish disbelief with death.",
+        "So Muslims disagree. What nobody may do is hurt a person for it themselves."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        90,
+        11
+       ],
+       "to": 13,
+       "title": "“Why did Islam allow slavery?”",
+       "note": "There were slaves almost everywhere then. The Qur’an didn’t ban it. It made freeing people one of the best things you can do, a way to make up for a sin (An-Nisa 4:92), and something zakah pays for (At-Tawbah 9:60). Muslims still bought and sold people for many centuries, and there’s no excuse for that cruelty. Every Muslim country has banned it now, and scholars agree that it’s forbidden."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Nina",
+       "turns": [
+        {
+         "them": "Do Muslims want shariah law for everyone in this country?",
+         "replies": [
+          {
+           "text": "I follow it when I pray and fast. I don’t want to force it on you, and the Qur’an says that faith can’t be forced.",
+           "good": true,
+           "note": "Muslims don’t all want the same thing. In a big Pew survey, most of the Muslims who wanted shariah to be the law said that it shouldn’t be for non-Muslims."
+          },
+          {
+           "text": "No, not at all. Shariah is something that extremists made up. Normal Muslims like me don’t follow it and don’t want it anywhere.",
+           "note": "You follow it every time you pray. Now she’ll think that word only means something bad."
+          },
+          {
+           "text": "Yes, and one day everybody will have to follow it.",
+           "note": "You’d be scaring her with something that Al-Baqarah 2:256 doesn’t allow."
+          }
+         ]
+        },
+        {
+         "them": "What if you stopped being Muslim? Would somebody kill you?",
+         "replies": [
+          {
+           "text": "Nobody has the right to do that. Many scholars in the past did say that it should be punished by death, and Muslims disagree about it now.",
+           "good": true,
+           "note": "She may have read about this already. Now she has heard it from you, with the whole picture."
+          },
+          {
+           "text": "No, of course not. Islam has never said anything like that. No scholar has ever believed it, and it was invented to make us look bad.",
+           "note": "All the old schools of law treated it as a crime. She’ll find that in any book about it."
+          },
+          {
+           "text": "I’d deserve it if I did.",
+           "note": "Imagine a new Muslim hearing this, or someone who is having doubts. They would never tell you."
+          }
+         ]
+        },
+        {
+         "them": "And slavery? Your book allows it.",
+         "replies": [
+          {
+           "text": "It did allow it, and it pushed people to free slaves. Muslims took much too long to end it. Now it’s banned everywhere.",
+           "good": true,
+           "note": "You said what is good and what is hard to defend. She’ll believe both."
+          },
+          {
+           "text": "It wasn’t like the slavery you’re thinking of. Muslims treated their slaves like family and fed them well, so there was nothing wrong with it.",
+           "note": "The Prophet ﷺ did say to feed and dress them as you do yourself (Sahih al-Bukhari 30). Many owners didn’t, and a slave still wasn’t free."
+          },
+          {
+           "text": "Christians had slaves too, you know.",
+           "note": "They did. But she asked about Islam, and this only changes the subject."
+          }
+         ]
+        }
+       ],
+       "end": "You’re the first person who hasn’t told me that it’s all fine or all terrible."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“What is shariah?”",
+       "url": "https://www.youtube.com/watch?v=shhiYMibHjo",
+       "title": "What Is Sharia?",
+       "speaker": "Andrew March, who isn’t Muslim",
+       "minutes": 6
+      },
+      {
+       "about": "“Would shariah be forced on people who aren’t Muslim?”",
+       "url": "https://www.youtube.com/watch?v=MzBsEJVF3ZI",
+       "title": "Are Islamic laws (Sharia) enforced upon Non Muslims living in a Muslim Country?",
+       "speaker": "Uthman Ibn Farooq",
+       "minutes": 4
+      },
+      {
+       "about": "“Don’t you cut off people’s hands?”",
+       "url": "https://www.youtube.com/watch?v=meJ_39UUsvo",
+       "title": "Is Shari’ah the Most Barbaric Form of Law?",
+       "speaker": "Yaqeen Institute",
+       "minutes": 9
+      },
+      {
+       "about": "“What about people who leave Islam?”",
+       "url": "https://www.youtube.com/watch?v=Wp9K3qlcE4I",
+       "title": "Punishment For Apostasy in Islamic Law",
+       "speaker": "Dr. Jonathan Brown",
+       "minutes": 5
+      },
+      {
+       "about": "“Why did Islam allow slavery?”",
+       "url": "https://www.youtube.com/watch?v=7nZCQjIR-78",
+       "title": "What Does Islam Say About Slavery?",
+       "speaker": "Hamza Yusuf",
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "title": "Questions about other people",
+     "line": "Jews, Christians, gay people, and other Muslims",
+     "picture": "street",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "What Islam says, and what Muslims do",
+       "lines": [
+        "Some of these questions are about what Islam teaches. Others are about what a Muslim did.",
+        "They aren’t always the same thing, so work out which one you’re being asked."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        60,
+        8
+       ],
+       "title": "“Do you hate Jews and Christians?”",
+       "note": "This is a good ayah to remember. A Muslim man can even marry a Jewish or Christian woman (Al-Ma’idah 5:5). You may be shown another ayah, which says not to take them as allies (Al-Ma’idah 5:51). Read it together with this one and the one after it (60:9), which says who is meant: people who fight you for your religion and drive you out of your homes."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:1312",
+       "title": "He stood up for a funeral",
+       "note": "The person who had died was Jewish, and the Prophet ﷺ still stood up. Years later, two Companions did the same for someone who wasn’t Muslim, and this is the reason they gave."
+      },
+      {
+       "kind": "say",
+       "title": "“What does Islam say about gay people?”",
+       "lines": [
+        "Islam teaches that sex belongs in a marriage between a man and a woman. The Qur’an speaks against sex between men in the story of Lut (Al-Aʿraf 7:80-81), and scholars have agreed for centuries that gay sex isn’t allowed. A small number of Muslims today read it differently.",
+        "Feelings are something else. In 2023, many scholars in North America signed a statement which says that nobody is sinful for what they feel, only for what they choose to do.",
+        "It’s never a reason to insult or hurt anyone. “We have certainly honored the children of Adam” (Al-Isra 17:70), and that means everybody."
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "“Are most Muslims Arab?”",
+       "ask": "These countries all have mostly Muslim people. Are the people there mostly Arab?",
+       "bins": [
+        "Mostly Arab",
+        "Mostly not Arab"
+       ],
+       "cards": [
+        {
+         "text": "Indonesia",
+         "bin": 1,
+         "why": "It has about 240 million Muslims, more than any other country."
+        },
+        {
+         "text": "Egypt",
+         "bin": 0,
+         "why": "It’s the Arab country with the most people."
+        },
+        {
+         "text": "Iran",
+         "bin": 1,
+         "why": "Most people there are Persian and speak Farsi."
+        },
+        {
+         "text": "Pakistan",
+         "bin": 1,
+         "why": "It has almost as many Muslims as Indonesia."
+        },
+        {
+         "text": "Saudi Arabia",
+         "bin": 0,
+         "why": "Makkah and Madinah are there. But only about one in five Muslims lives in the Middle East and North Africa."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Kate",
+       "turns": [
+        {
+         "them": "My brother is gay. What would you say to him if you met him?",
+         "replies": [
+          {
+           "text": "I’d say hello and be kind to him, like anyone else. My religion says that sex is only for a husband and wife, and I won’t hide that if he asks.",
+           "good": true,
+           "note": "Kate can tell that her brother would be safe with you, and you didn’t change what Islam says."
+          },
+          {
+           "text": "I’d tell him that he’s going to hell.",
+           "note": "You can’t know how anybody’s life will end, and he hasn’t even said hello yet."
+          },
+          {
+           "text": "I’d tell him that Islam has no problem with it at all. People only think it does because of culture, and the Qur’an never mentions it. He can do whatever he likes.",
+           "note": "You want to be kind, but it isn’t true, and the Qur’an does mention it. You can be kind without saying this."
+          }
+         ]
+        },
+        {
+         "them": "My neighbour is Muslim, and he drinks. So is it allowed or not?",
+         "replies": [
+          {
+           "text": "It isn’t allowed. But we all do things that we shouldn’t, and he can always turn back to God.",
+           "good": true,
+           "note": "“Do not despair of the mercy of Allāh” (Az-Zumar 39:53). That’s for him, and for you."
+          },
+          {
+           "text": "It isn’t allowed, so he isn’t a real Muslim. You can’t drink and still call yourself one.",
+           "note": "A man in Madinah kept getting drunk, and people cursed him. The Prophet ﷺ told them to stop, because that man loved Allah and His Messenger (Sahih al-Bukhari 6780)."
+          },
+          {
+           "text": "If he does it, it must be fine.",
+           "note": "What one Muslim does doesn’t change what the Qur’an says."
+          }
+         ]
+        }
+       ],
+       "end": "That makes sense. I don’t do everything my church says either."
+      },
+      {
+       "kind": "ask",
+       "ask": "A Muslim on the news stole money from old people. A friend says, “So much for Islam.” What could you say?",
+       "choices": [
+        "“Islam forbids that. He did it anyway.”",
+        "“He probably had a good reason.”",
+        "“The news always lies about us.”"
+       ],
+       "notes": [
+        "You don’t know that, and it sounds as if you’re on his side because he’s Muslim.",
+        "Sometimes the news is unfair. But this may well have happened, and you’d be calling it a lie."
+       ],
+       "why": "You can be hard on what he did and still explain what Islam teaches. The two don’t match, and that’s your answer."
+      }
+     ],
+     "videos": [
+      {
+       "about": "“Do you hate people of other religions?”",
+       "url": "https://www.youtube.com/watch?v=htLhRe08bWw",
+       "title": "Prophet Muhammad’s (ﷺ) Treatment of Non Muslims",
+       "speaker": "Mufti Menk",
+       "minutes": 9
+      },
+      {
+       "about": "“What does Islam say about gay people?”",
+       "url": "https://www.youtube.com/watch?v=WDbiV4VqEug",
+       "title": "The LGBTQ Question: What Does Islam Say?",
+       "speaker": "Dr. Omar Suleiman",
+       "minutes": 2
+      },
+      {
+       "about": "“Are most Muslims Arab?”",
+       "url": "https://www.youtube.com/watch?v=IlR3k3c2xE8",
+       "title": "Which Country Has the Most Muslims? Every Region, Ranked",
+       "speaker": "ilmwell",
+       "minutes": 10
+      },
+      {
+       "about": "“Why do Muslims do things that Islam forbids?”",
+       "url": "https://www.youtube.com/watch?v=7UnU90UQJr4",
+       "title": "Don’t judge Islam by the actions of Muslims",
+       "speaker": "Muhammad Tim Humble",
+       "minutes": 12
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "Open day at the masjid",
+     "line": "Use everything you learned, then get your badge",
+     "picture": "openday",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The neighbours are coming",
+       "lines": [
+        "Your masjid has opened its doors for the day. There’s tea and cake, and a sign that says “Ask us anything”.",
+        "You’re standing next to the cake when a woman called Rosa walks up to you. She has brought her son Luca, who is 16."
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Rosa has some questions",
+       "who": "Rosa",
+       "turns": [
+        {
+         "them": "It’s beautiful in here. When you pray, are you praying to that black cube in the picture?",
+         "replies": [
+          {
+           "text": "No, we pray to God. We only face that way, so that Muslims everywhere face the same place.",
+           "good": true,
+           "note": "Short, and it’s all she needed (lesson 4)."
+          },
+          {
+           "text": "Yes, in a way. It’s the holiest thing we have, so that’s what we’re praying to when we bow down.",
+           "note": "It is a holy place. But we worship its Lord and never the building (lesson 4)."
+          },
+          {
+           "text": "That’s a strange thing to ask in a masjid.",
+           "note": "The sign says “Ask us anything”."
+          }
+         ]
+        },
+        {
+         "them": "And Muhammad wrote your book, is that right?",
+         "replies": [
+          {
+           "text": "We believe the words are from God. He couldn’t read or write, so he recited it and other people wrote it down.",
+           "good": true,
+           "note": "You told her what we believe, and gave her one reason to think about (lesson 2)."
+          },
+          {
+           "text": "Yes, he was a very good writer.",
+           "note": "He couldn’t read or write. Al-ʿAnkabut 29:48 says so (lesson 2)."
+          },
+          {
+           "text": "No. Scientists have looked at it and proved that no human being could ever have written it, so it has to be from God.",
+           "note": "Science hasn’t. If she asks how, you’ll have nothing to show her (lesson 2)."
+          }
+         ]
+        },
+        {
+         "them": "I read that he had a very young wife. Was that true?",
+         "replies": [
+          {
+           "text": "Yes. The hadiths say that ʿAʾishah was nine. It was a very different time. She grew up to teach thousands of hadiths.",
+           "good": true,
+           "note": "You said the hard part first, and then who she became (lesson 3)."
+          },
+          {
+           "text": "No, somebody made that up on the internet to make him look bad. All of his wives were grown women, and most of them were older than him.",
+           "note": "It’s in Sahih al-Bukhari (lesson 3)."
+          },
+          {
+           "text": "Please don’t talk about him like that.",
+           "note": "She asked politely. She may think that you have something to hide (lesson 3)."
+          }
+         ]
+        },
+        {
+         "them": "Do the women here have to cover their hair? Does somebody make them?",
+         "replies": [
+          {
+           "text": "We believe God asks women to. Nobody should be made to do it. You could ask one of them why she does.",
+           "good": true,
+           "note": "Nobody can answer this better than a woman who wears it (lesson 6)."
+          },
+          {
+           "text": "No, it’s only fashion.",
+           "note": "It’s in the Qur’an, and most women who wear it would tell you that it’s worship (lesson 6)."
+          },
+          {
+           "text": "Yes, their husbands decide that for them.",
+           "note": "It’s for Allah, not for a husband (lesson 6)."
+          }
+         ]
+        },
+        {
+         "them": "My husband died last year. He wasn’t a Muslim. What do you think has happened to him?",
+         "replies": [
+          {
+           "text": "I’m so sorry. Only God knows that, and He is never unfair to anyone. What was he like?",
+           "good": true,
+           "note": "You didn’t promise what you can’t know, and you let her talk about him (lesson 1)."
+          },
+          {
+           "text": "He’s in Paradise now, I’m sure of it.",
+           "note": "It’s meant kindly. But you can’t be sure of that about anybody (lesson 1)."
+          },
+          {
+           "text": "I’m sorry, but I’m afraid it’s too late for him now. That’s why it’s so important for you to think about Islam.",
+           "note": "You don’t know what reached him, or how he died. And she is still grieving (lesson 1)."
+          }
+         ]
+        }
+       ],
+       "end": "He was funny. He would have asked you for the cake recipe. Thank you. Luca, come and ask yours."
+      },
+      {
+       "kind": "chat",
+       "title": "Now it’s Luca’s turn",
+       "who": "Luca",
+       "turns": [
+        {
+         "them": "So when does the jihad start?",
+         "replies": [
+          {
+           "text": "Mine started when I got out of bed for Fajr. It means trying your hardest. It can mean war too, and that has strict rules.",
+           "good": true,
+           "note": "He was joking, and he still got the whole answer (lesson 7)."
+          },
+          {
+           "text": "That isn’t funny. You should leave.",
+           "note": "He’s 16 and he’s testing you. Now he knows how to make you angry (lesson 7)."
+          },
+          {
+           "text": "It has nothing to do with fighting, ever.",
+           "note": "It can. He’ll look it up on the way home (lesson 7)."
+          }
+         ]
+        },
+        {
+         "them": "But you do chop people’s hands off?",
+         "replies": [
+          {
+           "text": "It’s in the Qur’an as a punishment for theft. A court had to be certain, and it was very rare. Most Muslim countries don’t do it.",
+           "good": true,
+           "note": "You said yes to the part that is true, and then what he didn’t know (lesson 8)."
+          },
+          {
+           "text": "No, that isn’t in the Qur’an. It’s something that a few countries made up by themselves, and it has nothing to do with Islam or with any Muslim scholar.",
+           "note": "It is, in Al-Ma’idah 5:38 (lesson 8)."
+          },
+          {
+           "text": "Only if you steal our cake.",
+           "note": "He might laugh. But if you stop there, he’ll go home thinking that it’s true."
+          }
+         ]
+        },
+        {
+         "them": "And you can’t have a beer. What’s wrong with one beer?",
+         "replies": [
+          {
+           "text": "The Qur’an says that alcohol does more harm than good, so we leave all of it.",
+           "good": true,
+           "note": "It even says that there’s some benefit in it (Al-Baqarah 2:219), and he may not expect that (lesson 5)."
+          },
+          {
+           "text": "You’re 16. You shouldn’t be asking about beer.",
+           "note": "He asked about your religion. He didn’t ask for a drink."
+          },
+          {
+           "text": "Nothing, but we’re not allowed.",
+           "note": "The Qur’an does give reasons for this one (lesson 5)."
+          }
+         ]
+        },
+        {
+         "them": "We’re Catholic. Do you lot hate us?",
+         "replies": [
+          {
+           "text": "No. The Qur’an tells us to be good to you and fair to you. That’s why there’s cake.",
+           "good": true,
+           "note": "He heard it, and he can see it too (lesson 9)."
+          },
+          {
+           "text": "Of course not. We believe exactly the same things as you do, and there’s no difference between us at all.",
+           "note": "We share a lot, but not everything. You don’t need to pretend in order to be friendly."
+          },
+          {
+           "text": "Not you, but some Christians have done terrible things to us.",
+           "note": "He’ll only remember the second half."
+          }
+         ]
+        }
+       ],
+       "end": "All right. That was better than I thought. Is there any more of that cake?"
+      },
+      {
+       "kind": "match",
+       "title": "Where does it come from?",
+       "ask": "If someone asks “Where does it say that?”, you’ll need these. Tap an answer, then its source.",
+       "pairs": [
+        {
+         "a": "Faith can’t be forced",
+         "b": "Al-Baqarah 2:256",
+         "why": "You used it in lessons 7 and 8."
+        },
+        {
+         "a": "Be good and fair to people who don’t fight you",
+         "b": "Al-Mumtahanah 60:8",
+         "why": "From lesson 9."
+        },
+        {
+         "a": "Allah doesn’t punish people before a messenger comes",
+         "b": "Al-Isra 17:15",
+         "why": "From lesson 1."
+        },
+        {
+         "a": "The Black Stone can’t help or harm anyone",
+         "b": "ʿUmar, in Sahih al-Bukhari 1597",
+         "why": "From lesson 4."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        17,
+        36
+       ],
+       "title": "One last thing to remember",
+       "note": "You won’t have an answer to everything, and nobody does. It’s better to say that you’ll find out than to say something about Islam that isn’t true."
+      },
+      {
+       "kind": "say",
+       "title": "Three things to try this week",
+       "lines": [
+        "Pick the question that worries you most, and practise your answer out loud.",
+        "Open one ayah from this course in the Qur’an, and read the ayahs before and after it.",
+        "Ask an imam or a teacher about one answer here that you want to understand better."
+       ],
+       "numbered": true
+      }
+     ],
+     "videos": [
+      {
+       "about": "Two students ask whatever they like",
+       "url": "https://www.youtube.com/watch?v=XLWOnl9JFok",
+       "title": "Intelligent Students Ask Curious Questions About Islam!",
+       "speaker": "The Muslim Lantern",
+       "minutes": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reverts",
+   "title": "Reverts’ guide",
+   "line": "New to Islam? What to do first, and what can wait.",
+   "badge": {
+    "title": "First steps",
+    "line": "You finished all 10 lessons of “Reverts’ guide”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "What you said",
+     "line": "The shahada, and what it changes",
+     "picture": "sunrise",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Welcome",
+       "lines": [
+        "This course is for you if you have just become Muslim, or if you’re thinking about it. If you’ve always been Muslim, take it too, so that you know how to help.",
+        "It goes slowly on purpose. You won’t learn everything here, and you don’t have to.",
+        "You’ll see ﷺ after the Prophet Muhammad’s name. It means “may Allah’s blessings and peace be upon him”."
+       ]
+      },
+      {
+       "kind": "flip",
+       "title": "Two short sentences",
+       "ask": "You become Muslim by saying two sentences and believing them. They’re called the shahada. Tap each card to see what it means.",
+       "cards": [
+        {
+         "front": "Ashhadu an la ilaha illa Allah",
+         "back": "I testify that nothing deserves to be worshipped except Allah."
+        },
+        {
+         "front": "Wa ashhadu anna Muhammadan rasul Allah",
+         "back": "And I testify that Muhammad is the Messenger of Allah."
+        },
+        {
+         "front": "What does it ask me to do?",
+         "back": "Worship Allah alone, and follow what His Messenger ﷺ taught."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "What do you need?",
+       "ask": "Do you need this to become Muslim?",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "To believe the shahada",
+         "bin": 0,
+         "why": "Saying the words without meaning them isn’t enough."
+        },
+        {
+         "text": "Two witnesses",
+         "bin": 1,
+         "why": "Islam is between you and Allah. People often say it at a masjid (a mosque) so that others can welcome them and help."
+        },
+        {
+         "text": "To say the shahada",
+         "bin": 0,
+         "why": "If the Arabic is hard, somebody can say it a few words at a time, and you repeat it."
+        },
+        {
+         "text": "A certificate",
+         "bin": 1,
+         "why": "You’re Muslim without one. A masjid can give you one, and it helps with paperwork later, for Hajj or for getting married."
+        },
+        {
+         "text": "An Arabic name",
+         "bin": 1,
+         "why": "Keep your name. You’d only change it if it means something wrong, like the name of an idol."
+        }
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:1436",
+       "title": "Does the good you did before still count?",
+       "note": "A hadith is a report of something the Prophet ﷺ said or did. In this one, Hakim asks about the good things he did before he was Muslim. He didn’t lose any of them, and you don’t either."
+      },
+      {
+       "kind": "ask",
+       "ask": "And what happens to the sins from before you were Muslim?",
+       "choices": [
+        "They’re wiped out",
+        "You have to make up for them one by one",
+        "They stay, and your good deeds are weighed against them"
+       ],
+       "notes": [
+        "There is no list to work through. You start clean.",
+        "The Prophet ﷺ said something much better than that."
+       ],
+       "why": "ʿAmr ibn al-ʿAs once hated the Prophet ﷺ so much that he wanted to kill him. When ʿAmr came to be Muslim, he asked to be forgiven. The Prophet ﷺ told him that Islam wipes out everything that came before it (Sahih Muslim 121)."
+      },
+      {
+       "kind": "say",
+       "title": "“Revert” or “convert”?",
+       "lines": [
+        "You’ll hear both. “Revert” means somebody who goes back. Some Muslims use it because the Prophet ﷺ said that every child is born with a natural belief in Allah (Sahih al-Bukhari 1385).",
+        "Others say “convert” or “new Muslim”. Use the word you like best."
+       ]
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Your first few days",
+     "line": "A wash, your name, and who to tell",
+     "picture": "bath",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You’re already Muslim",
+       "lines": [
+        "You said the shahada and you meant it, so that part is finished. Nobody can add a test to it.",
+        "There are only a few things to do in the first days. One of them is a wash."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "The full wash, called ghusl",
+       "ask": "When Qays came to become Muslim, the Prophet ﷺ told him to have a bath. This is how the Prophet ﷺ did a ghusl himself. Tap the steps in order.",
+       "parts": [
+        {
+         "text": "Wash your hands",
+         "why": "Before that, decide in your heart what the wash is for."
+        },
+        {
+         "text": "Do wudu, the wash before prayer",
+         "why": "You’ll go through wudu in lesson 4. It includes rinsing your mouth and nose."
+        },
+        {
+         "text": "Rub water into the roots of your hair",
+         "why": "The water has to reach your skin."
+        },
+        {
+         "text": "Pour water over your head three times",
+         "why": "With your hands, or under the shower."
+        },
+        {
+         "text": "Pour water over your whole body",
+         "why": "Make sure that no part of you stays dry. All of this is in Sahih al-Bukhari 248, and the story of Qays is in Sunan Abi Dawud 355."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "Do I have to do it?",
+       "lines": [
+        "Maliki and Hanbali scholars say that a new Muslim must have this wash. Hanafi and Shafiʿi scholars say that it’s recommended. Most say you must if you needed one anyway, for example after sex.",
+        "So the easy answer is to do it. A shower is fine. If you said the shahada weeks ago and nobody told you, have one today."
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Now or later?",
+       "ask": "Should you do this in the first days, or can it wait?",
+       "bins": [
+        "First days",
+        "It can wait"
+       ],
+       "cards": [
+        {
+         "text": "Find out when the five prayers are",
+         "bin": 0,
+         "why": "Hayya shows the times for your city. Lesson 4 is about praying them."
+        },
+        {
+         "text": "Learn Arabic",
+         "bin": 1,
+         "why": "You need a few short sentences for the prayer. The rest can take years."
+        },
+        {
+         "text": "Find one Muslim you can ask things",
+         "bin": 0,
+         "why": "One kind person is enough to begin with."
+        },
+        {
+         "text": "Tell everybody you know",
+         "bin": 1,
+         "why": "You choose who to tell, and when. If telling somebody could put you in danger, wait, and get help from people you trust."
+        },
+        {
+         "text": "Get circumcised, if you’re a man",
+         "bin": 1,
+         "why": "Some scholars say that a man must if it’s safe for him, and others strongly recommend it. You’re Muslim either way. Talk to a scholar and a doctor when you’re ready."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Yusuf, a new friend",
+       "turns": [
+        {
+         "them": "Welcome! I’m so happy for you. What’s your new name going to be?",
+         "replies": [
+          {
+           "text": "I’m keeping mine. I read that I don’t have to change it.",
+           "good": true,
+           "note": "That’s right. The Prophet ﷺ changed some names that had bad meanings. He didn’t tell everybody to change theirs."
+          },
+          {
+           "text": "I suppose I’ll have to pick an Arabic one, because nobody will believe that I’m Muslim if I keep the name my parents gave me.",
+           "note": "You can take a new name if you’d love to have one. You don’t need it to be Muslim."
+          },
+          {
+           "text": "Why does everybody ask me that?",
+           "note": "He’s only being friendly. A short, kind answer is enough."
+          }
+         ]
+        },
+        {
+         "them": "Good to know! You should post it online so that everyone can celebrate with you.",
+         "replies": [
+          {
+           "text": "Not yet. I’d like my parents to hear it from me before they see it in a post.",
+           "good": true,
+           "note": "It’s your news. You decide who hears it first."
+          },
+          {
+           "text": "You’re right. It must be a sin to hide it.",
+           "note": "It isn’t. The Qur’an speaks well of a man in Pharaoh’s family who kept his belief secret (Ghafir 40:28)."
+          },
+          {
+           "text": "No, I’m never going to tell a single person. It’s safer if nobody ever finds out about any of this.",
+           "note": "You may need to be careful for a while. But a few people who know can pray with you and help you."
+          }
+         ]
+        }
+       ],
+       "end": "That makes sense. I’m going to the masjid on Friday. Come with me if you like!"
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        49,
+        17
+       ],
+       "title": "He guided you here",
+       "note": "This is an ayah, a verse of the Qur’an. Some people talked as if they had done the Prophet ﷺ a favour by becoming Muslim. The ayah tells them that Allah did them the favour. He guided you too, so ask Him to help you with what comes next."
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "One step at a time",
+     "line": "What to learn first, and what can wait",
+     "picture": "stones",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Everybody has advice",
+       "lines": [
+        "In your first weeks, people may give you books, send you videos and tell you twenty rules at once. Most of them mean well.",
+        "The first Muslims didn’t learn Islam like that. The Qur’an came to them a little at a time, over about 23 years."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "What to teach first",
+       "ask": "The Prophet ﷺ sent Muʿadh to teach the people of Yemen about Islam, and told him what order to do it in. Tap what came first, then what came next.",
+       "parts": [
+        {
+         "text": "Worship only Allah, and believe that Muhammad ﷺ is His Messenger",
+         "why": "You’ve done this one."
+        },
+        {
+         "text": "Pray five times a day",
+         "why": "He said to teach this once they had accepted the first. So this is your next step."
+        },
+        {
+         "text": "Pay zakat",
+         "why": "It’s a yearly payment from people with enough savings, for people in need. He told Muʿadh to teach it after the prayer (Sahih al-Bukhari 1395)."
+        }
+       ]
+      },
+      {
+       "kind": "match",
+       "title": "The five pillars",
+       "ask": "These are the five biggest duties in Islam. Tap one, then tap how often you do it.",
+       "pairs": [
+        {
+         "a": "Shahada",
+         "b": "Once, to become Muslim",
+         "why": "You’ll say it again in every prayer."
+        },
+        {
+         "a": "Prayer",
+         "b": "Five times a day",
+         "why": "This is the one to start with."
+        },
+        {
+         "a": "Zakat",
+         "b": "Once a year, if you have enough savings",
+         "why": "If you don’t have much saved, you don’t pay it."
+        },
+        {
+         "a": "Fasting",
+         "b": "One month every year",
+         "why": "The month is Ramadan. You don’t make up the Ramadans from before you were Muslim."
+        },
+        {
+         "a": "Hajj",
+         "b": "Once in your life, if you’re able to",
+         "why": "It’s the big journey to Makkah. Many people save for it for years."
+        }
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:39",
+       "title": "It’s meant to be easy",
+       "note": "Somebody who takes on everything in one week often gives up all of it a month later. So do what you must do, add more slowly, and be happy with that."
+      },
+      {
+       "kind": "ask",
+       "ask": "Which good deed does Allah love most?",
+       "choices": [
+        "A small one that you keep doing",
+        "A huge one that you do one time",
+        "The one that you find hardest"
+       ],
+       "notes": [
+        "Big deeds are good too, but the Prophet ﷺ chose something else.",
+        "Something can be good for you without being hard."
+       ],
+       "why": "The Prophet ﷺ said that it’s the most regular one, even if it’s little (Sahih al-Bukhari 6464). Two minutes of Qur’an every day is a good example."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Sami, from the masjid",
+       "turns": [
+        {
+         "them": "You need to pray at night, fast every Monday and Thursday, and finish the Qur’an this month!",
+         "replies": [
+          {
+           "text": "I’m learning the five prayers first. I’ll add more once I can do those.",
+           "good": true,
+           "note": "All the things on his list are good. They’re extra, though, and the five prayers aren’t."
+          },
+          {
+           "text": "OK, I’ll start tonight. If I don’t do everything from the beginning, then I’m not taking this seriously.",
+           "note": "You’d probably be exhausted within a week. The Prophet ﷺ warned about that in the hadith you just read."
+          },
+          {
+           "text": "Then I can’t be Muslim. It’s too much.",
+           "note": "It would be too much for nearly anybody. That’s Sami’s list. It isn’t what Allah asks of you this month."
+          }
+         ]
+        },
+        {
+         "them": "But what if you die before you’ve done any of it?",
+         "replies": [
+          {
+           "text": "Then I’ll have done what I could. Allah knows how much I’m able to do.",
+           "good": true,
+           "note": "“Allāh does not charge a soul except [with that within] its capacity” (Al-Baqarah 2:286)."
+          },
+          {
+           "text": "You’re scaring me. Please stop.",
+           "note": "It’s fine to say that to somebody. There’s a good answer to his question too."
+          },
+          {
+           "text": "New Muslims don’t have to do anything yet. I’ll think about praying in a year or two, when I know more about it.",
+           "note": "Going slowly doesn’t mean waiting to pray. It’s the first thing you start."
+          }
+         ]
+        }
+       ],
+       "end": "You’re right. I tried to do all of it in my first year, and then I stopped for months. Your way is better."
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "Praying while you learn",
+     "line": "What to do when you don’t know the words",
+     "picture": "card",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Start before you’re ready",
+       "lines": [
+        "You pray five times a day from now on, even if you only know a few words. You don’t make up the prayers from before you were Muslim: “What has previously occurred will be forgiven for them” (Al-Anfal 8:38).",
+        "This lesson doesn’t teach every movement. It’s about the weeks when you’re still learning them."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Wudu, the wash before prayer",
+       "ask": "The Qur’an names four parts (Al-Ma’idah 5:6). Tap them in order.",
+       "parts": [
+        {
+         "text": "Wash your face",
+         "why": "Most people wash their hands and rinse their mouth and nose just before this."
+        },
+        {
+         "text": "Wash your arms, up to the elbows",
+         "why": "Wash the elbows too. Most people start with the right arm."
+        },
+        {
+         "text": "Wipe over your head",
+         "why": "You do this with wet hands. You don’t need to pour water on it."
+        },
+        {
+         "text": "Wash your feet, up to the ankles",
+         "why": "Wash the ankles too. Now you’re ready to pray."
+        }
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "abudawud:832",
+       "title": "He couldn’t remember any Qur’an",
+       "note": "The Prophet ﷺ gave him five short phrases to say. Scholars use this hadith for new Muslims. Al-Fatihah is the surah, or chapter, that we say in every prayer. If you don’t know it yet, you can say these phrases in its place while you learn it."
+      },
+      {
+       "kind": "flip",
+       "title": "Three things that help",
+       "ask": "Tap each card.",
+       "cards": [
+        {
+         "front": "Pray next to somebody",
+         "back": "Go to a masjid, or pray with a friend. Do what they do, when they do it."
+        },
+        {
+         "front": "Read from a card",
+         "back": "Al-Nawawi, a famous Shafiʿi scholar, said you can read Al-Fatihah while you pray if you haven’t learned it. Many Hanafi scholars say not to. Ask an imam, who leads the prayers at a masjid."
+        },
+        {
+         "front": "Learn one line at a time",
+         "back": "Al-Fatihah has 7 short lines. For the other words of the prayer, open More duas in Hayya, then “Duas of the prayer”."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Do you pray?",
+       "ask": "It’s time for a prayer. Do you pray it, or not?",
+       "bins": [
+        "I pray",
+        "I don’t pray"
+       ],
+       "cards": [
+        {
+         "text": "I only know half of Al-Fatihah",
+         "bin": 0,
+         "why": "Say the half you know, and keep learning."
+        },
+        {
+         "text": "I’m on my period",
+         "bin": 1,
+         "why": "You don’t pray, and you don’t make up those prayers afterwards (Sahih al-Bukhari 321)."
+        },
+        {
+         "text": "I’m ill and I can’t stand up",
+         "bin": 0,
+         "why": "Sit down to pray. If you can’t sit, lie on your side (Sahih al-Bukhari 1117)."
+        },
+        {
+         "text": "I slept through the dawn prayer",
+         "bin": 0,
+         "why": "Pray it when you wake up (Sahih al-Bukhari 597 says to pray it when you remember)."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You make a mistake while you’re praying, and you don’t know how to fix it. What do you do?",
+       "choices": [
+        "Finish the prayer, then ask somebody about it",
+        "Stop praying until I’ve learned all the rules",
+        "Begin again, as many times as it takes, until I get through it without a single mistake"
+       ],
+       "notes": [
+        "Nobody learns it without doing it.",
+        "You could be there all day. Everybody makes mistakes, and there are simple ways to fix them."
+       ],
+       "why": "In lesson 9 you’ll meet a new Muslim who made a big mistake while he was praying right behind the Prophet ﷺ, and you’ll see what happened."
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "Reading the Qur’an",
+     "line": "Where to start if you can’t read Arabic",
+     "picture": "headphones",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Start in your own language",
+       "lines": [
+        "Read a translation first, so that you know what Allah is saying to you. Muslims call it a translation of the meaning, because the Qur’an itself is the Arabic.",
+        "You need a little Arabic for the prayer. You can learn that by listening, before you can read a single letter."
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:798a",
+       "title": "If you find it hard",
+       "note": "To falter is to stop and stumble. If that’s how you read, you aren’t doing badly. You get two rewards for it."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        1,
+        1
+       ],
+       "to": 7,
+       "title": "Al-Fatihah, “The Opening”",
+       "note": "You say this surah in every prayer. First you praise Allah, and then you ask Him for guidance. Read it once more, because you’ll need it on the next screen."
+      },
+      {
+       "kind": "order",
+       "title": "Put Al-Fatihah in order",
+       "ask": "These are short versions of the lines you just read. Tap them in order.",
+       "parts": [
+        {
+         "text": "Praise is for Allah, Lord of the worlds",
+         "why": "In Arabic: al-hamdu lillahi rabbi l-ʿalamin."
+        },
+        {
+         "text": "The Most Merciful",
+         "why": "In Arabic: ar-rahmani r-rahim."
+        },
+        {
+         "text": "Master of the Day of Judgement",
+         "why": "In Arabic: maliki yawmi d-din."
+        },
+        {
+         "text": "We worship You and ask You for help",
+         "why": "In Arabic: iyyaka naʿbudu wa iyyaka nastaʿin."
+        },
+        {
+         "text": "Guide us to the straight path",
+         "why": "In Arabic: ihdina s-sirata l-mustaqim. The last line says whose path that is."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Is this a good way to start?",
+       "ask": "Choose an answer for each one.",
+       "bins": [
+        "Good start",
+        "Not yet"
+       ],
+       "cards": [
+        {
+         "text": "Learn a very short surah by heart",
+         "bin": 0,
+         "why": "The shortest ones are at the end of the Qur’an. Some have only 3 ayahs."
+        },
+        {
+         "text": "Work out Islam’s rules by myself from one ayah",
+         "bin": 1,
+         "why": "Other ayahs and hadiths may explain it. Ask somebody who has studied."
+        },
+        {
+         "text": "Listen while I read the meaning",
+         "bin": 0,
+         "why": "You can do that in Hayya, on any surah."
+        },
+        {
+         "text": "Wait until my Arabic sounds perfect",
+         "bin": 1,
+         "why": "Then you’d never begin. Remember the two rewards."
+        },
+        {
+         "text": "Read about the prophets",
+         "bin": 0,
+         "why": "You may already know some of their names. There’s a course about them on the Learn page."
+        }
+       ]
+      },
+      {
+       "kind": "match",
+       "title": "Words you’ll hear every day",
+       "ask": "Muslims everywhere say these. Tap one, then tap what it means.",
+       "pairs": [
+        {
+         "a": "As-salamu ʿalaykum",
+         "b": "Peace be upon you",
+         "why": "This is how Muslims say hello. You answer “wa ʿalaykumu s-salam”."
+        },
+        {
+         "a": "Al-hamdu lillah",
+         "b": "All praise is for Allah",
+         "why": "People say it when something good happens, or when you ask how they are."
+        },
+        {
+         "a": "In shaʾ Allah",
+         "b": "If Allah wills",
+         "why": "You say it when you talk about something you’re going to do."
+        },
+        {
+         "a": "Subhan Allah",
+         "b": "Glory be to Allah",
+         "why": "You’ll hear it when something is beautiful or surprising."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "Your family",
+     "line": "How to tell them and stay close",
+     "picture": "homes",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "They may be worried",
+       "lines": [
+        "Your family may be happy for you. They may also be confused, sad or angry. Some parents think that they’re losing their child, and what they know about Islam may come from the news.",
+        "You don’t need to win an argument with them. Let them see that you still love them."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        31,
+        14
+       ],
+       "to": 15,
+       "title": "What if my parents are against it?",
+       "note": "These parents are pushing their child to worship something besides Allah. The ayah says not to obey them in that, and to be good to them anyway."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:2620",
+       "title": "Asmaʾ and her mother",
+       "note": "Asmaʾ was Muslim and her mother wasn’t. She didn’t know if they could still be close, so she asked. The answer was yes."
+      },
+      {
+       "kind": "sort",
+       "title": "Your parents ask you to…",
+       "ask": "Can you say yes to this?",
+       "bins": [
+        "Yes",
+        "No, but kindly"
+       ],
+       "cards": [
+        {
+         "text": "Come over for dinner",
+         "bin": 0,
+         "why": "Go, and tell them what you don’t eat a few days before."
+        },
+        {
+         "text": "Pray to somebody other than Allah",
+         "bin": 1,
+         "why": "“Do not obey them but accompany them in [this] world with appropriate kindness” (Luqman 31:15)."
+        },
+        {
+         "text": "Take them to the doctor",
+         "bin": 0,
+         "why": "Looking after your parents is a big part of Islam. Yours don’t have to be Muslim for it to count."
+        },
+        {
+         "text": "Have a glass of wine to celebrate",
+         "bin": 1,
+         "why": "You can celebrate with them and drink something else."
+        },
+        {
+         "text": "Tell them why you became Muslim",
+         "bin": 0,
+         "why": "If they ask something you can’t answer, say “I don’t know yet”."
+        }
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Mum",
+       "turns": [
+        {
+         "them": "I saw you praying in your room. What’s going on? Has somebody talked you into something?",
+         "replies": [
+          {
+           "text": "I’ve become Muslim, Mum. Nobody pushed me. I wanted to tell you myself. You can ask me anything you like.",
+           "good": true,
+           "note": "You told her the truth, you answered what she’s afraid of, and she can ask you more."
+          },
+          {
+           "text": "I’ve found the truth, and I’ve been reading about what happens to people who don’t accept it. You need to become Muslim too, before it’s too late.",
+           "note": "She asked about you. If the first thing she hears is a warning, she may stop asking."
+          },
+          {
+           "text": "Nothing. I was just stretching.",
+           "note": "She saw you, so this will worry her more. If you think that telling her isn’t safe, you can say “I’d like to talk about it another day”."
+          }
+         ]
+        },
+        {
+         "them": "So the way we brought you up wasn’t good enough for you?",
+         "replies": [
+          {
+           "text": "You taught me to be honest and to care about people. I still do both.",
+           "good": true,
+           "note": "She’s hurt. You thanked her for something real."
+          },
+          {
+           "text": "No, it wasn’t. We did a lot of things in this house that were wrong, and I’m glad that I don’t live that way now.",
+           "note": "“Be grateful to Me and to your parents” (Luqman 31:14). This does the opposite."
+          },
+          {
+           "text": "I don’t want to talk about it.",
+           "note": "You can take a break. But she’s left thinking that the answer is no."
+          }
+         ]
+        },
+        {
+         "them": "Will you still come for lunch on Sundays?",
+         "replies": [
+          {
+           "text": "Of course I will. I don’t eat pork now, so can I bring a dish for everybody?",
+           "good": true,
+           "note": "You said yes first. Then you made the new part easy for her."
+          },
+          {
+           "text": "I don’t think I can. Muslims aren’t supposed to spend time with people who aren’t Muslim.",
+           "note": "That isn’t true. Allah doesn’t forbid you to be good to people who don’t fight you for your religion (Al-Mumtahanah 60:8). And remember Asmaʾ."
+          },
+          {
+           "text": "Only if nobody else eats pork.",
+           "note": "It’s her table. What’s on your own plate is up to you."
+          }
+         ]
+        }
+       ],
+       "end": "I don’t understand it yet. But I’m glad that you told me. Lunch is at one."
+      },
+      {
+       "kind": "ask",
+       "ask": "Your dad found out, and he has stopped talking to you. What could you do?",
+       "choices": [
+        "Keep sending him short, kind messages, and ask Allah to help you both",
+        "Send him a long message that proves he’s wrong",
+        "Stop writing until he says sorry"
+       ],
+       "notes": [
+        "He may not read past the first line.",
+        "If you both wait for the other one, it could be years."
+       ],
+       "why": "Allah told Musa to speak gently, even to Pharaoh (Ta-Ha 20:44), so your dad deserves it too. Give him time. If anybody at home hurts you or threatens you, leave and get help."
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "Food, drink and old habits",
+     "line": "What to stop, and what to do if you slip",
+     "picture": "basket",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Most food is fine",
+       "lines": [
+        "You can still eat fruit, vegetables, bread, rice, eggs and fish. The Qur’an forbids pork, blood, animals that died by themselves, and meat offered to anything other than Allah (Al-Baqarah 2:173). It forbids alcohol too (Al-Ma’idah 5:90).",
+        "For chicken, beef and lamb, look for the word “halal”, which means allowed. The Qur’an allows the food of Jews and Christians (Al-Ma’idah 5:5), and scholars differ on whether that covers the meat in an ordinary shop today."
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Read the label",
+       "ask": "Can you eat it?",
+       "bins": [
+        "I can eat it",
+        "Not for me"
+       ],
+       "cards": [
+        {
+         "text": "A tuna sandwich",
+         "bin": 0,
+         "why": "“Lawful to you is game from the sea” (Al-Ma’idah 5:96)."
+        },
+        {
+         "text": "Sweets with pork gelatine in them",
+         "bin": 1,
+         "why": "Look for sweets made with fish gelatine or with none."
+        },
+        {
+         "text": "Biscuits made with lard",
+         "bin": 1,
+         "why": "Lard is pork fat."
+        },
+        {
+         "text": "Peanut butter on toast",
+         "bin": 0,
+         "why": "Nothing in it is a problem."
+        },
+        {
+         "text": "Pasta in a white wine sauce",
+         "bin": 1,
+         "why": "Alcohol isn’t allowed in cooking either."
+        }
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "How wine was forbidden",
+       "ask": "Many people in Arabia drank wine. Allah took them away from it in steps. Tap what the Qur’an told them first, then what came next.",
+       "parts": [
+        {
+         "text": "It does more harm than good",
+         "why": "“Their sin is greater than their benefit” (Al-Baqarah 2:219)."
+        },
+        {
+         "text": "Don’t pray while you’re drunk",
+         "why": "With five prayers a day, there wasn’t much time left to drink (An-Nisa 4:43)."
+        },
+        {
+         "text": "Leave it completely",
+         "why": "“So avoid it that you may be successful” (Al-Ma’idah 5:90). This is the rule for every Muslim now."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Why wasn’t “don’t drink” the first thing Allah told them?",
+       "choices": [
+        "They needed to believe first",
+        "Nobody drank much in those days",
+        "Wine was good for them at that time"
+       ],
+       "notes": [
+        "Plenty of people did.",
+        "The Qur’an said that the harm was bigger."
+       ],
+       "why": "ʿAʾishah said that the first ayahs were about Paradise and the Fire. If the first one had said not to drink, people would have answered that they’d never give it up (Sahih al-Bukhari 4993). So if an old habit is hard to stop, work on your prayer and your belief as well."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:6309",
+       "title": "When you do it again",
+       "note": "Repentance means that you stop, you’re sorry, and you ask Allah to forgive you. One man in Madinah was caught drinking again and again. When somebody cursed him, the Prophet ﷺ said not to, because the man loved Allah and His Messenger (Sahih al-Bukhari 6780)."
+      },
+      {
+       "kind": "ask",
+       "ask": "You hadn’t had a drink for two months. Last night you had one. What now?",
+       "choices": [
+        "Ask Allah to forgive me, and carry on with my prayers",
+        "Stop praying for a while, because I don’t deserve to stand in front of Allah after that",
+        "Forget it. I’m not a real Muslim"
+       ],
+       "notes": [
+        "Sinning isn’t a reason to stop praying. The prayer helps you to stop sinning (Al-ʿAnkabut 29:45).",
+        "Real Muslims do wrong things too. Then they ask to be forgiven."
+       ],
+       "why": "“Do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins” (Az-Zumar 39:53). If you drink a lot every day, talk to a doctor before you stop, because stopping suddenly can make you very ill."
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Work, friends and holidays",
+     "line": "Asking for prayer breaks, and what to do at Christmas",
+     "picture": "desk",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You’re still you",
+       "lines": [
+        "You can keep your job, your friends and most of what you do for fun. A few things change, and many people are fine with that once they know what you need.",
+        "Tell them early and keep it short."
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Dana, your manager",
+       "turns": [
+        {
+         "them": "Hi! You wanted to ask me something?",
+         "replies": [
+          {
+           "text": "Yes. I’m Muslim now, and I pray during the day. Could I take ten minutes at about 1 and at about 4?",
+           "good": true,
+           "note": "She knows what you need, how long it takes and when."
+          },
+          {
+           "text": "I’ve become Muslim, so there are going to be a lot of changes in the way I work. I’m not sure yet what all of them will be.",
+           "note": "Now she’s worried, and she still doesn’t know what you’re asking for."
+          },
+          {
+           "text": "It’s nothing. Forget it.",
+           "note": "She can’t say yes if you don’t ask."
+          }
+         ]
+        },
+        {
+         "them": "I think we can do that. Is it every day?",
+         "replies": [
+          {
+           "text": "Every day, but it’s short. The times move a little during the year, so I’ll send you them each month.",
+           "good": true,
+           "note": "It’s true, and it saves her from surprises."
+          },
+          {
+           "text": "You have to let me. It’s the law.",
+           "note": "In many countries there is a law about this, and it’s good to know it. But she has just said yes."
+          },
+          {
+           "text": "Only when I remember to. I’ll probably miss it on most days, so you don’t have to plan anything around it.",
+           "note": "Each prayer has its own time. If you plan for it, you won’t miss it."
+          }
+         ]
+        },
+        {
+         "them": "No problem. Is there anything else?",
+         "replies": [
+          {
+           "text": "On Fridays there’s a prayer at the masjid. Could I take a longer lunch and stay later?",
+           "good": true,
+           "note": "“Proceed to the remembrance of Allāh and leave trade” (Al-Jumuʿah 62:9). It’s a duty for men. Women can go if they’d like to."
+          },
+          {
+           "text": "I can’t work on Fridays any more. It’s our holy day, and Muslims have to stay at home.",
+           "note": "It isn’t a day off. The next ayah tells people to go back to their work after the prayer (Al-Jumuʿah 62:10)."
+          },
+          {
+           "text": "No, that’s everything.",
+           "note": "If you need the Friday prayer, this is the moment to ask for it."
+          }
+         ]
+        }
+       ],
+       "end": "Sure. The small meeting room is empty at lunchtime. You can pray in there."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:5534",
+       "title": "The people you spend time with",
+       "note": "Musk is a perfume, and bellows blow air into a blacksmith’s fire. You don’t have to drop your old friends. Just notice who you’re with when it’s easy to be good, and see them more often."
+      },
+      {
+       "kind": "sort",
+       "title": "Your friends invite you",
+       "ask": "Would you go?",
+       "bins": [
+        "I’d go",
+        "I’d suggest something else"
+       ],
+       "cards": [
+        {
+         "text": "A football match in the park",
+         "bin": 0,
+         "why": "Have fun. Just check when the next prayer is."
+        },
+        {
+         "text": "A night at a bar",
+         "bin": 1,
+         "why": "Ask them to meet you for food or coffee before it."
+        },
+        {
+         "text": "A poker game for money",
+         "bin": 1,
+         "why": "The Qur’an forbids gambling in the same ayah as alcohol (Al-Ma’idah 5:90)."
+        },
+        {
+         "text": "A birthday dinner at a restaurant",
+         "bin": 0,
+         "why": "Many Muslims would go. Some scholars say not to celebrate birthdays, so you’ll hear both. Fish or vegetables are easy to order."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "What about Christmas?",
+       "lines": [
+        "Scholars differ. Some say to stay away from all of it, even the dinner. Others say that you can eat with your family. When a Muslim asked Egypt’s Dar al-Ifta about a mother who would be alone that day, it praised the wish to be with her.",
+        "Either way, don’t join in the worship, and stay away from the alcohol and the pork. Ask a scholar who knows about your family."
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "abudawud:1134",
+       "title": "You have two Eids now",
+       "note": "The day of breaking the fast is Eid al-Fitr, after Ramadan. The day of sacrifice is Eid al-Adha, during Hajj. Ask for the day off early, and find somebody to spend it with. You can invite your family too."
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "title": "Your first time at the masjid",
+     "line": "What to do there, and who to listen to",
+     "picture": "shoes",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "You’re allowed to be there",
+       "lines": [
+        "It can be scary to walk in alone. You don’t have to know what to do. Tell the first friendly person that you’re new.",
+        "Many masjids have a separate space for women, sometimes with its own door. If you’re not sure where to go, call them first."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "Going in",
+       "ask": "You’ve done wudu at home, and you’re at the door. Tap what you do, in order.",
+       "parts": [
+        {
+         "text": "Take off your shoes",
+         "why": "There’s usually a shelf for them near the door."
+        },
+        {
+         "text": "Step in and ask Allah to open the doors of His mercy",
+         "why": "A duʿā is asking Allah for something. The Prophet ﷺ taught this one (Sahih Muslim 713a). You can say it in English until you know it."
+        },
+        {
+         "text": "Pray two rakʿahs",
+         "why": "A rakʿah is one round of standing, bowing and going down to the floor. The Prophet ﷺ said to do this before you sit (Sahih al-Bukhari 444)."
+        },
+        {
+         "text": "Sit down and wait",
+         "why": "You can read, or make duʿā quietly."
+        },
+        {
+         "text": "Stand in a row with everybody",
+         "why": "Somebody calls out when it’s about to begin. Stand close to the person next to you, and follow the imam."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "He talked while he was praying",
+       "lines": [
+        "Muʿawiyah ibn al-Hakam had only just become Muslim. He was praying behind the Prophet ﷺ when a man sneezed, so he said out loud, “Allah have mercy on you!” Everybody stared at him.",
+        "After the prayer, the Prophet ﷺ didn’t shout at him. He explained that we don’t talk to people while we pray. Muʿawiyah said that he never saw a better teacher, before that day or after it (Sahih Muslim 537a)."
+       ]
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Somebody in your row",
+       "turns": [
+        {
+         "them": "You did that wrong! Your hands go here, not there.",
+         "replies": [
+          {
+           "text": "Thanks. I’m new, and I’m still learning. Could you show me?",
+           "good": true,
+           "note": "Most people get much kinder once they hear that you’re new."
+          },
+          {
+           "text": "I’m so sorry. I knew that I shouldn’t have come here before I had learned how to do it properly.",
+           "note": "You should have come. This is where people learn it. Muslims also hold their hands in different ways, so you may not have been wrong."
+          },
+          {
+           "text": "Mind your own business.",
+           "note": "It wasn’t a nice way to tell you. But you may be praying next to each other every week."
+          }
+         ]
+        },
+        {
+         "them": "Oh, you’re new! Welcome! You should get married soon. I know just the right person for you.",
+         "replies": [
+          {
+           "text": "That’s kind, but I’m not looking right now. I’d love to meet some people, though.",
+           "good": true,
+           "note": "Many new Muslims are pushed to marry quickly. You can take as long as you want."
+          },
+          {
+           "text": "If that’s the next thing a Muslim has to do, then all right. Give me their number, and we can do it this month.",
+           "note": "It isn’t the next step after the shahada. When you do want to marry, take your time, and ask people who know the person well. An imam can help you check."
+          },
+          {
+           "text": "Is that the only reason you’re talking to me?",
+           "note": "Probably not. You can say no and still make a friend."
+          }
+         ]
+        }
+       ],
+       "end": "Of course, no hurry! We’re having tea after the prayer. Come and sit with us."
+      },
+      {
+       "kind": "sort",
+       "title": "Who should you listen to?",
+       "ask": "Somebody wants to teach you about Islam. Is this a good sign?",
+       "bins": [
+        "Good sign",
+        "Be careful"
+       ],
+       "cards": [
+        {
+         "text": "They say “I don’t know. I’ll ask.”",
+         "bin": 0,
+         "why": "Good teachers say this a lot."
+        },
+        {
+         "text": "They tell you to stop seeing your family",
+         "bin": 1,
+         "why": "The Qur’an tells you to be good to them (lesson 6)."
+        },
+        {
+         "text": "They want you to keep the lessons secret",
+         "bin": 1,
+         "why": "Someone who teaches Islam honestly doesn’t mind other people hearing it."
+        },
+        {
+         "text": "They tell you where each answer comes from",
+         "bin": 0,
+         "why": "Then you can look it up yourself."
+        },
+        {
+         "text": "They say that every other Muslim is wrong",
+         "bin": 1,
+         "why": "Scholars have always differed on some things, and still respected each other. If anybody talks about hurting people, leave and tell somebody."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You went to a masjid, and nobody spoke to you. What could you do?",
+       "choices": [
+        "Try another one, or look for a group for new Muslims",
+        "Pray at home from now on, because masjids are only for people who grew up Muslim",
+        "Never tell anybody that you’re new"
+       ],
+       "notes": [
+        "They’re for you as much as for anybody else.",
+        "Then nobody will know that you’d like some company."
+       ],
+       "why": "It happens to a lot of new Muslims, and it isn’t your fault. Many cities have a group or a class for new Muslims. Going to the same place each week helps too, because people start to know your face."
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "When it gets hard",
+     "line": "Doubts, lonely days, and 300 palm trees",
+     "picture": "grove",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Some days will be hard",
+       "lines": [
+        "The first weeks can feel wonderful. Later it feels more ordinary, and some days you may be lonely. Ramadan and Eid can be the loneliest time, if nobody at home is Muslim.",
+        "It doesn’t mean that you chose wrong. Here’s somebody who had a very long journey to Islam."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Salman, from Persia",
+       "beats": [
+        {
+         "text": "Salman’s job was to keep a sacred fire burning. One day he heard Christians praying, and he liked it better than his own religion. His father chained him up at home. Salman got free, and left.",
+         "from": "Musnad Ahmad 23737"
+        },
+        {
+         "text": "He lived with one teacher after another, in city after city. The last one told him that a prophet was coming soon, to a land of palm trees between two fields of black rock.",
+         "from": "Musnad Ahmad 23737"
+        },
+        {
+         "text": "He paid some traders to take him to Arabia, and they sold him as a slave. He ended up in Madinah, and he knew it was the place. When the Prophet ﷺ came there, Salman went to meet him and believed in him.",
+         "from": "Musnad Ahmad 23737"
+        },
+        {
+         "text": "To be free, Salman had to plant 300 palm trees and pay a lot of money. The Prophet ﷺ told the other Muslims to help him. They brought the young trees, and the Prophet ﷺ planted them with his own hands. Not one of them died.",
+         "from": "Musnad Ahmad 23737"
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Where did Salman get 300 young palm trees?",
+       "choices": [
+        "The other Muslims each brought what they could",
+        "He worked at night for years and bought them",
+        "His father sent them from Persia"
+       ],
+       "notes": [
+        "He was a slave, and he couldn’t have done it alone.",
+        "He had left his father’s house long before."
+       ],
+       "why": "One brought thirty, another brought twenty, and another brought ten. You don’t have to do this alone either. Tell people what you need: a lift to the masjid, someone to break your fast with, or a friend to call."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "muslim:132a",
+       "title": "When a doubt comes",
+       "note": "The Companions are the Muslims who knew the Prophet ﷺ. Even they had thoughts that they were afraid to say out loud. Scholars explain that being upset by a thought like that is a sign of faith. If you have a real question, ask somebody who has studied. You’re allowed to ask."
+      },
+      {
+       "kind": "sort",
+       "title": "It’s a hard day",
+       "ask": "Will this help, or make it harder?",
+       "bins": [
+        "It helps",
+        "It makes it harder"
+       ],
+       "cards": [
+        {
+         "text": "Praying, even when I don’t feel anything",
+         "bin": 0,
+         "why": "“Seek help through patience and prayer” (Al-Baqarah 2:153)."
+        },
+        {
+         "text": "Comparing myself with people who grew up Muslim",
+         "bin": 1,
+         "why": "They’ve had many more years to learn. Compare yourself with who you were last month."
+        },
+        {
+         "text": "Reading arguments about Islam online at night",
+         "bin": 1,
+         "why": "Write your question down, and ask a person tomorrow."
+        },
+        {
+         "text": "Calling a friend who knows I’m Muslim",
+         "bin": 0,
+         "why": "You don’t need a big reason to call."
+        },
+        {
+         "text": "Telling nobody that I feel low",
+         "bin": 1,
+         "why": "If you feel low for weeks, see a doctor as well. Being ill isn’t the same as having weak faith."
+        }
+       ]
+      },
+      {
+       "kind": "match",
+       "title": "Do you remember?",
+       "ask": "These are from the whole course. Tap one, then tap what goes with it.",
+       "pairs": [
+        {
+         "a": "Good deeds from before Islam",
+         "b": "You keep them",
+         "why": "That’s what the Prophet ﷺ told Hakim (lesson 1)."
+        },
+        {
+         "a": "The deeds Allah loves most",
+         "b": "Small ones that you keep doing",
+         "why": "So choose something you can do every day (lesson 3)."
+        },
+        {
+         "a": "Reading the Qur’an with difficulty",
+         "b": "Two rewards",
+         "why": "You don’t have to sound perfect (lesson 5)."
+        },
+        {
+         "a": "Parents who don’t agree with you",
+         "b": "Be good to them anyway",
+         "why": "Say no to one thing, and stay kind in everything else (lesson 6)."
+        },
+        {
+         "a": "Doing the same sin again",
+         "b": "Ask to be forgiven again",
+         "why": "Allah is happier about it than you are (lesson 7)."
+        }
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        41,
+        30
+       ],
+       "title": "Before you go",
+       "note": "You’ve already said the first part. Staying on the right course takes the rest of your life, and you only have to do today. May Allah make it easy for you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "Islamic history",
+   "line": "From one small city to two billion people, in 1,400 years.",
+   "badge": {
+    "title": "History",
+    "line": "You finished all 10 lessons of “Islamic history”."
+   },
+   "lessons": [
+    {
+     "id": 1,
+     "title": "Year one",
+     "line": "Why the Muslim calendar starts with a journey",
+     "picture": "moons",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Why look back?",
+       "lines": [
+        "This course goes through 1,400 years of Muslim history. You’ll meet rulers, teachers, builders and traders.",
+        "Some of them did great things, and some did terrible things. You can learn from both."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        12,
+        111
+       ],
+       "title": "Stories with a lesson",
+       "note": "This ayah is about the stories in the Qur’an. You can look at the rest of history in the same way. Ask what happened, then ask what you can learn from it."
+      },
+      {
+       "kind": "ask",
+       "ask": "The Muslim calendar has a year 1. What do you think happened in that year?",
+       "choices": [
+        "The Prophet ﷺ moved to Madinah",
+        "The Prophet ﷺ was born",
+        "The first ayahs of the Qur’an came down"
+       ],
+       "notes": [
+        "He was about 52 in year 1.",
+        "That was about 13 years before year 1."
+       ],
+       "why": "His move from Makkah to Madinah is called the hijrah. It was in the year 622."
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:3934",
+       "title": "What they chose",
+       "note": "They chose the move that gave Muslims a city of their own. ʿUmar made this the official calendar about 17 years after the hijrah."
+      },
+      {
+       "kind": "sort",
+       "title": "True or not true?",
+       "ask": "What do you know about the Muslim calendar?",
+       "bins": [
+        "True",
+        "Not true"
+       ],
+       "cards": [
+        {
+         "text": "It has 12 months",
+         "bin": 0,
+         "why": "The first is Muharram. Ramadan is the ninth."
+        },
+        {
+         "text": "Its year is as long as the one on your phone",
+         "bin": 1,
+         "why": "It follows the moon, so it’s about 11 days shorter."
+        },
+        {
+         "text": "Ramadan is always in the summer",
+         "bin": 1,
+         "why": "It comes about 11 days earlier each year, so it moves through all the seasons."
+        },
+        {
+         "text": "You can see today’s Islamic date in Hayya",
+         "bin": 0,
+         "why": "It’s near the top of Home. The years in this course are from the other calendar, the one most of the world uses."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "A city of their own",
+     "line": "Eight years in Madinah, then back to Makkah",
+     "picture": "oasis",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "They had to start again",
+       "lines": [
+        "The Muslims who left Makkah had to leave their homes behind. They are called the Muhajirun, the people who moved.",
+        "The Muslims of Madinah took them in. They are called the Ansar, the helpers."
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Saʿd was the richest of the Ansar. He offered half of what he had to ʿAbd al-Rahman, who had just arrived. What did ʿAbd al-Rahman ask for?",
+       "choices": [
+        "The way to the market",
+        "A little more than half",
+        "A house next to Saʿd’s"
+       ],
+       "notes": [
+        "He didn’t take the half, either.",
+        "He didn’t ask for a house."
+       ],
+       "why": "He asked Allah to bless Saʿd’s family and his money, then went to the market to earn his own (Sahih al-Bukhari 3780)."
+      },
+      {
+       "kind": "story",
+       "title": "Badr, a treaty, and Makkah",
+       "beats": [
+        {
+         "text": "In 624, about 313 Muslims met a much bigger army from Makkah at a place called Badr. They were few, and Allah gave them victory.",
+         "refs": [
+          [
+           3,
+           123
+          ]
+         ]
+        },
+        {
+         "text": "In 628, the Prophet ﷺ made a peace treaty with Makkah at Hudaybiyyah. Some Muslims were upset, because it seemed unfair to them. Allah called it “a clear conquest.”",
+         "refs": [
+          [
+           48,
+           1
+          ]
+         ]
+        },
+        {
+         "text": "Two years later, friends of Makkah broke the treaty. The Prophet ﷺ came back to Makkah with a big army. He told people they would be safe if they stayed in their homes."
+        },
+        {
+         "text": "There were 360 idols around the Kaʿbah. He knocked them down and said, “Truth has come, and falsehood has departed.”",
+         "refs": [
+          [
+           17,
+           81
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Nobody won a battle at Hudaybiyyah. So how did the treaty help the Muslims?",
+       "choices": [
+        "It was safe to meet and talk, and many people became Muslim",
+        "Makkah had to give them money",
+        "They got the city of Makkah that same day"
+       ],
+       "notes": [
+        "The treaty was about peace, not money.",
+        "They went home that year without going into Makkah."
+       ],
+       "why": "An early historian of Islam, Ibn Hisham, wrote that no victory before it was greater, because people could now talk to each other safely."
+      },
+      {
+       "kind": "order",
+       "title": "What happened first?",
+       "ask": "Tap what happened first, then what came next.",
+       "parts": [
+        {
+         "text": "The move to Madinah",
+         "why": "In 622. The Muslim calendar starts here."
+        },
+        {
+         "text": "The battle of Badr",
+         "why": "In 624, in Ramadan."
+        },
+        {
+         "text": "The treaty of Hudaybiyyah",
+         "why": "In 628."
+        },
+        {
+         "text": "The return to Makkah",
+         "why": "In 630. After it, the Prophet ﷺ went back to live in Madinah."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Abu Bakr",
+     "line": "How the Qur’an was put together as one book",
+     "picture": "pages",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The day the Prophet ﷺ died",
+       "lines": [
+        "In the year 632, the Prophet ﷺ died in Madinah. ʿUmar couldn’t believe it. He stood up and said that it wasn’t true.",
+        "Then Abu Bakr, his closest friend, came and spoke to everyone. He read this ayah to them."
+       ]
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        3,
+        144
+       ],
+       "title": "What Abu Bakr read",
+       "note": "He told them that Muhammad ﷺ had died, and that Allah is alive and never dies. The people wept (Sahih al-Bukhari 3668)."
+      },
+      {
+       "kind": "ask",
+       "ask": "What did Abu Bakr want them to understand?",
+       "choices": [
+        "Keep worshipping Allah, even on the saddest day",
+        "It’s wrong to cry",
+        "Life would be the same as before"
+       ],
+       "notes": [
+        "They did cry, and the hadith doesn’t say that he told them to stop.",
+        "Everything had changed for them. But the One they worshipped hadn’t."
+       ],
+       "why": "After this, they chose Abu Bakr to lead them. He was the first caliph, which means someone who comes after."
+      },
+      {
+       "kind": "story",
+       "title": "One book",
+       "beats": [
+        {
+         "text": "Many people who knew the Qur’an by heart were killed in a battle. ʿUmar was afraid that parts of the Qur’an could be lost.",
+         "from": "Sahih al-Bukhari 4986"
+        },
+        {
+         "text": "He told Abu Bakr to have all of it collected. Abu Bakr wasn’t sure at first, because the Prophet ﷺ hadn’t done that. In the end, he agreed.",
+         "from": "Sahih al-Bukhari 4986"
+        },
+        {
+         "text": "They chose Zayd, a young man who used to write down the Qur’an for the Prophet ﷺ. Zayd said that moving a mountain would have been easier.",
+         "from": "Sahih al-Bukhari 4986"
+        },
+        {
+         "text": "He collected it from palm stalks, from thin white stones, and from people who knew it by heart. Abu Bakr kept the pages, then ʿUmar, then ʿUmar’s daughter Hafsah.",
+         "from": "Sahih al-Bukhari 4986"
+        }
+       ]
+      },
+      {
+       "kind": "match",
+       "title": "Who did what?",
+       "ask": "Tap a name, then tap what that person did.",
+       "pairs": [
+        {
+         "a": "ʿUmar",
+         "b": "Had the idea",
+         "why": "He was worried after so many people were killed."
+        },
+        {
+         "a": "Abu Bakr",
+         "b": "Gave the order",
+         "why": "He was the caliph, so it was up to him."
+        },
+        {
+         "a": "Zayd",
+         "b": "Collected all the pieces",
+         "why": "He had written down the Qur’an for the Prophet ﷺ himself."
+        },
+        {
+         "a": "Hafsah",
+         "b": "Kept the pages after ʿUmar died",
+         "why": "She was ʿUmar’s daughter, and a wife of the Prophet ﷺ. You’ll see in lesson 5 why this mattered."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title": "ʿUmar",
+     "line": "Why he wouldn’t pray inside a church",
+     "picture": "gate",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Ten years that changed the map",
+       "lines": [
+        "ʿUmar became the second caliph in 634. In the ten years he ruled, Muslim armies took Syria, Egypt, Iraq and Persia, which is now Iran.",
+        "Most of the people there weren’t Muslim. How would he treat them?"
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The leader of Jerusalem",
+       "beats": [
+        {
+         "text": "A Muslim army surrounded Jerusalem, which was a Christian city then. After some months its leader, Sophronius, agreed to give up the city, but only to ʿUmar himself."
+        },
+        {
+         "text": "So ʿUmar travelled there from Madinah, around the year 637."
+        },
+        {
+         "text": "He signed a promise. The Christians and Jews there could keep their religion, and they would pay a tax to the Muslims."
+        },
+        {
+         "text": "It’s said that Sophronius asked him to pray inside the biggest church. ʿUmar said no. He was afraid that Muslims would turn it into a masjid one day because he had prayed there."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "Did ʿUmar do this?",
+       "ask": "One of these is from lesson 1.",
+       "bins": [
+        "Yes",
+        "No"
+       ],
+       "cards": [
+        {
+         "text": "Let Jewish people live in Jerusalem again",
+         "bin": 0,
+         "why": "The Christian rulers before him hadn’t let them live in the city."
+        },
+        {
+         "text": "Turned the church into a masjid",
+         "bin": 1,
+         "why": "There is still a church there today, almost 1,400 years later."
+        },
+        {
+         "text": "Started the Muslim calendar",
+         "bin": 0,
+         "why": "He made it official, and he counted from the hijrah."
+        },
+        {
+         "text": "Chose his son to be the next caliph",
+         "bin": 1,
+         "why": "He named six Companions, and told them to choose one of themselves."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You’re much stronger than someone, and they have to do what you say. What would ʿUmar’s story tell you?",
+       "choices": [
+        "Keep your promises, and protect what is theirs",
+        "Take what you want, because nobody can stop you",
+        "Leave them alone, and don’t talk to them"
+       ],
+       "notes": [
+        "ʿUmar could have done that. He signed a promise.",
+        "He went to Jerusalem himself and met them."
+       ],
+       "why": "He even thought about what people might do to the church after he was gone."
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title": "ʿUthman and ʿAli",
+     "line": "One Qur’an for everyone, and a very hard time",
+     "picture": "copies",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The same Qur’an in every land",
+       "lines": [
+        "ʿUthman was the third caliph. Muslims now lived in many lands, and they had started to disagree about how to read the Qur’an.",
+        "So he borrowed the pages that Hafsah had kept. Zayd and three others copied them, and ʿUthman sent a copy to every land (Sahih al-Bukhari 4987)."
+       ]
+      },
+      {
+       "kind": "order",
+       "title": "How the Qur’an came to you",
+       "ask": "Tap what happened first, then what came next.",
+       "parts": [
+        {
+         "text": "The Prophet ﷺ taught it to his Companions",
+         "why": "They learned it by heart, and some of them wrote it down."
+        },
+        {
+         "text": "Zayd put it all together",
+         "why": "For Abu Bakr, after the Prophet ﷺ died."
+        },
+        {
+         "text": "Hafsah kept the pages",
+         "why": "They came to her when her father ʿUmar died."
+        },
+        {
+         "text": "ʿUthman sent out copies",
+         "why": "The Qur’an you read today comes from those copies."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "When Muslims fought each other",
+       "lines": [
+        "In 656, rebels surrounded ʿUthman’s house and killed him. ʿAli became the fourth caliph. Some Muslims wanted ʿUthman’s killers to be punished first, and it turned into a war.",
+        "There were Companions on both sides. In 661, ʿAli was killed too. His son Hasan had an army, but he made peace."
+       ]
+      },
+      {
+       "kind": "hadith",
+       "hadith": "bukhari:3746",
+       "title": "What the Prophet ﷺ had said about him",
+       "note": "Hasan was only a child then. He was the Prophet’s ﷺ grandson. About 30 years later, he gave up being the leader, and the fighting between the two groups stopped."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        49,
+        9
+       ],
+       "to": 10,
+       "title": "When believers fight",
+       "note": "Both groups are called believers, even while they’re fighting. Everyone else has a job to do: help them make peace, and be fair to both."
+      },
+      {
+       "kind": "chat",
+       "title": "Try it",
+       "who": "Zaynab",
+       "turns": [
+        {
+         "them": "Why are there Sunni and Shiʿi Muslims?",
+         "replies": [
+          {
+           "text": "It began with who should lead after the Prophet ﷺ. Shiʿi Muslims believe that it should have been ʿAli.",
+           "good": true,
+           "note": "That is how it began. Other differences came later."
+          },
+          {
+           "text": "They have different Qur’ans.",
+           "note": "They read the same Qur’an."
+          },
+          {
+           "text": "I don’t know, and it doesn’t matter.",
+           "note": "It’s fine not to know. But it matters a lot to many people, so offer to find out."
+          }
+         ]
+        },
+        {
+         "them": "So when they all fought, who were the bad people?",
+         "replies": [
+          {
+           "text": "There were Companions on both sides. I won’t insult any of them.",
+           "good": true,
+           "note": "You can study what happened without insulting anyone."
+          },
+          {
+           "text": "Everyone on the other side.",
+           "note": "Whichever side you mean, the ayah calls both groups believers."
+          }
+         ]
+        }
+       ],
+       "end": "Thank you. People usually get angry when I ask about this."
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title": "From Damascus to Córdoba",
+     "line": "A prince who swam across a river to stay alive",
+     "picture": "river",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "One family in charge",
+       "lines": [
+        "After Hasan made peace, Muʿawiyah ruled from Damascus, in Syria. He chose his own son to rule after him. From then on, the caliph nearly always came from the last caliph’s family.",
+        "His family are called the Umayyads. They ruled for almost 90 years."
+       ]
+      },
+      {
+       "kind": "map",
+       "title": "The first hundred years",
+       "ask": "Drag the slider to move the years on. A city lights up when Muslims start to rule it or build it.",
+       "places": [
+        {
+         "name": "Madinah",
+         "year": 622,
+         "at": [
+          39.6,
+          24.5
+         ],
+         "line": "The Prophet ﷺ arrives."
+        },
+        {
+         "name": "Damascus",
+         "year": 634,
+         "at": [
+          36.3,
+          33.5
+         ],
+         "line": "The city surrenders. Later, the Umayyads rule from here."
+        },
+        {
+         "name": "Jerusalem",
+         "year": 637,
+         "at": [
+          35.2,
+          31.8
+         ],
+         "line": "ʿUmar comes to sign his promise."
+        },
+        {
+         "name": "Cairo",
+         "year": 641,
+         "at": [
+          31.2,
+          30
+         ],
+         "line": "Muslims build a new city, Fustat. It’s part of Cairo today."
+        },
+        {
+         "name": "Kairouan",
+         "year": 670,
+         "at": [
+          10.1,
+          35.7
+         ],
+         "line": "A new city in Tunisia. It becomes a famous place to study."
+        },
+        {
+         "name": "Córdoba",
+         "year": 711,
+         "at": [
+          -4.8,
+          37.9
+         ],
+         "line": "Tariq ibn Ziyad crosses the sea from Africa to Spain."
+        }
+       ],
+       "slider": "Years, from 622 to 711",
+       "value": "The year {year}. The newest city is {place}",
+       "note": "Armies took most of these lands. But most of the people there didn’t become Muslim straight away. That happened slowly, over hundreds of years."
+      },
+      {
+       "kind": "say",
+       "title": "Why many people wanted a change",
+       "lines": [
+        "In 680, the army of Yazid, the son Muʿawiyah had chosen, killed Husayn at Karbala, in Iraq. Husayn was Hasan’s brother and the Prophet’s ﷺ grandson. Many Muslims never forgave the Umayyads for it.",
+        "Muslims who weren’t Arab were also treated unfairly. Many had to pay a tax that Arab Muslims didn’t pay. An Umayyad caliph, ʿUmar ibn ʿAbd al-ʿAziz, tried to put this right, but he ruled for less than three years.",
+        "Then the Abbasids rose up. They were the family of ʿAbbas, the Prophet’s ﷺ uncle. They said that someone from the Prophet’s ﷺ family should lead, and many people joined them."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "The last prince",
+       "beats": [
+        {
+         "text": "In 750, the Abbasids won. They feared that the Umayyads would take power back, and they said they were punishing them for Husayn’s death. They killed most of the family. A prince called ʿAbd al-Rahman, about 19 years old, got away."
+        },
+        {
+         "text": "Soldiers caught up with him at the river Euphrates. He and his brother jumped in. His brother turned back, and the soldiers killed him. ʿAbd al-Rahman swam across."
+        },
+        {
+         "text": "He had to hide, and he travelled for years, all the way across North Africa."
+        },
+        {
+         "text": "He reached Spain, and in 756 he became its ruler, in Córdoba. Later, he built a great masjid there, with rows and rows of red and white arches."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You can still visit the great masjid of Córdoba. What is it today?",
+       "choices": [
+        "A cathedral, with the arches still inside",
+        "A masjid, the same as before",
+        "A few broken walls"
+       ],
+       "notes": [
+        "It stopped being a masjid in 1236.",
+        "Most of it is still standing."
+       ],
+       "why": "A Christian king took Córdoba in 1236, and the masjid became a church. Granada, the last place in Spain with a Muslim ruler, was taken in 1492."
+      },
+      {
+       "kind": "flip",
+       "title": "You can still see these",
+       "ask": "All of these were first built between about 690 and 790. Tap a card to find out which city it’s in.",
+       "cards": [
+        {
+         "front": "The Dome of the Rock",
+         "back": "Jerusalem. It’s the oldest great Islamic building still standing."
+        },
+        {
+         "front": "The Umayyad Masjid",
+         "back": "Damascus. Its walls were covered in gold pictures of trees and buildings."
+        },
+        {
+         "front": "The masjid with red and white arches",
+         "back": "Córdoba. ʿAbd al-Rahman started it in 785."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "title": "The round city",
+     "line": "Why we say “algebra”",
+     "picture": "round",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Baghdad",
+       "lines": [
+        "In 762, the Abbasid caliph al-Mansur began to build a new capital, Baghdad. It was a perfect circle with four gates, and the masjid and his palace were in the middle.",
+        "Scholars there turned books from Greece, Persia and India into Arabic. Then they found out new things of their own."
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "If x + 5 = 12, what is x?",
+       "choices": [
+        "7",
+        "17",
+        "5"
+       ],
+       "notes": [
+        "That is 12 + 5. Take the 5 away instead.",
+        "5 + 5 is only 10."
+       ],
+       "why": "You just did algebra. The word comes from “al-jabr”, in the name of a book that al-Khwarizmi wrote in Baghdad around the year 820."
+      },
+      {
+       "kind": "match",
+       "title": "Who did what?",
+       "ask": "Tap a name, then tap what that person is known for.",
+       "pairs": [
+        {
+         "a": "Al-Khwarizmi",
+         "b": "A book about algebra",
+         "why": "The word “algorithm” comes from his name."
+        },
+        {
+         "a": "Ibn al-Haytham",
+         "b": "How your eyes see",
+         "why": "He showed that light comes into your eyes. Many people thought that eyes sent light out."
+        },
+        {
+         "a": "Al-Zahrawi",
+         "b": "Tools for operations",
+         "why": "He was a doctor near Córdoba. Doctors in Europe used his book for 500 years."
+        },
+        {
+         "a": "Fatima al-Fihri",
+         "b": "A masjid and school in Morocco",
+         "why": "It’s said that she paid for it with the money her father left her. Students still go there."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "You’re in a dark room on a sunny day. There is one tiny hole in the wall. What do you see on the wall across from it?",
+       "choices": [
+        "The view outside, upside down",
+        "Only a white dot",
+        "Your own shadow"
+       ],
+       "notes": [
+        "There is more in the light than that. Try it with a box and a pin.",
+        "The light would have to be behind you, and the room is dark."
+       ],
+       "why": "Light goes in straight lines, so what is at the top lands at the bottom. Ibn al-Haytham explained this 1,000 years ago, and cameras work the same way."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        20,
+        114
+       ],
+       "title": "A duʿa for learning",
+       "note": "The last words are a duʿa: “My Lord, increase me in knowledge” (Ta-Ha 20:114). In Arabic it’s Rabbi zidni ʿilma. Say it before you study."
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "title": "Salah al-Din",
+     "line": "Two cities that were lost, and what came next",
+     "picture": "walls",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "Jerusalem is taken",
+       "lines": [
+        "In 1099, an army came from Europe and took Jerusalem. They were called Crusaders. They killed thousands of Muslims and Jews in the city.",
+        "It stayed in their hands for 88 years."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Salah al-Din",
+       "beats": [
+        {
+         "text": "Salah al-Din came from a Kurdish family, and was born in Tikrit, in Iraq. He became the ruler of Egypt, and then of Syria too."
+        },
+        {
+         "text": "In July 1187, he beat the Crusaders’ army in a battle at Hattin. In October, Jerusalem surrendered to him."
+        },
+        {
+         "text": "This time, there was no massacre. People could pay to leave, and he let many of the old and the poor go free. But thousands of others who couldn’t pay were made slaves."
+        },
+        {
+         "text": "He died in Damascus in 1193. He had given away so much that he left one gold coin and forty silver ones. It wasn’t enough to pay for his funeral."
+        }
+       ]
+      },
+      {
+       "kind": "sort",
+       "title": "1099 or 1187?",
+       "ask": "Jerusalem was taken twice. Choose when each of these happened.",
+       "bins": [
+        "1099, the Crusaders",
+        "1187, Salah al-Din"
+       ],
+       "cards": [
+        {
+         "text": "Thousands of people in the city were killed",
+         "bin": 0,
+         "why": "Muslims and Jews were killed after the walls were broken through."
+        },
+        {
+         "text": "The Christians who were from there could stay",
+         "bin": 1,
+         "why": "The ones who had come from Europe had to pay to leave."
+        },
+        {
+         "text": "Jewish people could come back to live there",
+         "bin": 1,
+         "why": "ʿUmar had let them come back too, 550 years earlier."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "Then the Mongols came",
+       "lines": [
+        "In 1258, a Mongol army took Baghdad. They killed the caliph and a huge number of the people who lived there.",
+        "It must have looked like the end. But two years later, an army from Egypt beat the Mongols at ʿAyn Jalut, north of Jerusalem."
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "What happened to the Mongols after that?",
+       "choices": [
+        "Many of them became Muslim",
+        "They took Egypt too",
+        "They all went home to Mongolia"
+       ],
+       "notes": [
+        "They never took Egypt.",
+        "They stayed, and ruled Persia and other lands for a long time."
+       ],
+       "why": "Berke, a grandson of Genghis Khan, was already Muslim. In 1295 the Mongol ruler of Persia became Muslim as well, less than 40 years after they had destroyed Baghdad."
+      },
+      {
+       "kind": "order",
+       "title": "What happened first?",
+       "ask": "Tap what happened first, then what came next.",
+       "parts": [
+        {
+         "text": "Crusaders take Jerusalem",
+         "why": "In 1099."
+        },
+        {
+         "text": "Salah al-Din takes it back",
+         "why": "In 1187, 88 years later."
+        },
+        {
+         "text": "Mongols destroy Baghdad",
+         "why": "In 1258."
+        },
+        {
+         "text": "An army from Egypt stops them",
+         "why": "In 1260, at ʿAyn Jalut."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "title": "The king with all the gold",
+     "line": "How Islam came to Mali and Indonesia",
+     "picture": "gold",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "No army came here",
+       "lines": [
+        "More Muslims live in Indonesia than in almost any other country. But Islam didn’t come there with an army from another land. It came mostly with traders, who arrived by ship. Some of them stayed, and people learned about Islam from them.",
+        "Islam came to West Africa in a similar way, with traders who crossed the desert."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "Mansa Musa goes on hajj",
+       "beats": [
+        {
+         "text": "Mansa Musa was the king of Mali, in West Africa. His land was famous for its gold."
+        },
+        {
+         "text": "In 1324 he set out for hajj, with thousands of people and a huge amount of gold. It’s said that he had a masjid built every Friday on the way."
+        },
+        {
+         "text": "He stayed in Cairo for three months. He gave away and spent so much gold there that gold became cheaper."
+        },
+        {
+         "text": "He asked scholars to come to Mali. In Timbuktu a great masjid was built out of earth, and the city became known for its scholars and books."
+        }
+       ]
+      },
+      {
+       "kind": "ask",
+       "ask": "Why did gold become cheaper in Cairo?",
+       "choices": [
+        "Suddenly there was a lot more of it",
+        "His gold was fake",
+        "People were tired of gold"
+       ],
+       "notes": [
+        "It was real gold.",
+        "They were happy to take it."
+       ],
+       "why": "When there is a lot of something, people pay less for it. He only wanted to be generous."
+      },
+      {
+       "kind": "ayah",
+       "from": [
+        49,
+        13
+       ],
+       "title": "So that you know one another",
+       "note": "Nobody is better because of their country, their family or their gold. The ayah says what does count: being mindful of Allah and doing what is right."
+      },
+      {
+       "kind": "match",
+       "title": "How did Islam get there?",
+       "ask": "Tap a place, then tap how Islam came to it.",
+       "pairs": [
+        {
+         "a": "Madinah",
+         "b": "Its people invited the Prophet ﷺ",
+         "why": "Then they shared what they had with the Muslims who came (lesson 2)."
+        },
+        {
+         "a": "Spain",
+         "b": "An army came across the sea",
+         "why": "In 711, from North Africa (lesson 6)."
+        },
+        {
+         "a": "Indonesia",
+         "b": "Traders came by ship",
+         "why": "A king’s grave there from 1297 is written all in Arabic."
+        },
+        {
+         "a": "Mali",
+         "b": "Traders came across the desert",
+         "why": "West Africa had gold, and traders came for it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "title": "Ships on a hill",
+     "line": "Istanbul, then today, then your badge",
+     "picture": "chain",
+     "steps": [
+      {
+       "kind": "say",
+       "title": "The Ottomans",
+       "lines": [
+        "Around the year 1300, a small Muslim state began in what is now Turkey. Its rulers are called the Ottomans, and their empire lasted for more than 600 years.",
+        "They wanted one city more than any other: Constantinople. Today we call it Istanbul."
+       ]
+      },
+      {
+       "kind": "story",
+       "title": "How do you get past a chain?",
+       "beats": [
+        {
+         "text": "Sultan Mehmed was 21 when he came to take the city, in 1453. It had huge walls, and a thick chain across the water kept his ships out of the harbour."
+        },
+        {
+         "text": "So his men made a road of greased logs and pulled the ships over a hill. They put them back in the water behind the chain."
+        },
+        {
+         "text": "After 53 days, the city was taken. Its most famous church, the Hagia Sophia, became a masjid."
+        },
+        {
+         "text": "About 100 years later, a builder called Sinan made the Süleymaniye masjid there. Next to it were schools, a hospital, and a kitchen that gave out food."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "And today",
+       "lines": [
+        "The Ottomans lost their empire after the First World War. In 1924 the new country of Turkey ended the job of caliph, and no caliph since then has been accepted by most Muslims.",
+        "But Islam didn’t end with it. Today about 2 billion people are Muslim. That is one in every four people on earth, and they live in nearly every country."
+       ]
+      },
+      {
+       "kind": "map",
+       "title": "Everything on one map",
+       "ask": "Drag the slider from 622 to 1453. Do you remember these cities?",
+       "places": [
+        {
+         "name": "Madinah",
+         "year": 622,
+         "at": [
+          39.6,
+          24.5
+         ],
+         "line": "The hijrah, and year 1 (lesson 1)."
+        },
+        {
+         "name": "Jerusalem",
+         "year": 637,
+         "at": [
+          35.2,
+          31.8
+         ],
+         "line": "ʿUmar signs his promise (lesson 4)."
+        },
+        {
+         "name": "Córdoba",
+         "year": 756,
+         "at": [
+          -4.8,
+          37.9
+         ],
+         "line": "The prince who swam across a river becomes its ruler (lesson 6)."
+        },
+        {
+         "name": "Baghdad",
+         "year": 762,
+         "at": [
+          44.4,
+          33.3
+         ],
+         "line": "The round city is started (lesson 7)."
+        },
+        {
+         "name": "Pasai",
+         "year": 1297,
+         "at": [
+          97.2,
+          5.1
+         ],
+         "line": "A Muslim king is buried here, in Indonesia (lesson 9)."
+        },
+        {
+         "name": "Timbuktu",
+         "year": 1327,
+         "at": [
+          -3,
+          16.8
+         ],
+         "line": "The great masjid made of earth (lesson 9)."
+        },
+        {
+         "name": "Istanbul",
+         "year": 1453,
+         "at": [
+          29,
+          41
+         ],
+         "line": "Mehmed’s ships go over the hill."
+        }
+       ],
+       "slider": "Years, from 622 to 1453",
+       "value": "The year {year}. The newest city is {place}",
+       "note": "It all began with a small group of people who had to leave their homes."
+      },
+      {
+       "kind": "match",
+       "title": "Who was it?",
+       "ask": "Tap a name, then tap what you remember.",
+       "pairs": [
+        {
+         "a": "Zayd",
+         "b": "Collected the Qur’an",
+         "why": "From palm stalks, stones, and people who knew it by heart (lesson 3)."
+        },
+        {
+         "a": "ʿAbd al-Rahman",
+         "b": "Swam across the Euphrates",
+         "why": "Then he built the great masjid of Córdoba (lesson 6)."
+        },
+        {
+         "a": "Salah al-Din",
+         "b": "Left one gold coin when he died",
+         "why": "He had given the rest away (lesson 8)."
+        },
+        {
+         "a": "Mansa Musa",
+         "b": "Made gold cheaper in Cairo",
+         "why": "He gave so much of it away on his hajj (lesson 9)."
+        }
+       ]
+      },
+      {
+       "kind": "say",
+       "title": "Three things to try this week",
+       "lines": [
+        "Find out today’s Islamic date. It’s near the top of Home in Hayya.",
+        "Ask someone in your family how Islam came to the place they are from.",
+        "Tell a friend about the ships that went over a hill."
+       ],
+       "numbered": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "ayahs": {
@@ -3079,6 +7251,154 @@
   "3:103": [
    "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
    "And hold firmly to the rope of Allāh all together and do not become divided. And remember the favor of Allāh upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allāh make clear to you His verses that you may be guided."
+  ],
+  "52:35": [
+   "أَمْ خُلِقُوا۟ مِنْ غَيْرِ شَىْءٍ أَمْ هُمُ ٱلْخَـٰلِقُونَ",
+   "Or were they created by nothing, or were they the creators [of themselves]?"
+  ],
+  "52:36": [
+   "أَمْ خَلَقُوا۟ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۚ بَل لَّا يُوقِنُونَ",
+   "Or did they create the heavens and the earth? Rather, they are not certain."
+  ],
+  "17:15": [
+   "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+   "Whoever is guided is only guided for [the benefit of] his soul. And whoever errs only errs against it. And no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger."
+  ],
+  "29:48": [
+   "وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَـٰبٍ وَلَا تَخُطُّهُۥ بِيَمِينِكَ ۖ إِذًا لَّٱرْتَابَ ٱلْمُبْطِلُونَ",
+   "And you did not recite before it any scripture, nor did you inscribe one with your right hand. Then [i.e., otherwise] the falsifiers would have had [cause for] doubt."
+  ],
+  "106:3": [
+   "فَلْيَعْبُدُوا۟ رَبَّ هَـٰذَا ٱلْبَيْتِ",
+   "Let them worship the Lord of this House,"
+  ],
+  "106:4": [
+   "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+   "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear."
+  ],
+  "5:91": [
+   "إِنَّمَا يُرِيدُ ٱلشَّيْطَـٰنُ أَن يُوقِعَ بَيْنَكُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ فِى ٱلْخَمْرِ وَٱلْمَيْسِرِ وَيَصُدَّكُمْ عَن ذِكْرِ ٱللَّهِ وَعَنِ ٱلصَّلَوٰةِ ۖ فَهَلْ أَنتُم مُّنتَهُونَ",
+   "Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allāh and from prayer. So will you not desist?"
+  ],
+  "2:280": [
+   "وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا۟ خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+   "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew."
+  ],
+  "4:34": [
+   "ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَآ أَنفَقُوا۟ مِنْ أَمْوَٰلِهِمْ ۚ فَٱلصَّـٰلِحَـٰتُ قَـٰنِتَـٰتٌ حَـٰفِظَـٰتٌ لِّلْغَيْبِ بِمَا حَفِظَ ٱللَّهُ ۚ وَٱلَّـٰتِى تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَٱهْجُرُوهُنَّ فِى ٱلْمَضَاجِعِ وَٱضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا۟ عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ ٱللَّهَ كَانَ عَلِيًّا كَبِيرًا",
+   "Men are in charge of women by [right of] what Allāh has given one over the other and what they spend [for maintenance] from their wealth. So righteous women are devoutly obedient, guarding in [the husband's] absence what Allāh would have them guard. But those [wives] from whom you fear arrogance - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them [lightly]. But if they obey you [once more], seek no means against them. Indeed, Allāh is ever Exalted and Grand."
+  ],
+  "25:52": [
+   "فَلَا تُطِعِ ٱلْكَـٰفِرِينَ وَجَـٰهِدْهُم بِهِۦ جِهَادًا كَبِيرًا",
+   "So do not obey the disbelievers, and strive against them with it [i.e., the Qur’ān] a great striving."
+  ],
+  "2:190": [
+   "وَقَـٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَـٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+   "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors."
+  ],
+  "2:191": [
+   "وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ وَأَخْرِجُوهُم مِّنْ حَيْثُ أَخْرَجُوكُمْ ۚ وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ ۚ وَلَا تُقَـٰتِلُوهُمْ عِندَ ٱلْمَسْجِدِ ٱلْحَرَامِ حَتَّىٰ يُقَـٰتِلُوكُمْ فِيهِ ۖ فَإِن قَـٰتَلُوكُمْ فَٱقْتُلُوهُمْ ۗ كَذَٰلِكَ جَزَآءُ ٱلْكَـٰفِرِينَ",
+   "And kill them [in battle] wherever you overtake them and expel them from wherever they have expelled you, and fitnah is worse than killing. And do not fight them at al-Masjid al-Ḥarām until they fight you there. But if they fight you, then kill them. Such is the recompense of the disbelievers."
+  ],
+  "2:192": [
+   "فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+   "And if they cease, then indeed, Allāh is Forgiving and Merciful."
+  ],
+  "2:193": [
+   "وَقَـٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ لِلَّهِ ۖ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّـٰلِمِينَ",
+   "Fight them until there is no [more] fitnah and [until] religion [i.e., worship] is [acknowledged to be] for Allāh. But if they cease, then there is to be no aggression [i.e., assault] except against the oppressors."
+  ],
+  "5:38": [
+   "وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟ أَيْدِيَهُمَا جَزَآءًۢ بِمَا كَسَبَا نَكَـٰلًا مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+   "[As for] the thief, the male and the female, amputate their hands in recompense for what they earned [i.e., committed] as a deterrent [punishment] from Allāh. And Allāh is Exalted in Might and Wise."
+  ],
+  "5:39": [
+   "فَمَن تَابَ مِنۢ بَعْدِ ظُلْمِهِۦ وَأَصْلَحَ فَإِنَّ ٱللَّهَ يَتُوبُ عَلَيْهِ ۗ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+   "But whoever repents after his wrongdoing and reforms, indeed, Allāh will turn to him in forgiveness. Indeed, Allāh is Forgiving and Merciful."
+  ],
+  "90:11": [
+   "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+   "But he has not broken through the difficult pass."
+  ],
+  "90:12": [
+   "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+   "And what can make you know what is [breaking through] the difficult pass?"
+  ],
+  "90:13": [
+   "فَكُّ رَقَبَةٍ",
+   "It is the freeing of a slave"
+  ],
+  "60:8": [
+   "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَـٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَـٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+   "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly."
+  ],
+  "49:17": [
+   "يَمُنُّونَ عَلَيْكَ أَنْ أَسْلَمُوا۟ ۖ قُل لَّا تَمُنُّوا۟ عَلَىَّ إِسْلَـٰمَكُم ۖ بَلِ ٱللَّهُ يَمُنُّ عَلَيْكُمْ أَنْ هَدَىٰكُمْ لِلْإِيمَـٰنِ إِن كُنتُمْ صَـٰدِقِينَ",
+   "They consider it a favor to you that they have accepted Islām. Say, \"Do not consider your Islām a favor to me. Rather, Allāh has conferred favor upon you that He has guided you to the faith, if you should be truthful.\""
+  ],
+  "1:1": [
+   "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "In the name of Allāh, the Entirely Merciful, the Especially Merciful."
+  ],
+  "1:2": [
+   "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+   "[All] praise is [due] to Allāh, Lord of the worlds -"
+  ],
+  "1:3": [
+   "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "The Entirely Merciful, the Especially Merciful,"
+  ],
+  "1:4": [
+   "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+   "Sovereign of the Day of Recompense."
+  ],
+  "1:5": [
+   "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+   "It is You we worship and You we ask for help."
+  ],
+  "1:6": [
+   "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "Guide us to the straight path -"
+  ],
+  "1:7": [
+   "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+   "The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray."
+  ],
+  "31:14": [
+   "وَوَصَّيْنَا ٱلْإِنسَـٰنَ بِوَٰلِدَيْهِ حَمَلَتْهُ أُمُّهُۥ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَـٰلُهُۥ فِى عَامَيْنِ أَنِ ٱشْكُرْ لِى وَلِوَٰلِدَيْكَ إِلَىَّ ٱلْمَصِيرُ",
+   "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination."
+  ],
+  "31:15": [
+   "وَإِن جَـٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+   "But if they endeavor to make you associate with Me that of which you have no knowledge, do not obey them but accompany them in [this] world with appropriate kindness and follow the way of those who turn back to Me [in repentance]. Then to Me will be your return, and I will inform you about what you used to do."
+  ],
+  "41:30": [
+   "إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَـٰٓئِكَةُ أَلَّا تَخَافُوا۟ وَلَا تَحْزَنُوا۟ وَأَبْشِرُوا۟ بِٱلْجَنَّةِ ٱلَّتِى كُنتُمْ تُوعَدُونَ",
+   "Indeed, those who have said, \"Our Lord is Allāh\" and then remained on a right course - the angels will descend upon them, [saying], \"Do not fear and do not grieve but receive good tidings of Paradise, which you were promised."
+  ],
+  "12:111": [
+   "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌ لِّأُو۟لِى ٱلْأَلْبَـٰبِ ۗ مَا كَانَ حَدِيثًا يُفْتَرَىٰ وَلَـٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍ وَهُدًى وَرَحْمَةً لِّقَوْمٍ يُؤْمِنُونَ",
+   "There was certainly in their stories a lesson for those of understanding. Never was it [i.e., the Qur’ān] a narration invented, but a confirmation of what was before it and a detailed explanation of all things and guidance and mercy for a people who believe."
+  ],
+  "3:144": [
+   "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ ۚ أَفَإِي۟ن مَّاتَ أَوْ قُتِلَ ٱنقَلَبْتُمْ عَلَىٰٓ أَعْقَـٰبِكُمْ ۚ وَمَن يَنقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَن يَضُرَّ ٱللَّهَ شَيْـًٔا ۗ وَسَيَجْزِى ٱللَّهُ ٱلشَّـٰكِرِينَ",
+   "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allāh at all; but Allāh will reward the grateful."
+  ],
+  "49:9": [
+   "وَإِن طَآئِفَتَانِ مِنَ ٱلْمُؤْمِنِينَ ٱقْتَتَلُوا۟ فَأَصْلِحُوا۟ بَيْنَهُمَا ۖ فَإِنۢ بَغَتْ إِحْدَىٰهُمَا عَلَى ٱلْأُخْرَىٰ فَقَـٰتِلُوا۟ ٱلَّتِى تَبْغِى حَتَّىٰ تَفِىٓءَ إِلَىٰٓ أَمْرِ ٱللَّهِ ۚ فَإِن فَآءَتْ فَأَصْلِحُوا۟ بَيْنَهُمَا بِٱلْعَدْلِ وَأَقْسِطُوٓا۟ ۖ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+   "And if two factions among the believers should fight, then make settlement between the two. But if one of them oppresses the other, then fight against the one that oppresses until it returns to the ordinance of Allāh. And if it returns, then make settlement between them in justice and act justly. Indeed, Allāh loves those who act justly."
+  ],
+  "49:10": [
+   "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+   "The believers are but brothers, so make settlement between your brothers. And fear Allāh that you may receive mercy."
+  ],
+  "20:114": [
+   "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+   "So high [above all] is Allāh, the Sovereign, the Truth. And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\""
+  ],
+  "49:13": [
+   "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ",
+   "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allāh is the most righteous of you. Indeed, Allāh is Knowing and Aware."
   ]
  },
  "hadiths": {
@@ -3093,6 +7413,120 @@
    "english": "When a judge gives a decision, having tried his best to decide correctly and is right, there are two rewards for him; and if he gave a judgment after having tried his best (to arrive at a correct decision) but erred, there is one reward for him.",
    "name": "Sahih Muslim 1716a",
    "url": "https://sunnah.com/muslim:1716a"
+  },
+  "muslim:2999": {
+   "arabic": "«عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ».",
+   "english": "Strange are the ways of a believer for there is good in every affair of his and this is not the case with anyone else except in the case of a believer for if he has an occasion to feel delight, he thanks (God), thus there is a good for him in it, and if he gets into trouble and shows resignation (and endures it patiently), there is a good for him in it.",
+   "name": "Sahih Muslim 2999",
+   "url": "https://sunnah.com/muslim:2999"
+  },
+  "bukhari:3445": {
+   "arabic": "سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ «لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ».",
+   "english": "I heard the Prophet (ﷺ) saying, \"Do not exaggerate in praising me as the Christians praised the son of Mary, for I am only a Slave. So, call me the Slave of Allah and His Apostle.\"",
+   "name": "Sahih al-Bukhari 3445",
+   "url": "https://sunnah.com/bukhari:3445"
+  },
+  "bukhari:1597": {
+   "arabic": "جَاءَ إِلَى الْحَجَرِ الأَسْوَدِ فَقَبَّلَهُ، فَقَالَ إِنِّي أَعْلَمُ أَنَّكَ حَجَرٌ لاَ تَضُرُّ وَلاَ تَنْفَعُ، وَلَوْلاَ أَنِّي رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يُقَبِّلُكَ مَا قَبَّلْتُكَ.",
+   "english": "`Umar came near the Black Stone and kissed it and said \"No doubt, I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah's Messenger (ﷺ) kissing you I would not have kissed you.\"",
+   "name": "Sahih al-Bukhari 1597",
+   "url": "https://sunnah.com/bukhari:1597"
+  },
+  "muslim:1955a": {
+   "arabic": "ثِنْتَانِ حَفِظْتُهُمَا عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ «إِنَّ اللَّهَ كَتَبَ الإِحْسَانَ عَلَى كُلِّ شَىْءٍ فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ فَلْيُرِحْ ذَبِيحَتَهُ».",
+   "english": "Two are the things which I remember Allah's Messenger (ﷺ) having said: Verily Allah has enjoined goodness to everything; so when you kill, kill in a good way and when you slaughter, slaughter in a good way. So every one of you should sharpen his knife, and let the slaughtered animal die comfortably.",
+   "name": "Sahih Muslim 1955a",
+   "url": "https://sunnah.com/muslim:1955a"
+  },
+  "bukhari:5138": {
+   "arabic": "عَنْ خَنْسَاءَ بِنْتِ خِذَامٍ الأَنْصَارِيَّةِ، أَنَّ أَبَاهَا، زَوَّجَهَا وَهْىَ ثَيِّبٌ، فَكَرِهَتْ ذَلِكَ فَأَتَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم فَرَدَّ نِكَاحَهُ.",
+   "english": "Narrated Khansa bint Khidam Al-Ansariya: that her father gave her in marriage when she was a matron and she disliked that marriage. So she went to Allah's Messenger (ﷺ) and he declared that marriage invalid.",
+   "name": "Sahih al-Bukhari 5138",
+   "url": "https://sunnah.com/bukhari:5138"
+  },
+  "muslim:2328a": {
+   "arabic": "مَا ضَرَبَ رَسُولُ اللَّهِ صلى الله عليه وسلم شَيْئًا قَطُّ بِيَدِهِ وَلاَ امْرَأَةً وَلاَ خَادِمًا إِلاَّ أَنْ يُجَاهِدَ فِي سَبِيلِ اللَّهِ وَمَا نِيلَ مِنْهُ شَىْءٌ قَطُّ فَيَنْتَقِمَ مِنْ صَاحِبِهِ إِلاَّ أَنْ يُنْتَهَكَ شَىْءٌ مِنْ مَحَارِمِ اللَّهِ فَيَنْتَقِمَ لِلَّهِ عَزَّ وَجَلَّ.",
+   "english": "Allah's Messenger (ﷺ) never beat anyone with his hand, neither a woman nor a servant, but only, in the case when he had been fighting in the cause of Allah and he never took revenge for anything unless the things made inviolable by Allah were made violable; he then took revenge for Allah, the Exalted and Glorious.",
+   "name": "Sahih Muslim 2328a",
+   "url": "https://sunnah.com/muslim:2328a"
+  },
+  "bukhari:3015": {
+   "arabic": "وُجِدَتِ امْرَأَةٌ مَقْتُولَةً فِي بَعْضِ مَغَازِي رَسُولِ اللَّهِ صلى الله عليه وسلم، فَنَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ.",
+   "english": "During some of the Ghazawat of Allah's Messenger (ﷺ) a woman was found killed, so Allah's Messenger (ﷺ) forbade the killing of women and children.",
+   "name": "Sahih al-Bukhari 3015",
+   "url": "https://sunnah.com/bukhari:3015"
+  },
+  "bukhari:1312": {
+   "arabic": "كَانَ سَهْلُ بْنُ حُنَيْفٍ وَقَيْسُ بْنُ سَعْدٍ قَاعِدَيْنِ بِالْقَادِسِيَّةِ، فَمَرُّوا عَلَيْهِمَا بِجَنَازَةٍ فَقَامَا. فَقِيلَ لَهُمَا إِنَّهَا مِنْ أَهْلِ الأَرْضِ، أَىْ مِنْ أَهْلِ الذِّمَّةِ فَقَالاَ إِنَّ النَّبِيَّ صلى الله عليه وسلم مَرَّتْ بِهِ جَنَازَةٌ فَقَامَ فَقِيلَ لَهُ إِنَّهَا جَنَازَةُ يَهُودِيٍّ. فَقَالَ «أَلَيْسَتْ نَفْسًا».",
+   "english": "Sahl bin Hunaif and Qais bin Sa`d were sitting in the city of Al-Qadisiya. A funeral procession passed in front of them and they stood up. They were told that funeral procession was of one of the inhabitants of the land i.e. of a non-believer, under the protection of Muslims. They said, \"A funeral procession passed in front of the Prophet (ﷺ) and he stood up. When he was told that it was the coffin of a Jew, he said, \"Is it not a living being (soul)?\"",
+   "name": "Sahih al-Bukhari 1312, 1313",
+   "url": "https://sunnah.com/bukhari:1312"
+  },
+  "bukhari:1436": {
+   "arabic": "قُلْتُ يَا رَسُولَ اللَّهِ أَرَأَيْتَ أَشْيَاءَ كُنْتُ أَتَحَنَّثُ بِهَا فِي الْجَاهِلِيَّةِ مِنْ صَدَقَةٍ أَوْ عَتَاقَةٍ وَصِلَةِ رَحِمٍ فَهَلْ فِيهَا مِنْ أَجْرٍ فَقَالَ النَّبِيُّ صلى الله عليه وسلم «أَسْلَمْتَ عَلَى مَا سَلَفَ مِنْ خَيْرٍ».",
+   "english": "I said to Allah's Messenger (ﷺ), \"Before embracing Islam I used to do good deeds like giving in charity, slave-manumitting, and the keeping of good relations with Kith and kin. Shall I be rewarded for those deeds?\" The Prophet (ﷺ) replied, \"You became Muslim with all those good deeds (Without losing their reward).\"",
+   "name": "Sahih al-Bukhari 1436",
+   "url": "https://sunnah.com/bukhari:1436"
+  },
+  "bukhari:39": {
+   "arabic": "«إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا وَأَبْشِرُوا، وَاسْتَعِينُوا بِالْغَدْوَةِ وَالرَّوْحَةِ وَشَىْءٍ مِنَ الدُّلْجَةِ».",
+   "english": "Religion is very easy and whoever overburdens himself in his religion will not be able to continue in that way. So you should not be extremists, but try to be near to perfection and receive the good tidings that you will be rewarded; and gain strength by worshipping in the mornings, the afternoons, and during the last hours of the nights.",
+   "name": "Sahih al-Bukhari 39",
+   "url": "https://sunnah.com/bukhari:39"
+  },
+  "abudawud:832": {
+   "arabic": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ إِنِّي لاَ أَسْتَطِيعُ أَنْ آخُذَ مِنَ الْقُرْآنِ شَيْئًا فَعَلِّمْنِي مَا يُجْزِئُنِي مِنْهُ. قَالَ «قُلْ سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ».",
+   "english": "A man came to the Prophet (ﷺ) and said: I cannot memorise anything from the Qur'an: so teach me something which is sufficient for me. He said: Say Glory be to Allah, and praise be to Allah, and there is no god but Allah, and Allah is most great, and there is no might and no strength but in Allah.",
+   "name": "Sunan Abi Dawud 832",
+   "url": "https://sunnah.com/abudawud:832"
+  },
+  "muslim:798a": {
+   "arabic": "«الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ».",
+   "english": "One who is proficient in the Qur'an is associated with the noble, upright, recording angels; and he who falters in it, and finds it difficult for him, will have two rewards.",
+   "name": "Sahih Muslim 798a",
+   "url": "https://sunnah.com/muslim:798a"
+  },
+  "bukhari:2620": {
+   "arabic": "قَدِمَتْ عَلَىَّ أُمِّي وَهْىَ مُشْرِكَةٌ، فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم، فَاسْتَفْتَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم قُلْتُ {إِنَّ أُمِّي قَدِمَتْ} وَهْىَ رَاغِبَةٌ، أَفَأَصِلُ أُمِّي قَالَ «نَعَمْ صِلِي أُمَّكِ».",
+   "english": "My mother came to me during the lifetime of Allah's Messenger (ﷺ) and she was a pagan. I said to Allah's Apostle (seeking his verdict), \"My mother has come to me and she desires to receive a reward from me, shall I keep good relations with her?\" The Prophet (ﷺ) said, \"Yes, keep good relation with her.\"",
+   "name": "Sahih al-Bukhari 2620",
+   "url": "https://sunnah.com/bukhari:2620"
+  },
+  "bukhari:6309": {
+   "arabic": "«اللَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ، وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلاَةٍ».",
+   "english": "Allah is more pleased with the repentance of His slave than anyone of you is pleased with finding his camel which he had lost in the desert.",
+   "name": "Sahih al-Bukhari 6309",
+   "url": "https://sunnah.com/bukhari:6309"
+  },
+  "bukhari:5534": {
+   "arabic": "«مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ، فَحَامِلُ الْمِسْكِ إِمَّا أَنْ يُحْذِيَكَ، وَإِمَّا أَنْ تَبْتَاعَ مِنْهُ، وَإِمَّا أَنْ تَجِدَ مِنْهُ رِيحًا طَيِّبَةً، وَنَافِخُ الْكِيرِ إِمَّا أَنْ يُحْرِقَ ثِيَابَكَ، وَإِمَّا أَنْ تَجِدَ رِيحًا خَبِيثَةً».",
+   "english": "The example of a good pious companion and an evil one is that of a person carrying musk and another blowing a pair of bellows. The one who is carrying musk will either give you some perfume as a present, or you will buy some from him, or you will get a good smell from him, but the one who is blowing a pair of bellows will either burn your clothes or you will get a bad smell from him.",
+   "name": "Sahih al-Bukhari 5534",
+   "url": "https://sunnah.com/bukhari:5534"
+  },
+  "abudawud:1134": {
+   "arabic": "قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا فَقَالَ «مَا هَذَانِ الْيَوْمَانِ». قَالُوا كُنَّا نَلْعَبُ فِيهِمَا فِي الْجَاهِلِيَّةِ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم «إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا يَوْمَ الأَضْحَى وَيَوْمَ الْفِطْرِ».",
+   "english": "When the Messenger of Allah (ﷺ) came to Medina, the people had two days on which they engaged in games. He asked: What are these two days (what is the significance)? They said: We used to engage ourselves on them in the pre-Islamic period. The Messenger of Allah (ﷺ) said: Allah has substituted for them something better than them, the day of sacrifice and the day of the breaking of the fast.",
+   "name": "Sunan Abi Dawud 1134",
+   "url": "https://sunnah.com/abudawud:1134"
+  },
+  "muslim:132a": {
+   "arabic": "جَاءَ نَاسٌ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم فَسَأَلُوهُ إِنَّا نَجِدُ فِي أَنْفُسِنَا مَا يَتَعَاظَمُ أَحَدُنَا أَنْ يَتَكَلَّمَ بِهِ. قَالَ «وَقَدْ وَجَدْتُمُوهُ». قَالُوا نَعَمْ. قَالَ «ذَاكَ صَرِيحُ الإِيمَانِ».",
+   "english": "Some people from amongst the Companions of the Apostle (ﷺ) came to him and said: Verily we perceive in our minds that which every one of us considers it too grave to express. He (the Holy Prophet) said: Do you really perceive it? They said: Yes. Upon this he remarked: That is the faith manifest.",
+   "name": "Sahih Muslim 132a",
+   "url": "https://sunnah.com/muslim:132a"
+  },
+  "bukhari:3934": {
+   "arabic": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ صلى الله عليه وسلم وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلاَّ مِنْ مَقْدَمِهِ الْمَدِينَةَ.",
+   "english": "The Prophet's companions did not take as a starting date for the Muslim calendar, the day, the Prophet (ﷺ) had been sent as an Apostle or the day of his death, but the day of his arrival at Medina.",
+   "name": "Sahih al-Bukhari 3934",
+   "url": "https://sunnah.com/bukhari:3934"
+  },
+  "bukhari:3746": {
+   "arabic": "سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم عَلَى الْمِنْبَرِ وَالْحَسَنُ إِلَى جَنْبِهِ، يَنْظُرُ إِلَى النَّاسِ مَرَّةً وَإِلَيْهِ مَرَّةً، وَيَقُولُ «ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ مِنَ الْمُسْلِمِينَ».",
+   "english": "I heard the Prophet (ﷺ) talking at the pulpit while Al-Hasan was sitting beside him, and he (i.e. the Prophet ) was once looking at the people and at another time Al-Hasan, and saying, \"This son of mine is a Saiyid (i.e. chief) and perhaps Allah will bring about an agreement between two sects of the Muslims through him.\"",
+   "name": "Sahih al-Bukhari 3746",
+   "url": "https://sunnah.com/bukhari:3746"
   }
  }
 }
