@@ -69,6 +69,7 @@ Competitor information below was checked on 1 October 2026 from each app's US Ap
 - [Hayya on Google Play](https://play.google.com/store/apps/details?id=com.saiyedrushan.hayya): Android, Wear OS, Android TV and Google TV
 - [Support](https://hayyaprayer.com/support.html): setup, making sure alarms ring, prayer time accuracy, watches, the TV app
 - [Hayya for Wear OS](https://hayyaprayer.com/wear-os.html): which watches it works on, how to install it, the tile, the next prayer on any watch face, prayer calls on the wrist, and the watch face
+- [Ramadan 2027 timetable](https://hayyaprayer.com/ramadan-timetable.html): free suhoor and iftar times for any city, all 30 days, to print or save as a PDF. Ramadan 2027 is expected to start on Monday 8 February
 - [Privacy policy](https://hayyaprayer.com/privacy.html)
 - [Features](https://hayyaprayer.com/features.html): the Quran reader, app blocking at salah, limits on scrolling, and the five call styles with their ringtones
 - [What's new](https://hayyaprayer.com/whats-new.html): what was added to Hayya since September 2026, newest first

@@ -129,6 +129,18 @@ links under "A closer look" keep the pages one click from home for people and se
 
 Fonts are the app's own, Amiri and Figtree, served from `assets/fonts/` (`assets/fonts.css`).
 
+## The Ramadan timetable
+
+`ramadan-timetable.html`, `ramadan.css` and `ramadan.js`: 30 days of times for a city, printed on one A4 page.
+The address holds a searched city, so the page can be shared; someone's own location is never put there.
+
+- `prayer-settings.js` has the app's calculation methods and the usual one for each country. Run
+  `npx tsx tools/export-prayer-settings.mjs [path-to-hayya-repo]` when the app's country tables change, and copy
+  any new method in by hand. It also adds 30 minutes to Umm al-Qura's Isha in Ramadan, which the app didn't on
+  2027-01-01. `home.js` still has its own older copy of these tables.
+- **For next Ramadan:** change `YEAR`, `STARTS`, the default start and the month in `dayOf()` in `ramadan.js`, the dates in
+  `tools/build-ramadan.mjs` and the page's text, then run `node tools/build-ramadan.mjs`. Keep the address.
+
 ### Search engines and AI assistants
 
 - `tools/build-static.py` writes the 39 duʿā cards and the reviews into `index.html`, and the FAQ's
